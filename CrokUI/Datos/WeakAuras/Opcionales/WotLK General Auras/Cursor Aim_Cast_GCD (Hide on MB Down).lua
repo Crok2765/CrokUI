@@ -3,7 +3,6 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/Opcionales/WotLK General Auras/Cursor Aim_Cast_GCD (Hide on MB Down).lua",
 		["cat"] = "opt_general",
 		["entry"] = {
-			["root"] = "[Crok] Cursor Aim/Cast/GCD",
 			["displays"] = {
 				["Cast Time"] = {
 					["user_y"] = 0,
@@ -22,9 +21,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -38,9 +37,9 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["use_unit"] = true,
-								["unit"] = "player",
-								["unevent"] = "auto",
 								["subeventPrefix"] = "SPELL",
+								["unevent"] = "auto",
+								["unit"] = "player",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -49,19 +48,19 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "combatlog",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["subeventSuffix"] = "_CAST_FAILED",
-								["use_messageType"] = true,
+								["sourceUnit"] = "player",
 								["duration"] = "0.3",
 								["event"] = "Combat Log",
-								["unit"] = "player",
+								["use_unit"] = true,
 								["message"] = "Interrupted",
-								["subeventPrefix"] = "SPELL",
+								["message_operator"] = "==",
 								["unevent"] = "timed",
 								["use_sourceUnit"] = true,
 								["use_message"] = true,
-								["message_operator"] = "==",
-								["sourceUnit"] = "player",
+								["subeventPrefix"] = "SPELL",
+								["use_messageType"] = true,
 								["messageType"] = "CHAT_MSG_SYSTEM",
 							},
 							["untrigger"] = {
@@ -87,15 +86,15 @@ CrokUI:LoadData({
 							["easeType"] = "none",
 							["scaley"] = 1,
 							["alpha"] = 0,
-							["colorType"] = "pulseColor",
-							["y"] = 0,
-							["x"] = 0,
-							["use_color"] = false,
-							["easeStrength"] = 3,
-							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return r1 + (newProgress * (r2 - r1)),\n         g1 + (newProgress * (g2 - g1)),\n         b1 + (newProgress * (b2 - b1)),\n         a1 + (newProgress * (a2 - a1))\nend\n",
-							["rotate"] = 0,
-							["scalex"] = 1,
 							["colorB"] = 1,
+							["y"] = 0,
+							["colorType"] = "pulseColor",
+							["scalex"] = 1,
+							["rotate"] = 0,
+							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return r1 + (newProgress * (r2 - r1)),\n         g1 + (newProgress * (g2 - g1)),\n         b1 + (newProgress * (b2 - b1)),\n         a1 + (newProgress * (a2 - a1))\nend\n",
+							["easeStrength"] = 3,
+							["use_color"] = false,
+							["x"] = 0,
 						},
 						["main"] = {
 							["colorR"] = 1,
@@ -106,15 +105,15 @@ CrokUI:LoadData({
 							["easeType"] = "none",
 							["scaley"] = 1,
 							["alpha"] = 0,
-							["colorType"] = "custom",
-							["y"] = 0,
-							["x"] = 0,
-							["use_color"] = false,
-							["easeStrength"] = 3,
-							["colorFunc"] = "",
-							["rotate"] = 0,
-							["scalex"] = 1,
 							["colorB"] = 1,
+							["y"] = 0,
+							["colorType"] = "custom",
+							["scalex"] = 1,
+							["rotate"] = 0,
+							["colorFunc"] = "",
+							["easeStrength"] = 3,
+							["use_color"] = false,
+							["x"] = 0,
 						},
 						["finish"] = {
 							["colorR"] = 1,
@@ -123,26 +122,46 @@ CrokUI:LoadData({
 							["colorG"] = 1,
 							["type"] = "none",
 							["easeType"] = "none",
+							["colorB"] = 1,
 							["preset"] = "fade",
-							["use_color"] = true,
 							["alpha"] = 0,
-							["colorType"] = "custom",
+							["scaley"] = 1,
 							["y"] = 0,
-							["x"] = 0,
-							["easeStrength"] = 3,
+							["colorType"] = "custom",
+							["rotate"] = 0,
 							["scalex"] = 1,
 							["colorFunc"] = "",
-							["rotate"] = 0,
-							["scaley"] = 1,
-							["colorB"] = 1,
+							["easeStrength"] = 3,
+							["x"] = 0,
+							["use_color"] = true,
 						},
 					},
-					["crop_x"] = 0.41,
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["value"] = {
+										1, -- [1]
+										0, -- [2]
+										0.011764705882353, -- [3]
+										1, -- [4]
+									},
+									["property"] = "foregroundColor",
+								}, -- [1]
+								{
+								}, -- [2]
+							},
+							["check"] = {
+								["trigger"] = 2,
+								["variable"] = "show",
+								["value"] = 1,
+							},
+						}, -- [1]
+					},
 					["color"] = {
 					},
-					["selfPoint"] = "CENTER",
-					["config"] = {
-					},
+					["desaturateForeground"] = false,
+					["uid"] = "JddPDR)hyvC",
 					["rotation"] = 0,
 					["font"] = "Friz Quadrata TT",
 					["version"] = 4,
@@ -152,22 +171,22 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["height"] = 40,
-					["uid"] = "JddPDR)hyvC",
+					["auraRotation"] = 0,
 					["crop_y"] = 0.41,
-					["startAngle"] = 0,
+					["smoothProgress"] = false,
 					["useAdjustededMax"] = false,
 					["textureWrapMode"] = "CLAMPTOBLACKADDITIVE",
 					["source"] = "import",
-					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura73",
-					["width"] = 40,
-					["frameStrata"] = 5,
+					["startAngle"] = 0,
+					["anchorFrameType"] = "MOUSE",
+					["alpha"] = 1,
 					["mirror"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "progresstexture",
-					["preferToUpdate"] = true,
+					["fontSize"] = 12,
 					["blendMode"] = "BLEND",
 					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
-					["tocversion"] = 30300,
+					["compress"] = false,
 					["slantMode"] = "INSIDE",
 					["load"] = {
 						["talent2"] = {
@@ -191,20 +210,20 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["pvptalent"] = {
-							["multi"] = {
-							},
-						},
 						["faction"] = {
 							["multi"] = {
 							},
 						},
-						["spec"] = {
+						["pvptalent"] = {
+							["multi"] = {
+							},
+						},
+						["role"] = {
 							["multi"] = {
 							},
 						},
 						["use_alive"] = true,
-						["role"] = {
+						["spec"] = {
 							["multi"] = {
 							},
 						},
@@ -213,52 +232,32 @@ CrokUI:LoadData({
 							},
 						},
 					},
-					["backgroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura3",
-					["backgroundColor"] = {
-						0.5, -- [1]
-						0.5, -- [2]
-						0.5, -- [3]
-						0.5, -- [4]
-					},
 					["foregroundColor"] = {
 						1, -- [1]
 						0.77647058823529, -- [2]
 						0.07843137254902, -- [3]
 						1, -- [4]
 					},
-					["semver"] = "1.0.3",
-					["compress"] = false,
-					["id"] = "Cast Time",
-					["fontSize"] = 12,
-					["alpha"] = 1,
-					["anchorFrameType"] = "MOUSE",
-					["smoothProgress"] = false,
-					["auraRotation"] = 0,
-					["inverse"] = true,
-					["desaturateForeground"] = false,
-					["orientation"] = "CLOCKWISE",
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["value"] = {
-										1, -- [1]
-										0, -- [2]
-										0.011764705882353, -- [3]
-										1, -- [4]
-									},
-									["property"] = "foregroundColor",
-								}, -- [1]
-								{
-								}, -- [2]
-							},
-							["check"] = {
-								["trigger"] = 2,
-								["variable"] = "show",
-								["value"] = 1,
-							},
-						}, -- [1]
+					["backgroundColor"] = {
+						0.5, -- [1]
+						0.5, -- [2]
+						0.5, -- [3]
+						0.5, -- [4]
 					},
+					["backgroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura3",
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "Cast Time",
+					["preferToUpdate"] = true,
+					["frameStrata"] = 5,
+					["width"] = 40,
+					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura73",
+					["config"] = {
+					},
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["orientation"] = "CLOCKWISE",
+					["crop_x"] = 0.41,
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
@@ -282,9 +281,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -295,14 +294,14 @@ CrokUI:LoadData({
 								["event"] = "Global Cooldown",
 								["names"] = {
 								},
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["spellIds"] = {
 								},
-								["unit"] = "player",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
 								["use_unit"] = true,
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["unevent"] = "auto",
+								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -318,14 +317,14 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -333,15 +332,15 @@ CrokUI:LoadData({
 							["type"] = "none",
 							["easeType"] = "none",
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
 							["easeStrength"] = 3,
+							["preset"] = "fade",
 						},
 					},
 					["wagoID"] = "0aPd4mh0h",
-					["crop_x"] = 0.41,
-					["selfPoint"] = "CENTER",
-					["color"] = {
+					["conditions"] = {
 					},
+					["selfPoint"] = "CENTER",
+					["auraRotation"] = 0,
 					["rotation"] = 0,
 					["font"] = "Friz Quadrata TT",
 					["version"] = 4,
@@ -351,21 +350,22 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["height"] = 50,
-					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura73",
+					["startAngle"] = 0,
 					["crop_y"] = 0.41,
-					["uid"] = "qRN0MwJeqF)",
+					["config"] = {
+					},
 					["useAdjustededMax"] = false,
 					["textureWrapMode"] = "CLAMPTOBLACKADDITIVE",
 					["source"] = "import",
-					["startAngle"] = 0,
-					["preferToUpdate"] = true,
-					["width"] = 50,
+					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura73",
+					["desaturateForeground"] = false,
+					["anchorFrameType"] = "MOUSE",
 					["mirror"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "progresstexture",
-					["frameStrata"] = 5,
+					["alpha"] = 1,
 					["blendMode"] = "BLEND",
-					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
+					["fontSize"] = 12,
 					["load"] = {
 						["talent2"] = {
 							["multi"] = {
@@ -388,20 +388,20 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["pvptalent"] = {
-							["multi"] = {
-							},
-						},
 						["faction"] = {
 							["multi"] = {
 							},
 						},
-						["spec"] = {
+						["pvptalent"] = {
+							["multi"] = {
+							},
+						},
+						["role"] = {
 							["multi"] = {
 							},
 						},
 						["use_alive"] = true,
-						["role"] = {
+						["spec"] = {
 							["multi"] = {
 							},
 						},
@@ -411,34 +411,33 @@ CrokUI:LoadData({
 						},
 					},
 					["slantMode"] = "INSIDE",
-					["tocversion"] = 30300,
+					["compress"] = false,
 					["backgroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura3",
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0, -- [4]
-					},
 					["foregroundColor"] = {
 						0.78039215686275, -- [1]
 						0.78039215686275, -- [2]
 						0.78039215686275, -- [3]
 						1, -- [4]
 					},
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0, -- [4]
+					},
 					["semver"] = "1.0.3",
-					["compress"] = false,
+					["tocversion"] = 30300,
 					["id"] = "GCD",
-					["fontSize"] = 12,
-					["alpha"] = 1,
-					["anchorFrameType"] = "MOUSE",
-					["desaturateForeground"] = false,
-					["config"] = {
-					},
+					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
+					["frameStrata"] = 5,
+					["width"] = 50,
+					["preferToUpdate"] = true,
+					["uid"] = "qRN0MwJeqF)",
 					["inverse"] = true,
-					["auraRotation"] = 0,
-					["orientation"] = "CLOCKWISE",
-					["conditions"] = {
+					["color"] = {
 					},
+					["orientation"] = "CLOCKWISE",
+					["crop_x"] = 0.41,
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
@@ -471,9 +470,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -500,20 +499,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -546,7 +545,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["spec"] = {
+						["role"] = {
 							["multi"] = {
 							},
 						},
@@ -554,7 +553,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["role"] = {
+						["spec"] = {
 							["multi"] = {
 							},
 						},
@@ -579,24 +578,24 @@ CrokUI:LoadData({
 					["semver"] = "1.0.3",
 					["tocversion"] = 30300,
 					["id"] = "[Crok] Cursor Aim/Cast/GCD",
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["alpha"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["borderInset"] = 1,
 					["config"] = {
 					},
+					["borderInset"] = 1,
 					["uid"] = "L2Y73KOAkhQ",
-					["selfPoint"] = "BOTTOMLEFT",
 					["frameStrata"] = 1,
+					["selfPoint"] = "BOTTOMLEFT",
 					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
-						["forceEvents"] = true,
 						["groupOffset"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 				},
 				["DoT"] = {
 					["user_y"] = 0,
@@ -614,11 +613,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -630,14 +629,14 @@ CrokUI:LoadData({
 								["event"] = "Conditions",
 								["names"] = {
 								},
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["spellIds"] = {
 								},
-								["unit"] = "player",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
 								["use_unit"] = true,
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["unevent"] = "auto",
+								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -648,9 +647,9 @@ CrokUI:LoadData({
 								["custom"] = "function()\n  return IsMouseButtonDown() ~= 1\nend",
 								["custom_type"] = "status",
 								["check"] = "event",
-								["unit"] = "player",
-								["events"] = "FRAME_UPDATE",
 								["debuffType"] = "HELPFUL",
+								["events"] = "FRAME_UPDATE",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 								["custom"] = "\n",
@@ -667,14 +666,14 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -682,15 +681,15 @@ CrokUI:LoadData({
 							["type"] = "none",
 							["easeType"] = "none",
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
 							["easeStrength"] = 3,
+							["preset"] = "fade",
 						},
 					},
 					["wagoID"] = "0aPd4mh0h",
-					["crop_x"] = 0.41,
-					["selfPoint"] = "CENTER",
-					["color"] = {
+					["conditions"] = {
 					},
+					["selfPoint"] = "CENTER",
+					["auraRotation"] = 0,
 					["rotation"] = 0,
 					["font"] = "Friz Quadrata TT",
 					["version"] = 4,
@@ -700,21 +699,22 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["height"] = 5,
-					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura45",
+					["startAngle"] = 0,
 					["crop_y"] = 0.41,
-					["uid"] = "oMycCvyJgOZ",
+					["config"] = {
+					},
 					["useAdjustededMax"] = false,
 					["textureWrapMode"] = "CLAMPTOBLACKADDITIVE",
 					["source"] = "import",
-					["startAngle"] = 0,
-					["preferToUpdate"] = true,
-					["width"] = 5,
+					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura45",
+					["desaturateForeground"] = false,
+					["anchorFrameType"] = "MOUSE",
 					["mirror"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "progresstexture",
-					["frameStrata"] = 5,
+					["alpha"] = 1,
 					["blendMode"] = "BLEND",
-					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
+					["fontSize"] = 12,
 					["load"] = {
 						["talent2"] = {
 							["multi"] = {
@@ -745,11 +745,11 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["pvptalent"] = {
+						["role"] = {
 							["multi"] = {
 							},
 						},
-						["role"] = {
+						["pvptalent"] = {
 							["multi"] = {
 							},
 						},
@@ -759,34 +759,33 @@ CrokUI:LoadData({
 						},
 					},
 					["slantMode"] = "INSIDE",
-					["tocversion"] = 30300,
+					["compress"] = false,
 					["backgroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura3",
-					["backgroundColor"] = {
-						0.5, -- [1]
-						0.5, -- [2]
-						0.5, -- [3]
-						0.5, -- [4]
-					},
 					["foregroundColor"] = {
 						0.97254901960784, -- [1]
 						1, -- [2]
 						0.9843137254902, -- [3]
 						1, -- [4]
 					},
+					["backgroundColor"] = {
+						0.5, -- [1]
+						0.5, -- [2]
+						0.5, -- [3]
+						0.5, -- [4]
+					},
 					["semver"] = "1.0.3",
-					["compress"] = false,
+					["tocversion"] = 30300,
 					["id"] = "DoT",
-					["fontSize"] = 12,
-					["alpha"] = 1,
-					["anchorFrameType"] = "MOUSE",
-					["desaturateForeground"] = false,
-					["config"] = {
-					},
+					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
+					["frameStrata"] = 5,
+					["width"] = 5,
+					["preferToUpdate"] = true,
+					["uid"] = "oMycCvyJgOZ",
 					["inverse"] = true,
-					["auraRotation"] = 0,
-					["orientation"] = "CLOCKWISE",
-					["conditions"] = {
+					["color"] = {
 					},
+					["orientation"] = "CLOCKWISE",
+					["crop_x"] = 0.41,
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
@@ -810,11 +809,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -826,14 +825,14 @@ CrokUI:LoadData({
 								["event"] = "Conditions",
 								["names"] = {
 								},
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["spellIds"] = {
 								},
-								["unit"] = "player",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
 								["use_unit"] = true,
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["unevent"] = "auto",
+								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -844,9 +843,9 @@ CrokUI:LoadData({
 								["custom"] = "function()\n  return IsMouseButtonDown() ~= 1\nend",
 								["custom_type"] = "status",
 								["check"] = "event",
-								["unit"] = "player",
-								["events"] = "FRAME_UPDATE",
 								["debuffType"] = "HELPFUL",
+								["events"] = "FRAME_UPDATE",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 								["custom"] = "\n",
@@ -863,14 +862,14 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -878,15 +877,15 @@ CrokUI:LoadData({
 							["type"] = "none",
 							["easeType"] = "none",
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
 							["easeStrength"] = 3,
+							["preset"] = "fade",
 						},
 					},
 					["wagoID"] = "0aPd4mh0h",
-					["crop_x"] = 0.41,
-					["selfPoint"] = "CENTER",
-					["color"] = {
+					["conditions"] = {
 					},
+					["selfPoint"] = "CENTER",
+					["auraRotation"] = 0,
 					["rotation"] = 0,
 					["font"] = "Friz Quadrata TT",
 					["version"] = 4,
@@ -896,21 +895,22 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["height"] = 30,
-					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura73",
+					["startAngle"] = 0,
 					["crop_y"] = 0.41,
-					["uid"] = "pcO4ONshvrj",
+					["config"] = {
+					},
 					["useAdjustededMax"] = false,
 					["textureWrapMode"] = "CLAMPTOBLACKADDITIVE",
 					["source"] = "import",
-					["startAngle"] = 0,
-					["preferToUpdate"] = true,
-					["width"] = 30,
+					["foregroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura73",
+					["desaturateForeground"] = false,
+					["anchorFrameType"] = "MOUSE",
 					["mirror"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "progresstexture",
-					["frameStrata"] = 5,
+					["alpha"] = 1,
 					["blendMode"] = "BLEND",
-					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
+					["fontSize"] = 12,
 					["load"] = {
 						["talent2"] = {
 							["multi"] = {
@@ -941,11 +941,11 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["pvptalent"] = {
+						["role"] = {
 							["multi"] = {
 							},
 						},
-						["role"] = {
+						["pvptalent"] = {
 							["multi"] = {
 							},
 						},
@@ -955,34 +955,33 @@ CrokUI:LoadData({
 						},
 					},
 					["slantMode"] = "INSIDE",
-					["tocversion"] = 30300,
+					["compress"] = false,
 					["backgroundTexture"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Auras\\Aura3",
-					["backgroundColor"] = {
-						0.5, -- [1]
-						0.5, -- [2]
-						0.5, -- [3]
-						0.5, -- [4]
-					},
 					["foregroundColor"] = {
 						0.97254901960784, -- [1]
 						1, -- [2]
 						0.9843137254902, -- [3]
 						1, -- [4]
 					},
+					["backgroundColor"] = {
+						0.5, -- [1]
+						0.5, -- [2]
+						0.5, -- [3]
+						0.5, -- [4]
+					},
 					["semver"] = "1.0.3",
-					["compress"] = false,
+					["tocversion"] = 30300,
 					["id"] = "Static",
-					["fontSize"] = 12,
-					["alpha"] = 1,
-					["anchorFrameType"] = "MOUSE",
-					["desaturateForeground"] = false,
-					["config"] = {
-					},
+					["parent"] = "[Crok] Cursor Aim/Cast/GCD",
+					["frameStrata"] = 5,
+					["width"] = 30,
+					["preferToUpdate"] = true,
+					["uid"] = "pcO4ONshvrj",
 					["inverse"] = true,
-					["auraRotation"] = 0,
-					["orientation"] = "CLOCKWISE",
-					["conditions"] = {
+					["color"] = {
 					},
+					["orientation"] = "CLOCKWISE",
+					["crop_x"] = 0.41,
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
@@ -992,6 +991,7 @@ CrokUI:LoadData({
 				},
 			},
 			["name"] = "Cursor Aim;Cast;GCD (Hide on MB Down)",
+			["root"] = "[Crok] Cursor Aim/Cast/GCD",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

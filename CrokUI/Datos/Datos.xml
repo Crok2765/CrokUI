@@ -37,6 +37,16 @@
 	<Script file="WeakAuras\Opcionales\WotLK Raid Cooldowns\Raid Cooldowns Backend.lua"/>
 	<Script file="WeakAuras\Opcionales\WotLK Raid Extras\Healers Mana.lua"/>
 	<Script file="WeakAuras\Opcionales\WotLK Raid Extras\Rotation Infest LK.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ Raid Packs Tools.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T10 Raid Pack - Part 1.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T10 Raid Pack - Part 2.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T10.5 Raid Pack.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T7 Raid Pack - Part 1.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T7 Raid Pack - Part 2.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T8 Raid Pack - Part 1.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T8 Raid Pack - Part 2.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T9 Raid Pack - Part 1.lua"/>
+	<Script file="WeakAuras\Raid Packs\_Rexbe_ T9 Raid Pack - Part 2.lua"/>
 	<Script file="WeakAuras\Raid Packs\Raid Anchors.lua"/>
 	<Script file="WeakAuras\Raid Packs\T10 Icecrown Citadel.lua"/>
 	<Script file="WeakAuras\Raid Packs\T10.5 Ruby Sanctum.lua"/>

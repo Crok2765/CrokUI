@@ -3,7 +3,6 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/General Auras/Consumables Bar.lua",
 		["cat"] = "general",
 		["entry"] = {
-			["root"] = "Crok: Consumables Bar",
 			["displays"] = {
 				["CB: Thistle Tea"] = {
 					["iconSource"] = -1,
@@ -21,11 +20,11 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -39,19 +38,19 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["spellName"] = 0,
 								["subeventPrefix"] = "SPELL",
 								["event"] = "Cooldown Progress (Item)",
-								["use_itemName"] = true,
+								["unevent"] = "auto",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["unevent"] = "auto",
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -69,17 +68,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -93,20 +92,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -119,7 +118,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -128,7 +127,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -145,8 +144,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -2,
@@ -157,17 +156,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 3,
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_3.s_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -185,7 +184,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_format"] = "timed",
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -193,21 +192,21 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [4]
 						{
 							["border_offset"] = -1,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -216,7 +215,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [5]
 					},
 					["height"] = 33,
@@ -234,15 +233,15 @@ CrokUI:LoadData({
 						["use_class"] = true,
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -251,38 +250,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\inv_drink_milk_05",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "CYIF9thwWIP",
-					["cooldownTextDisabled"] = true,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Thistle Tea",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -301,13 +275,38 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Thistle Tea",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "CYIF9thwWIP",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\inv_drink_milk_05",
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Mana Potion"] = {
 					["iconSource"] = -1,
@@ -325,11 +324,11 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "aura_env.pots = { 42545, 33448 }\naura_env.itemId = 33448",
 							["do_custom"] = true,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -341,27 +340,27 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["customIcon"] = "function()\n    return GetItemIcon(aura_env.itemId)\nend",
-								["subeventPrefix"] = "SPELL",
+								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["custom_type"] = "status",
+								["spellName"] = 0,
 								["debuffType"] = "HELPFUL",
-								["subeventSuffix"] = "_CAST_START",
-								["type"] = "custom",
-								["spellIds"] = {
-								},
 								["unevent"] = "auto",
-								["custom"] = "function()\n    for _, itemId in ipairs(aura_env.pots) do\n        if GetItemCount(itemId) > 0 then\n            aura_env.itemId = itemId\n            return true\n        end\n    end\nend",
-								["realSpellName"] = 0,
+								["type"] = "custom",
+								["use_itemName"] = true,
+								["custom_type"] = "status",
+								["events"] = "BAG_UPDATE_COOLDOWN, BAG_UPDATE, PLAYER_ENTERING_WORLD",
+								["customDuration"] = "function()\n    local start, dur = GetItemCooldown(aura_env.itemId)\n    return dur, start+dur\nend",
 								["event"] = "Cooldown Progress (Item)",
 								["customStacks"] = "function()\n    return GetItemCount(aura_env.itemId)\nend",
-								["customDuration"] = "function()\n    local start, dur = GetItemCooldown(aura_env.itemId)\n    return dur, start+dur\nend",
+								["realSpellName"] = 0,
 								["use_spellName"] = true,
-								["events"] = "BAG_UPDATE_COOLDOWN, BAG_UPDATE, PLAYER_ENTERING_WORLD",
-								["use_itemName"] = true,
+								["spellIds"] = {
+								},
+								["custom"] = "function()\n    for _, itemId in ipairs(aura_env.pots) do\n        if GetItemCount(itemId) > 0 then\n            aura_env.itemId = itemId\n            return true\n        end\n    end\nend",
 								["check"] = "event",
-								["spellName"] = 0,
+								["subeventSuffix"] = "_CAST_START",
 								["use_track"] = true,
-								["use_genericShowOn"] = true,
+								["subeventPrefix"] = "SPELL",
 							},
 							["untrigger"] = {
 								["custom"] = "function()\n    for _, itemId in ipairs(aura_env.pots) do\n        if GetItemCount(itemId) > 0 then\n            aura_env.itemId = itemId\n            return\n        end\n    end\n    return true\nend",
@@ -376,20 +375,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -402,7 +401,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -411,7 +410,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -441,12 +440,12 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 3,
 							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_visible"] = true,
+							["text_shadowYOffset"] = 0,
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
 							["anchorXOffset"] = 0,
-							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -463,8 +462,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -474,17 +473,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 0,
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [4]
 					},
 					["height"] = 33,
@@ -500,15 +499,15 @@ CrokUI:LoadData({
 						},
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -517,39 +516,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\inv_alchemy_elixir_02",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "lHRr4vom5Xg",
-					["cooldownTextDisabled"] = false,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Mana Potion",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -569,13 +542,39 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Mana Potion",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "lHRr4vom5Xg",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\inv_alchemy_elixir_02",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["Crok: Consumables Bar"] = {
 					["arcLength"] = 360,
@@ -598,7 +597,7 @@ CrokUI:LoadData({
 					["preferToUpdate"] = false,
 					["groupIcon"] = "Interface\\Icons\\inv_drink_milk_05",
 					["anchorPoint"] = "BOTTOMRIGHT",
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -611,15 +610,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -628,7 +627,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -636,41 +635,40 @@ CrokUI:LoadData({
 					},
 					["columnSpace"] = -1,
 					["internalVersion"] = 90,
-					["useLimit"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
+					["useLimit"] = true,
 					["align"] = "LEFT",
 					["fullCircle"] = true,
-					["rotation"] = 0,
+					["gridType"] = "LU",
 					["desc"] = "",
-					["stagger"] = 0,
-					["space"] = -1,
+					["rotation"] = 0,
+					["source"] = "import",
 					["version"] = 3,
 					["subRegions"] = {
 					},
-					["uid"] = "S19vnzB9Vsq",
-					["config"] = {
-					},
+					["anchorFrameFrame"] = "WeakAuras:Anchor: Consumables Bar",
+					["borderInset"] = 1,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -682,11 +680,41 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
+					["stepAngle"] = 15,
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["frameStrata"] = 1,
+					["animate"] = false,
+					["customGrow"] = "",
+					["scale"] = 1,
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "dynamicgroup",
+					["borderSize"] = 2,
+					["limit"] = 6,
+					["alpha"] = 1,
+					["grow"] = "GRID",
+					["radius"] = 200,
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["selfPoint"] = "BOTTOMRIGHT",
+					["borderOffset"] = 4,
+					["semver"] = "1.0.2",
+					["tocversion"] = 30300,
+					["id"] = "Crok: Consumables Bar",
+					["sort"] = "none",
+					["gridWidth"] = 7,
+					["anchorFrameType"] = "SELECTFRAME",
 					["sortHybridTable"] = {
 						["CB: Thistle Tea"] = false,
 						["CB: Mana Potion"] = false,
@@ -699,46 +727,17 @@ CrokUI:LoadData({
 						["CB: Indestructible Potion"] = false,
 						["CB: Fel Healthstone"] = false,
 					},
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
+					["uid"] = "S19vnzB9Vsq",
+					["config"] = {
 					},
-					["gridWidth"] = 7,
-					["animate"] = false,
-					["customGrow"] = "",
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["regionType"] = "dynamicgroup",
-					["borderSize"] = 2,
-					["limit"] = 6,
-					["frameStrata"] = 1,
-					["sort"] = "none",
-					["radius"] = 200,
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOMRIGHT",
-					["borderOffset"] = 4,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "Crok: Consumables Bar",
-					["grow"] = "GRID",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["stepAngle"] = 15,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "WeakAuras:Anchor: Consumables Bar",
-					["source"] = "import",
-					["gridType"] = "LU",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 				},
 				["CB: Potion of Speed"] = {
 					["iconSource"] = -1,
@@ -756,11 +755,11 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -774,19 +773,19 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["spellName"] = 0,
 								["subeventPrefix"] = "SPELL",
 								["event"] = "Cooldown Progress (Item)",
-								["use_itemName"] = true,
+								["unevent"] = "auto",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["unevent"] = "auto",
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -804,17 +803,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = false,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = false,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -828,20 +827,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -854,7 +853,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -863,7 +862,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -880,8 +879,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -2,
@@ -892,17 +891,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 3,
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_3.s_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -920,7 +919,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_format"] = "timed",
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -928,21 +927,21 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [4]
 						{
 							["border_offset"] = -1,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -951,7 +950,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [5]
 					},
 					["height"] = 33,
@@ -969,15 +968,15 @@ CrokUI:LoadData({
 						},
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -986,38 +985,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "NUfL9U3pYPO",
-					["cooldownTextDisabled"] = true,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Potion of Speed",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -1036,13 +1010,38 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Potion of Speed",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "NUfL9U3pYPO",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "",
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Flame Cap"] = {
 					["iconSource"] = -1,
@@ -1058,11 +1057,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -1076,19 +1075,19 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["spellName"] = 0,
 								["subeventPrefix"] = "SPELL",
 								["event"] = "Cooldown Progress (Item)",
-								["use_itemName"] = true,
+								["unevent"] = "auto",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["unevent"] = "auto",
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -1106,17 +1105,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -1130,20 +1129,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1156,7 +1155,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1165,7 +1164,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1192,17 +1191,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_3.S_format"] = "none",
+							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_text_format_3.S_format"] = "none",
+							["text_visible"] = true,
 							["text_text_format_3.s_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
 							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 3,
+							["text_wordWrap"] = "WordWrap",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1219,8 +1218,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_mod_rate"] = true,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_time_legacy_floor"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
@@ -1231,21 +1230,21 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_format"] = 0,
+							["text_anchorYOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 0,
+							["text_visible"] = true,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_mod_rate"] = true,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [4]
 						{
 							["border_offset"] = -1,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1254,7 +1253,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [5]
 					},
 					["height"] = 33,
@@ -1272,15 +1271,15 @@ CrokUI:LoadData({
 						},
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -1289,39 +1288,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\INV_Alchemy_Elixir_04",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "gVypk9AxzRi",
-					["cooldownTextDisabled"] = true,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Flame Cap",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -1340,13 +1313,39 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Flame Cap",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "gVypk9AxzRi",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\INV_Alchemy_Elixir_04",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Global Thermal Sapper Charge"] = {
 					["iconSource"] = -1,
@@ -1362,11 +1361,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -1380,18 +1379,18 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["spellName"] = 0,
 								["event"] = "Cooldown Progress (Item)",
 								["use_itemName"] = true,
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
-								["unit"] = "player",
 								["unevent"] = "auto",
+								["unit"] = "player",
+								["use_genericShowOn"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["subeventPrefix"] = "SPELL",
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -1409,17 +1408,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -1433,20 +1432,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1459,7 +1458,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1468,7 +1467,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1498,12 +1497,12 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 3,
 							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_visible"] = true,
+							["text_shadowYOffset"] = 0,
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
 							["anchorXOffset"] = 0,
-							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1520,8 +1519,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -1531,17 +1530,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 2,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 2,
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [4]
 						{
 							["glowFrequency"] = 0.25,
@@ -1558,9 +1557,9 @@ CrokUI:LoadData({
 							},
 							["useGlowColor"] = true,
 							["type"] = "subglow",
-							["glowXOffset"] = -1,
-							["glowType"] = "Pixel",
 							["glowThickness"] = 1,
+							["glowType"] = "Pixel",
+							["glowXOffset"] = -1,
 							["glowLines"] = 5,
 							["glowBorder"] = false,
 						}, -- [5]
@@ -1597,39 +1596,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\inv_gizmo_supersappercharge",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "ALwht0ZB3h0",
-					["cooldownTextDisabled"] = false,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Global Thermal Sapper Charge",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1663,26 +1636,52 @@ CrokUI:LoadData({
 									{
 										["trigger"] = 2,
 										["op"] = ">",
-										["variable"] = "stacks",
 										["value"] = "0",
+										["variable"] = "stacks",
 									}, -- [2]
 									{
 										["trigger"] = 1,
 										["op"] = "<=",
-										["variable"] = "expirationTime",
 										["value"] = "0",
+										["variable"] = "expirationTime",
 									}, -- [3]
 								},
 							},
 						}, -- [2]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Global Thermal Sapper Charge",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "ALwht0ZB3h0",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\inv_gizmo_supersappercharge",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Oil if Immolation"] = {
 					["iconSource"] = -1,
@@ -1700,11 +1699,11 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -1718,19 +1717,19 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["spellName"] = 0,
 								["subeventPrefix"] = "SPELL",
 								["event"] = "Cooldown Progress (Item)",
-								["use_itemName"] = true,
+								["unevent"] = "auto",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["unevent"] = "auto",
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -1748,17 +1747,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -1772,20 +1771,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1798,7 +1797,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1807,7 +1806,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1824,8 +1823,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -2,
@@ -1836,17 +1835,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 3,
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_3.s_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1864,7 +1863,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_format"] = "timed",
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1872,21 +1871,21 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [4]
 						{
 							["border_offset"] = -1,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1895,7 +1894,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [5]
 					},
 					["height"] = 33,
@@ -1912,15 +1911,15 @@ CrokUI:LoadData({
 						},
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -1929,38 +1928,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\inv_drink_milk_05",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "aH1ZB0Qalwq",
-					["cooldownTextDisabled"] = true,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Oil if Immolation",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -1979,13 +1953,38 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Oil if Immolation",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "aH1ZB0Qalwq",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\inv_drink_milk_05",
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Potion of Wild Magic"] = {
 					["iconSource"] = -1,
@@ -2003,11 +2002,11 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2021,19 +2020,19 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["spellName"] = 0,
 								["subeventPrefix"] = "SPELL",
 								["event"] = "Cooldown Progress (Item)",
-								["use_itemName"] = true,
+								["unevent"] = "auto",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["unevent"] = "auto",
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -2051,17 +2050,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -2075,20 +2074,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2101,7 +2100,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2110,7 +2109,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2127,8 +2126,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -2,
@@ -2139,17 +2138,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 3,
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_3.s_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2167,7 +2166,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_format"] = "timed",
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2175,21 +2174,21 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [4]
 						{
 							["border_offset"] = -1,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2198,7 +2197,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [5]
 					},
 					["height"] = 33,
@@ -2216,15 +2215,15 @@ CrokUI:LoadData({
 						},
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -2233,38 +2232,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "mQLgHTvK)Ag",
-					["cooldownTextDisabled"] = true,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Potion of Wild Magic",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -2283,13 +2257,38 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Potion of Wild Magic",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "mQLgHTvK)Ag",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "",
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Saronite Bomb"] = {
 					["iconSource"] = -1,
@@ -2305,11 +2304,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2323,18 +2322,18 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["spellName"] = 0,
 								["event"] = "Cooldown Progress (Item)",
 								["use_itemName"] = true,
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
-								["unit"] = "player",
 								["unevent"] = "auto",
+								["unit"] = "player",
+								["use_genericShowOn"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["subeventPrefix"] = "SPELL",
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -2352,17 +2351,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -2376,20 +2375,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2402,7 +2401,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2411,7 +2410,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2441,12 +2440,12 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 3,
 							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_visible"] = true,
+							["text_shadowYOffset"] = 0,
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
 							["anchorXOffset"] = 0,
-							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2463,8 +2462,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -2474,17 +2473,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 2,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 2,
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [4]
 						{
 							["glowFrequency"] = 0.4,
@@ -2501,9 +2500,9 @@ CrokUI:LoadData({
 							},
 							["useGlowColor"] = true,
 							["type"] = "subglow",
-							["glowXOffset"] = -1,
-							["glowType"] = "Pixel",
 							["glowThickness"] = 1,
+							["glowType"] = "Pixel",
+							["glowXOffset"] = -1,
 							["glowLines"] = 5,
 							["glowBorder"] = false,
 						}, -- [5]
@@ -2540,39 +2539,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\inv_misc_enggizmos_32",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "9FxbEJCRgPP",
-					["cooldownTextDisabled"] = false,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Saronite Bomb",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -2606,26 +2579,52 @@ CrokUI:LoadData({
 									{
 										["trigger"] = 2,
 										["op"] = ">",
-										["variable"] = "stacks",
 										["value"] = "0",
+										["variable"] = "stacks",
 									}, -- [2]
 									{
 										["trigger"] = 1,
 										["op"] = "<=",
-										["variable"] = "expirationTime",
 										["value"] = "0",
+										["variable"] = "expirationTime",
 									}, -- [3]
 								},
 							},
 						}, -- [2]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Saronite Bomb",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "9FxbEJCRgPP",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\inv_misc_enggizmos_32",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Indestructible Potion"] = {
 					["iconSource"] = -1,
@@ -2641,11 +2640,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2659,19 +2658,19 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["spellName"] = 0,
 								["subeventPrefix"] = "SPELL",
 								["event"] = "Cooldown Progress (Item)",
-								["use_itemName"] = true,
+								["unevent"] = "auto",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["unevent"] = "auto",
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["use_track"] = true,
-								["spellName"] = 0,
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 								["genericShowOn"] = "showAlways",
@@ -2689,17 +2688,17 @@ CrokUI:LoadData({
 								["type"] = "item",
 								["subeventSuffix"] = "_CAST_START",
 								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 								["event"] = "Item Count",
-								["use_itemName"] = true,
-								["use_genericShowOn"] = true,
+								["unevent"] = "auto",
 								["use_includeBank"] = false,
-								["use_exact_itemName"] = true,
+								["count"] = "0",
 								["spellIds"] = {
 								},
 								["unit"] = "player",
-								["count"] = "0",
-								["unevent"] = "auto",
-								["subeventPrefix"] = "SPELL",
+								["use_exact_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_itemName"] = true,
 								["count_operator"] = ">",
 							},
 							["untrigger"] = {
@@ -2713,20 +2712,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2739,7 +2738,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2748,7 +2747,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2765,8 +2764,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -2,
@@ -2777,17 +2776,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 3,
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_3.s_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2805,7 +2804,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_format"] = "timed",
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2813,21 +2812,21 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [4]
 						{
 							["border_offset"] = -1,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2836,7 +2835,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [5]
 					},
 					["height"] = 33,
@@ -2854,15 +2853,15 @@ CrokUI:LoadData({
 						},
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -2871,38 +2870,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "",
-					["selfPoint"] = "CENTER",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["uid"] = "Lpn8bZpRAWA",
-					["cooldownTextDisabled"] = true,
-					["width"] = 35,
-					["anchorFrameParent"] = false,
-					["useCooldownModRate"] = true,
-					["auto"] = true,
-					["zoom"] = 0.3,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "CB: Indestructible Potion",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Consumables Bar",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -2921,13 +2895,38 @@ CrokUI:LoadData({
 							["linked"] = false,
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Crok: Consumables Bar",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["preferToUpdate"] = false,
+					["url"] = "",
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["anchorFrameParent"] = false,
+					["frameStrata"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "CB: Indestructible Potion",
+					["semver"] = "1.0.2",
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "Lpn8bZpRAWA",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "",
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["xOffset"] = 0,
 				},
 				["CB: Fel Healthstone"] = {
 					["iconSource"] = -1,
@@ -2945,11 +2944,11 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "aura_env.hs = { 36892, 36893, 36894 }\naura_env.itemId = 36892",
 							["do_custom"] = true,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2960,27 +2959,27 @@ CrokUI:LoadData({
 								["genericShowOn"] = "showAlways",
 								["names"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["use_genericShowOn"] = true,
 								["unit"] = "player",
-								["custom_type"] = "status",
+								["spellName"] = 0,
 								["debuffType"] = "HELPFUL",
-								["subeventSuffix"] = "_CAST_START",
-								["type"] = "custom",
-								["spellIds"] = {
-								},
 								["unevent"] = "auto",
-								["custom"] = "function()\n    for _, itemId in ipairs(aura_env.hs) do\n        if GetItemCount(itemId) > 0 then\n            aura_env.itemId = itemId\n            return true\n        end\n    end\nend",
-								["realSpellName"] = 0,
+								["type"] = "custom",
+								["use_itemName"] = true,
+								["custom_type"] = "status",
+								["events"] = "BAG_UPDATE_COOLDOWN, BAG_UPDATE, PLAYER_ENTERING_WORLD, STATUS",
+								["customDuration"] = "function()\n    local start, dur = GetItemCooldown(aura_env.itemId)\n    return dur, start+dur\nend",
 								["event"] = "Cooldown Progress (Item)",
 								["customStacks"] = "function()\n    return GetItemCount(aura_env.itemId)\nend",
-								["customDuration"] = "function()\n    local start, dur = GetItemCooldown(aura_env.itemId)\n    return dur, start+dur\nend",
+								["realSpellName"] = 0,
 								["use_spellName"] = true,
-								["events"] = "BAG_UPDATE_COOLDOWN, BAG_UPDATE, PLAYER_ENTERING_WORLD, STATUS",
-								["use_itemName"] = true,
+								["spellIds"] = {
+								},
+								["custom"] = "function()\n    for _, itemId in ipairs(aura_env.hs) do\n        if GetItemCount(itemId) > 0 then\n            aura_env.itemId = itemId\n            return true\n        end\n    end\nend",
 								["check"] = "event",
-								["spellName"] = 0,
+								["subeventSuffix"] = "_CAST_START",
 								["use_track"] = true,
-								["use_genericShowOn"] = true,
+								["subeventPrefix"] = "SPELL",
 							},
 							["untrigger"] = {
 								["custom"] = "function()\n    for _, itemId in ipairs(aura_env.hs) do\n        if GetItemCount(itemId) > 0 then\n            return\n        end\n    end\n    return true\nend",
@@ -2995,20 +2994,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -3021,7 +3020,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3030,7 +3029,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -3049,8 +3048,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -2,
@@ -3061,17 +3060,17 @@ CrokUI:LoadData({
 								0.80000001192093, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 3,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 3,
 							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_c_format"] = "none",
 							["text_text_format_2.s_format"] = "none",
 							["anchor_point"] = "OUTER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -3089,8 +3088,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -3100,41 +3099,41 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 0,
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [4]
 					},
 					["height"] = 33,
 					["load"] = {
-						["use_vehicleUi"] = false,
-						["level"] = {
-							"80", -- [1]
-						},
-						["use_level"] = true,
 						["talent"] = {
 							["multi"] = {
 							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["level_operator"] = {
-							"==", -- [1]
 						},
 						["class"] = {
 							["single"] = "WARLOCK",
 							["multi"] = {
 								["WARLOCK"] = true,
+							},
+						},
+						["use_level"] = true,
+						["use_vehicleUi"] = false,
+						["level_operator"] = {
+							"==", -- [1]
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["spec"] = {
+							["multi"] = {
 							},
 						},
 						["size"] = {
@@ -3143,41 +3142,14 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["xOffset"] = 0,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 					["source"] = "import",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["displayIcon"] = "Interface\\Icons\\INV_Stone_04",
-					["selfPoint"] = "CENTER",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["uid"] = "Cp2Z97Hwm2y",
-					["parent"] = "Crok: Consumables Bar",
-					["width"] = 35,
-					["useCooldownModRate"] = true,
-					["anchorFrameParent"] = false,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.2",
-					["zoom"] = 0.3,
-					["auto"] = true,
-					["tocversion"] = 30300,
-					["id"] = "CB: Fel Healthstone",
-					["url"] = "",
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 0.9,
-					["config"] = {
-					},
-					["inverse"] = true,
-					["preferToUpdate"] = false,
-					["customText"] = "",
+					["cooldown"] = true,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -3189,8 +3161,8 @@ CrokUI:LoadData({
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = ">",
-								["variable"] = "expirationTime",
 								["value"] = "0",
+								["variable"] = "expirationTime",
 							},
 						}, -- [1]
 						{
@@ -3208,21 +3180,49 @@ CrokUI:LoadData({
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = "==",
-								["variable"] = "stacks",
 								["value"] = "0",
+								["variable"] = "stacks",
 							},
 						}, -- [2]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["customText"] = "",
+					["preferToUpdate"] = false,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["config"] = {
 					},
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["anchorFrameParent"] = false,
+					["url"] = "",
+					["auto"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.2",
+					["tocversion"] = 30300,
+					["id"] = "CB: Fel Healthstone",
+					["zoom"] = 0.3,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["parent"] = "Crok: Consumables Bar",
+					["uid"] = "Cp2Z97Hwm2y",
+					["inverse"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\INV_Stone_04",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["xOffset"] = 0,
 				},
 			},
 			["name"] = "Consumables Bar",
+			["root"] = "Crok: Consumables Bar",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

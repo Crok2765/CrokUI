@@ -3,7 +3,6 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/General Auras/System Info.lua",
 		["cat"] = "general",
 		["entry"] = {
-			["root"] = "Crok: System Info",
 			["displays"] = {
 				["Crok: System Info"] = {
 					["outline"] = "OUTLINE",
@@ -19,9 +18,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -37,9 +36,9 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["use_unit"] = true,
-								["use_alwaystrue"] = true,
-								["unit"] = "player",
 								["subeventPrefix"] = "SPELL",
+								["unit"] = "player",
+								["use_alwaystrue"] = true,
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -51,20 +50,20 @@ CrokUI:LoadData({
 					["displayText_format_p_time_legacy_floor"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -73,7 +72,7 @@ CrokUI:LoadData({
 					["font"] = "Merfin Font 1",
 					["displayText_format_c_format"] = "none",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -85,7 +84,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -93,49 +92,50 @@ CrokUI:LoadData({
 					["fontSize"] = 15,
 					["shadowXOffset"] = 1,
 					["regionType"] = "text",
-					["yOffset"] = -4,
-					["xOffset"] = 4,
-					["fixedWidth"] = 200,
-					["url"] = "",
-					["selfPoint"] = "TOPLEFT",
-					["displayText_format_p_time_precision"] = 1,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-					},
-					["uid"] = "GjxL59MtKoT",
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["justify"] = "LEFT",
-					["tocversion"] = 30300,
-					["id"] = "Crok: System Info",
-					["anchorFrameType"] = "UIPARENT",
-					["frameStrata"] = 1,
-					["customTextUpdateThrottle"] = 1,
-					["preferToUpdate"] = true,
-					["config"] = {
-					},
-					["internalVersion"] = 90,
-					["wordWrap"] = "WordWrap",
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-					},
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
+					["xOffset"] = 4,
+					["conditions"] = {
+					},
+					["url"] = "",
+					["wordWrap"] = "WordWrap",
+					["displayText_format_p_time_precision"] = 1,
+					["internalVersion"] = 90,
+					["config"] = {
+					},
+					["preferToUpdate"] = true,
+					["justify"] = "LEFT",
+					["tocversion"] = 30300,
+					["id"] = "Crok: System Info",
+					["customTextUpdateThrottle"] = 1,
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "UIPARENT",
+					["displayText_format_p_time_dynamic_threshold"] = 60,
+					["uid"] = "GjxL59MtKoT",
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+					},
+					["selfPoint"] = "TOPLEFT",
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["fixedWidth"] = 200,
+					["information"] = {
+					},
+					["yOffset"] = -4,
 				},
 			},
 			["name"] = "System Info",
+			["root"] = "Crok: System Info",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

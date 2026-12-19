@@ -3,7 +3,6 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/WotLK Anchors/UI Anchors Full HD.lua",
 		["cat"] = "anchors",
 		["entry"] = {
-			["root"] = "Crok: Anchors: Full HD",
 			["displays"] = {
 				["Anchor: DT Power Bar"] = {
 					["sparkWidth"] = 10,
@@ -20,9 +19,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -30,19 +29,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -64,20 +63,20 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -89,7 +88,12 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["desaturate"] = false,
-					["xOffset"] = 0,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
 					["sparkOffsetY"] = 0,
 					["subRegions"] = {
 						{
@@ -100,17 +104,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 1,
@@ -138,18 +142,18 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 2,
 							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_visible"] = true,
+							["text_shadowYOffset"] = -1,
 							["text_text_format_n_format"] = "none",
 							["anchor_point"] = "INNER_TOP",
 							["text_fontSize"] = 17,
 							["anchorXOffset"] = 0,
-							["text_shadowYOffset"] = -1,
+							["text_visible"] = true,
 						}, -- [4]
 					},
 					["gradientOrientation"] = "HORIZONTAL",
 					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -161,47 +165,51 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
-					["information"] = {
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
 					["icon"] = false,
 					["selfPoint"] = "CENTER",
-					["sparkOffsetX"] = 0,
-					["uid"] = "P3VKgWRhqSA",
+					["height"] = 13,
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["preferToUpdate"] = true,
-					["width"] = 309,
-					["icon_side"] = "RIGHT",
-					["frameStrata"] = 1,
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "Merfin Status Bar 1",
-					["sparkHidden"] = "NEVER",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Power Bar",
-					["internalVersion"] = 90,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["parent"] = "Anchor: DT Resource Bars",
 					["config"] = {
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["parent"] = "Anchor: DT Resource Bars",
+					["anchorFrameType"] = "SCREEN",
+					["icon_side"] = "RIGHT",
+					["alpha"] = 1,
+					["internalVersion"] = 90,
+					["sparkHeight"] = 30,
+					["texture"] = "Merfin Status Bar 1",
+					["id"] = "Anchor: DT Power Bar",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["spark"] = false,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["frameStrata"] = 1,
+					["width"] = 309,
+					["preferToUpdate"] = true,
+					["uid"] = "P3VKgWRhqSA",
 					["inverse"] = false,
-					["height"] = 13,
+					["sparkOffsetX"] = 0,
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
@@ -217,18 +225,9 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
 					},
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
+					["xOffset"] = 0,
 				},
 				["Anchor: Reminders Text"] = {
 					["outline"] = "OUTLINE",
@@ -243,9 +242,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -253,19 +252,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -276,20 +275,20 @@ CrokUI:LoadData({
 					["displayText_format_p_time_legacy_floor"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -301,7 +300,7 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -313,7 +312,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -321,32 +320,13 @@ CrokUI:LoadData({
 					["fontSize"] = 16,
 					["shadowXOffset"] = 1,
 					["regionType"] = "text",
-					["yOffset"] = 0,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 					["xOffset"] = 0,
-					["fixedWidth"] = 200,
-					["url"] = "https://discord.gg/merfin",
-					["preferToUpdate"] = true,
-					["anchorFrameParent"] = false,
-					["displayText_format_p_time_precision"] = 1,
-					["uid"] = "fUqUfvwspub",
-					["selfPoint"] = "CENTER",
-					["justify"] = "CENTER",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Reminders Text",
-					["parent"] = "Anchor: Reminders Texts",
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "UIPARENT",
-					["internalVersion"] = 90,
-					["config"] = {
-					},
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["wordWrap"] = "WordWrap",
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -361,14 +341,33 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
+					["url"] = "https://discord.gg/merfin",
+					["wordWrap"] = "WordWrap",
+					["anchorFrameParent"] = false,
+					["displayText_format_p_time_dynamic_threshold"] = 60,
+					["config"] = {
+					},
+					["internalVersion"] = 90,
+					["justify"] = "CENTER",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Reminders Text",
+					["parent"] = "Anchor: Reminders Texts",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "UIPARENT",
+					["selfPoint"] = "CENTER",
+					["uid"] = "fUqUfvwspub",
+					["displayText_format_p_time_precision"] = 1,
+					["preferToUpdate"] = true,
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
+					["fixedWidth"] = 200,
 					["information"] = {
 					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["yOffset"] = 0,
 				},
 				["Anchor: DT Main Panel"] = {
 					["arcLength"] = 360,
@@ -393,15 +392,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -410,7 +409,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -420,34 +419,34 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "CENTER",
 					["rotation"] = 0,
-					["yOffset"] = -227,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["subRegions"] = {
 					},
 					["fullCircle"] = true,
-					["parent"] = "Anchor: DPS/Tank Panels",
+					["gridType"] = "RD",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -459,54 +458,54 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["stagger"] = 0,
+					["grow"] = "CUSTOM",
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["borderInset"] = 1,
 					["animate"] = false,
 					["customGrow"] = "function(newPositions, activeRegions)\n    \n    local spacing = -1\n    local maxIconsFirstRow = 7\n    local maxVisibleIcons = 15\n    \n    local sizes = {\n        { w = 45, h = 40 },\n        { w = 37, h = 33 }\n    }\n    \n    local iconWidthFirstRow, iconHeightFirstRow = sizes[1].w, sizes[1].h\n    local iconWidthSecondRow, iconHeightSecondRow = sizes[2].w, sizes[2].h\n    \n    local totalIcons = math.min(#activeRegions, maxVisibleIcons)\n    local iconsInFirstRow = math.min(maxIconsFirstRow, totalIcons)\n    local iconsInSecondRow = totalIcons - iconsInFirstRow\n    \n    local offsetFirstRow = (iconsInFirstRow * (iconWidthFirstRow + spacing)) / 2 - (iconWidthFirstRow + spacing) / 2\n    local offsetSecondRow = (iconsInSecondRow * (iconWidthSecondRow + spacing)) / 2 - (iconWidthSecondRow + spacing) / 2\n    \n    for i = 1, iconsInFirstRow do\n        local region = activeRegions[i]\n        local col = i - 1\n        region.region:SetRegionWidth(iconWidthFirstRow)\n        region.region:SetRegionHeight(iconHeightFirstRow)\n        newPositions[i] = {\n            col * (iconWidthFirstRow + spacing) - offsetFirstRow,\n            0\n        }\n    end\n    \n    for i = 1, iconsInSecondRow do\n        local index = iconsInFirstRow + i\n        local region = activeRegions[index]\n        local col = i - 1\n        region.region:SetRegionWidth(iconWidthSecondRow)\n        region.region:SetRegionHeight(iconHeightSecondRow)\n        newPositions[index] = {\n            col * (iconWidthSecondRow + spacing) - offsetSecondRow,\n            -(iconHeightFirstRow + spacing)\n        }\n    end\nend",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["uid"] = "uLuiCNx7KZB",
-					["space"] = 2,
-					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: DT Main Panel Icon"] = false,
+					},
 					["gridWidth"] = 5,
+					["alpha"] = 1,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "TOP",
+					["sort"] = "none",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: DT Main Panel",
-					["sort"] = "none",
-					["alpha"] = 1,
+					["selfPoint"] = "TOP",
+					["frameStrata"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: DT Main Panel Icon"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "CUSTOM",
-					["gridType"] = "RD",
+					["space"] = 2,
+					["uid"] = "uLuiCNx7KZB",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: DPS/Tank Panels",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = -227,
 				},
 				["Anchor: Defensives"] = {
 					["arcLength"] = 360,
@@ -531,15 +530,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -548,7 +547,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -558,37 +557,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "LEFT",
-					["yOffset"] = 1,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["rotation"] = 0,
 					["fullCircle"] = true,
-					["stagger"] = 0,
+					["gridType"] = "RD",
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
+					["sortHybridTable"] = {
+						["Anchor: DT Main Panel Icon 2"] = false,
 					},
+					["anchorFrameFrame"] = "ElvUF_Player",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -600,31 +600,31 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "olRZdmmqxfD",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["limit"] = 5,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["sort"] = "none",
-					["gridWidth"] = 5,
 					["frameStrata"] = 1,
-					["selfPoint"] = "TOPLEFT",
+					["alpha"] = 1,
+					["grow"] = "RIGHT",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
 					["radius"] = 200,
@@ -632,21 +632,20 @@ CrokUI:LoadData({
 					["parent"] = "Anchor: Class Packs",
 					["tocversion"] = 30300,
 					["id"] = "Anchor: Defensives",
-					["grow"] = "RIGHT",
-					["alpha"] = 1,
+					["selfPoint"] = "TOPLEFT",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: DT Main Panel Icon 2"] = false,
+					["stepAngle"] = 15,
+					["config"] = {
 					},
-					["gridType"] = "RD",
+					["uid"] = "olRZdmmqxfD",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 1,
 				},
 				["Anchor: H Swing Timer"] = {
 					["sparkWidth"] = 10,
@@ -663,9 +662,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -673,19 +672,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -707,20 +706,20 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -732,7 +731,12 @@ CrokUI:LoadData({
 						0.90000000596046, -- [4]
 					},
 					["desaturate"] = false,
-					["xOffset"] = 0,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
 					["sparkOffsetY"] = 0,
 					["subRegions"] = {
 						{
@@ -743,23 +747,23 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 					},
 					["gradientOrientation"] = "HORIZONTAL",
 					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -771,47 +775,51 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
-					["information"] = {
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
 					["icon"] = false,
 					["selfPoint"] = "CENTER",
-					["sparkOffsetX"] = 0,
-					["uid"] = "hxcLn8sh44n",
+					["height"] = 11,
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["preferToUpdate"] = true,
-					["width"] = 361,
-					["icon_side"] = "RIGHT",
-					["frameStrata"] = 1,
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "Merfin Status Bar 1",
-					["sparkHidden"] = "NEVER",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: H Swing Timer",
-					["internalVersion"] = 90,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["parent"] = "Anchor: H Resource Bars",
 					["config"] = {
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["parent"] = "Anchor: H Resource Bars",
+					["anchorFrameType"] = "SCREEN",
+					["icon_side"] = "RIGHT",
+					["alpha"] = 1,
+					["internalVersion"] = 90,
+					["sparkHeight"] = 30,
+					["texture"] = "Merfin Status Bar 1",
+					["id"] = "Anchor: H Swing Timer",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["spark"] = false,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["frameStrata"] = 1,
+					["width"] = 361,
+					["preferToUpdate"] = true,
+					["uid"] = "hxcLn8sh44n",
 					["inverse"] = false,
-					["height"] = 11,
+					["sparkOffsetX"] = 0,
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
@@ -827,18 +835,9 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
 					},
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
+					["xOffset"] = 0,
 				},
 				["Anchor: Time to Die Target"] = {
 					["outline"] = "OUTLINE",
@@ -853,9 +852,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -863,19 +862,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -886,20 +885,20 @@ CrokUI:LoadData({
 					["displayText_format_p_time_legacy_floor"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -911,7 +910,7 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -923,7 +922,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -932,32 +931,13 @@ CrokUI:LoadData({
 					["shadowXOffset"] = 1,
 					["anchorFrameFrame"] = "ElvUF_Target",
 					["regionType"] = "text",
-					["yOffset"] = 3,
-					["xOffset"] = 5,
-					["fixedWidth"] = 200,
-					["url"] = "https://discord.gg/merfin",
-					["preferToUpdate"] = true,
-					["anchorFrameParent"] = false,
-					["displayText_format_p_time_precision"] = 1,
-					["uid"] = "NZKOj1DSS6X",
-					["selfPoint"] = "LEFT",
-					["justify"] = "LEFT",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Time to Die Target",
-					["parent"] = "Crok: Anchors: Full HD",
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["internalVersion"] = 90,
-					["config"] = {
-					},
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["wordWrap"] = "WordWrap",
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
+					["color"] = {
+						1, -- [1]
+						0.25098039215686, -- [2]
+						0.25098039215686, -- [3]
 						1, -- [4]
 					},
+					["xOffset"] = 5,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -972,14 +952,33 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
+					["url"] = "https://discord.gg/merfin",
+					["wordWrap"] = "WordWrap",
+					["anchorFrameParent"] = false,
+					["displayText_format_p_time_dynamic_threshold"] = 60,
+					["config"] = {
 					},
-					["color"] = {
-						1, -- [1]
-						0.25098039215686, -- [2]
-						0.25098039215686, -- [3]
+					["internalVersion"] = 90,
+					["justify"] = "LEFT",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Time to Die Target",
+					["parent"] = "Crok: Anchors: Full HD",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SELECTFRAME",
+					["selfPoint"] = "LEFT",
+					["uid"] = "NZKOj1DSS6X",
+					["displayText_format_p_time_precision"] = 1,
+					["preferToUpdate"] = true,
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
 						1, -- [4]
 					},
+					["fixedWidth"] = 200,
+					["information"] = {
+					},
+					["yOffset"] = 3,
 				},
 				["Anchor: DT Main Panel Icon 2"] = {
 					["iconSource"] = -1,
@@ -994,9 +993,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -1004,19 +1003,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1027,20 +1026,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1052,7 +1051,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1061,12 +1060,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 30,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1078,7 +1077,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -1086,31 +1085,35 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
+					["cooldown"] = true,
 					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Defensives",
-					["uid"] = "jakTUYKa)Uf",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Main Panel Icon 2",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["icon"] = true,
+					["parent"] = "Anchor: Defensives",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: DT Main Panel Icon 2",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "jakTUYKa)Uf",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1125,13 +1128,9 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = true,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["information"] = {
 					},
+					["xOffset"] = 0,
 				},
 				["Anchor: Class Packs"] = {
 					["controlledChildren"] = {
@@ -1156,15 +1155,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -1173,7 +1172,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -1182,20 +1181,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1203,7 +1202,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1215,7 +1214,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -1232,23 +1231,23 @@ CrokUI:LoadData({
 					["regionType"] = "group",
 					["borderSize"] = 2,
 					["borderOffset"] = 4,
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: Class Packs",
-					["uid"] = "7BRRb7q59Hf",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
 					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
 					["borderInset"] = 1,
-					["selfPoint"] = "CENTER",
-					["parent"] = "Crok: Anchors: Full HD",
+					["uid"] = "7BRRb7q59Hf",
 					["frameStrata"] = 1,
+					["parent"] = "Crok: Anchors: Full HD",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 				},
 				["Anchor: H Main Panel"] = {
 					["arcLength"] = 360,
@@ -1273,15 +1272,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -1290,7 +1289,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -1300,34 +1299,34 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "CENTER",
 					["rotation"] = 0,
-					["yOffset"] = -188,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["subRegions"] = {
 					},
 					["fullCircle"] = true,
-					["parent"] = "Anchor: Healer Panels",
+					["gridType"] = "RD",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1339,54 +1338,54 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["stagger"] = 0,
+					["grow"] = "HORIZONTAL",
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["borderInset"] = 1,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["uid"] = "oEB52IuF2sr",
-					["space"] = -1,
-					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: H Main Panel Icon"] = false,
+					},
 					["gridWidth"] = 5,
+					["alpha"] = 1,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "CENTER",
+					["sort"] = "none",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: H Main Panel",
-					["sort"] = "none",
-					["alpha"] = 1,
+					["selfPoint"] = "CENTER",
+					["frameStrata"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: H Main Panel Icon"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "HORIZONTAL",
-					["gridType"] = "RD",
+					["space"] = -1,
+					["uid"] = "oEB52IuF2sr",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: Healer Panels",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = -188,
 				},
 				["Anchor: H Minor Cooldowns"] = {
 					["arcLength"] = 360,
@@ -1411,15 +1410,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -1428,7 +1427,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -1438,37 +1437,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["yOffset"] = -50,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["rotation"] = 0,
 					["fullCircle"] = true,
-					["stagger"] = 0,
+					["gridType"] = "RD",
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
+					["sortHybridTable"] = {
+						["Anchor: H Minor Panel Icon"] = false,
 					},
+					["anchorFrameFrame"] = "ElvUF_Player",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1480,31 +1480,31 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "FVFWXQP4SXe",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["limit"] = 5,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["sort"] = "none",
-					["gridWidth"] = 5,
 					["frameStrata"] = 1,
-					["selfPoint"] = "TOPLEFT",
+					["alpha"] = 1,
+					["grow"] = "GRID",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
 					["radius"] = 200,
@@ -1512,21 +1512,20 @@ CrokUI:LoadData({
 					["parent"] = "Anchor: Healer Panels",
 					["tocversion"] = 30300,
 					["id"] = "Anchor: H Minor Cooldowns",
-					["grow"] = "GRID",
-					["alpha"] = 1,
+					["selfPoint"] = "TOPLEFT",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: H Minor Panel Icon"] = false,
+					["stepAngle"] = 15,
+					["config"] = {
 					},
-					["gridType"] = "RD",
+					["uid"] = "FVFWXQP4SXe",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = -50,
 				},
 				["Anchor: H Top Panel"] = {
 					["arcLength"] = 360,
@@ -1551,15 +1550,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -1568,7 +1567,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -1578,35 +1577,35 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["yOffset"] = -146,
+					["xOffset"] = 0,
 					["rotation"] = 0,
 					["useLimit"] = false,
 					["fullCircle"] = true,
 					["subRegions"] = {
 					},
-					["parent"] = "Anchor: Healer Panels",
-					["stagger"] = 0,
+					["gridType"] = "RD",
+					["grow"] = "HORIZONTAL",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1618,54 +1617,54 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["regionType"] = "dynamicgroup",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["uid"] = "HbNVF3D8RPL",
+					["config"] = {
+					},
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["space"] = -1,
-					["frameStrata"] = 1,
+					["sortHybridTable"] = {
+						["Anchor: H Top Panel Icon"] = false,
+					},
 					["gridWidth"] = 5,
+					["alpha"] = 1,
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOM",
+					["sort"] = "none",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: H Top Panel",
-					["sort"] = "none",
-					["alpha"] = 1,
+					["selfPoint"] = "BOTTOM",
+					["frameStrata"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: H Top Panel Icon"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "HORIZONTAL",
-					["gridType"] = "RD",
+					["space"] = -1,
+					["uid"] = "HbNVF3D8RPL",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: Healer Panels",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = -146,
 				},
 				["Anchor: Range Indicator"] = {
 					["outline"] = "OUTLINE",
@@ -1680,9 +1679,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -1690,19 +1689,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1713,20 +1712,20 @@ CrokUI:LoadData({
 					["displayText_format_p_time_legacy_floor"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1738,7 +1737,7 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1750,7 +1749,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -1758,32 +1757,13 @@ CrokUI:LoadData({
 					["fontSize"] = 16,
 					["shadowXOffset"] = 1,
 					["regionType"] = "text",
-					["yOffset"] = -130,
-					["xOffset"] = 0,
-					["fixedWidth"] = 200,
-					["url"] = "https://discord.gg/merfin",
-					["preferToUpdate"] = true,
-					["anchorFrameParent"] = false,
-					["displayText_format_p_time_precision"] = 1,
-					["uid"] = "uBO7t1FT(wK",
-					["selfPoint"] = "CENTER",
-					["justify"] = "CENTER",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Range Indicator",
-					["parent"] = "Crok: Anchors: Full HD",
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "UIPARENT",
-					["internalVersion"] = 90,
-					["config"] = {
-					},
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["wordWrap"] = "WordWrap",
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
 						0, -- [3]
-						0.44999998807907, -- [4]
+						1, -- [4]
 					},
+					["xOffset"] = 0,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1798,14 +1778,33 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
+					["url"] = "https://discord.gg/merfin",
+					["wordWrap"] = "WordWrap",
+					["anchorFrameParent"] = false,
+					["displayText_format_p_time_dynamic_threshold"] = 60,
+					["config"] = {
+					},
+					["internalVersion"] = 90,
+					["justify"] = "CENTER",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Range Indicator",
+					["parent"] = "Crok: Anchors: Full HD",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "UIPARENT",
+					["selfPoint"] = "CENTER",
+					["uid"] = "uBO7t1FT(wK",
+					["displayText_format_p_time_precision"] = 1,
+					["preferToUpdate"] = true,
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.44999998807907, -- [4]
+					},
+					["fixedWidth"] = 200,
 					["information"] = {
 					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
+					["yOffset"] = -130,
 				},
 				["Anchor: Escape Items Icon"] = {
 					["iconSource"] = -1,
@@ -1820,9 +1819,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -1830,19 +1829,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1853,20 +1852,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1878,7 +1877,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1887,12 +1886,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 40,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -1904,40 +1903,21 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
-					["xOffset"] = 0,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["information"] = {
-					},
-					["displayIcon"] = "Interface\\Icons\\Spell_Fire_BurningSpeed",
-					["selfPoint"] = "CENTER",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["preferToUpdate"] = true,
-					["uid"] = "aXOxvfWPXc0",
-					["zoom"] = 0.3,
-					["width"] = 45,
-					["cooldownTextDisabled"] = false,
-					["useCooldownModRate"] = true,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Escape Items Icon",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Escape Items",
+					["cooldown"] = false,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1952,13 +1932,32 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Anchor: Escape Items",
+					["url"] = "https://discord.gg/merfin",
+					["preferToUpdate"] = true,
+					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["zoom"] = 0.3,
+					["frameStrata"] = 1,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Escape Items Icon",
+					["icon"] = true,
+					["useCooldownModRate"] = true,
+					["width"] = 45,
+					["cooldownTextDisabled"] = false,
+					["uid"] = "aXOxvfWPXc0",
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\Spell_Fire_BurningSpeed",
+					["information"] = {
+					},
+					["xOffset"] = 0,
 				},
 				["Anchor: Consumables Bar Icon 2"] = {
 					["iconSource"] = -1,
@@ -1973,9 +1972,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -1983,19 +1982,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 7 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 7 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -2006,20 +2005,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2031,7 +2030,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2040,12 +2039,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 35,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -2057,40 +2056,21 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
-					["xOffset"] = 0,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["information"] = {
-					},
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_PrayerOfFortitude",
-					["selfPoint"] = "CENTER",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["preferToUpdate"] = true,
-					["uid"] = "Yqpulw0difO",
-					["zoom"] = 0.3,
-					["width"] = 40,
-					["cooldownTextDisabled"] = false,
-					["useCooldownModRate"] = true,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Consumables Bar Icon 2",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Raid Buff HUD",
+					["cooldown"] = false,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -2105,13 +2085,32 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Anchor: Raid Buff HUD",
+					["url"] = "https://discord.gg/merfin",
+					["preferToUpdate"] = true,
+					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["zoom"] = 0.3,
+					["frameStrata"] = 1,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Consumables Bar Icon 2",
+					["icon"] = true,
+					["useCooldownModRate"] = true,
+					["width"] = 40,
+					["cooldownTextDisabled"] = false,
+					["uid"] = "Yqpulw0difO",
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_PrayerOfFortitude",
+					["information"] = {
+					},
+					["xOffset"] = 0,
 				},
 				["Anchor: DPS/Tank Panels"] = {
 					["controlledChildren"] = {
@@ -2138,15 +2137,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -2155,7 +2154,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -2164,20 +2163,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2185,7 +2184,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -2197,7 +2196,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -2214,35 +2213,36 @@ CrokUI:LoadData({
 					["regionType"] = "group",
 					["borderSize"] = 2,
 					["borderOffset"] = 4,
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: DPS/Tank Panels",
-					["uid"] = "e)YmKci)FWg",
-					["alpha"] = 1,
-					["anchorFrameType"] = "UIPARENT",
 					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "UIPARENT",
 					["borderInset"] = 1,
-					["selfPoint"] = "CENTER",
-					["parent"] = "Anchor: Class Packs",
+					["uid"] = "e)YmKci)FWg",
 					["frameStrata"] = 1,
+					["parent"] = "Anchor: Class Packs",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 				},
-				["Anchor: Paladin Auras"] = {
+				["Anchor: DT Resource Bars"] = {
 					["arcLength"] = 360,
 					["controlledChildren"] = {
-						"Anchor: Paladin Auras Icon", -- [1]
+						"Anchor: DT Power Bar", -- [1]
+						"Anchor: DT Swing Timer", -- [2]
 					},
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["authorOptions"] = {
 					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\Icons\\Spell_Holy_CrusaderAura",
-					["anchorPoint"] = "LEFT",
+					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\resource_bars.tga",
+					["anchorPoint"] = "CENTER",
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -2255,15 +2255,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -2272,7 +2272,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -2282,35 +2282,33 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
-					["align"] = "LEFT",
-					["yOffset"] = 40,
+					["align"] = "CENTER",
 					["rotation"] = 0,
-					["useLimit"] = false,
-					["fullCircle"] = true,
+					["xOffset"] = 0,
 					["subRegions"] = {
 					},
-					["parent"] = "Crok: Anchors: Full HD",
-					["stagger"] = 0,
+					["useLimit"] = false,
+					["fullCircle"] = true,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -2322,54 +2320,55 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["regionType"] = "dynamicgroup",
+					["gridType"] = "RD",
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["uid"] = "4teohVdXT)a",
+					["grow"] = "UP",
 					["animate"] = false,
-					["customGrow"] = "",
+					["borderInset"] = 1,
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["space"] = 2,
-					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: DT Power Bar"] = false,
+						["Anchor: DT Swing Timer"] = false,
+					},
 					["gridWidth"] = 5,
-					["anchorFrameParent"] = false,
+					["alpha"] = 1,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOMLEFT",
+					["sort"] = "none",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
-					["id"] = "Anchor: Paladin Auras",
-					["sort"] = "none",
-					["alpha"] = 1,
-					["anchorFrameType"] = "UIPARENT",
-					["sortHybridTable"] = {
-						["Anchor: Paladin Auras Icon"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "UP",
-					["gridType"] = "RD",
+					["id"] = "Anchor: DT Resource Bars",
+					["selfPoint"] = "BOTTOM",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["space"] = -1,
+					["uid"] = "dTvwlasF9qg",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: DPS/Tank Panels",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 2,
+					["yOffset"] = -228.00001887488,
 				},
 				["Anchor: DT Top Panel Icon"] = {
 					["iconSource"] = -1,
@@ -2384,9 +2383,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -2394,19 +2393,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -2417,20 +2416,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2442,7 +2441,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2451,12 +2450,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 30,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -2468,7 +2467,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -2476,31 +2475,35 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
+					["cooldown"] = false,
 					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: DT Top Panel",
-					["uid"] = "noA2c0zR1Rd",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Top Panel Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["icon"] = true,
+					["parent"] = "Anchor: DT Top Panel",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: DT Top Panel Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "noA2c0zR1Rd",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -2515,13 +2518,9 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["information"] = {
 					},
+					["xOffset"] = 0,
 				},
 				["Anchor: Pull & Break Timers"] = {
 					["sparkWidth"] = 10,
@@ -2538,9 +2537,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -2548,19 +2547,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -2582,25 +2581,30 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
-					["xOffset"] = 0,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
 					["barColor"] = {
 						0.12549019607843, -- [1]
 						0.58823529411765, -- [2]
@@ -2608,9 +2612,26 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["desaturate"] = false,
-					["information"] = {
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\Ability_Warrior_OffensiveStance",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
 					["sparkOffsetY"] = 0,
 					["subRegions"] = {
 						{
@@ -2621,17 +2642,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2648,8 +2669,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_time_format"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -1,
@@ -2660,17 +2681,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
 							["text_text_format_n_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_visible"] = true,
 							["anchor_point"] = "INNER_RIGHT",
 							["text_fontSize"] = 17,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [4]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2684,11 +2705,11 @@ CrokUI:LoadData({
 							["text_selfPoint"] = "LEFT",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
+							["text_text_format_p_time_precision"] = 1,
 							["anchorYOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_c_format"] = "none",
 							["type"] = "subtext",
@@ -2700,23 +2721,23 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_format"] = "timed",
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_n_format"] = "none",
 							["text_anchorYOffset"] = 0,
+							["text_shadowYOffset"] = 0,
+							["text_text_format_n_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_visible"] = true,
+							["text_text_format_p_format"] = "timed",
 							["anchor_point"] = "INNER_LEFT",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = false,
 						}, -- [5]
 					},
 					["gradientOrientation"] = "HORIZONTAL",
 					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -2728,7 +2749,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -2736,65 +2757,43 @@ CrokUI:LoadData({
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
 					["sparkOffsetX"] = 0,
-					["preferToUpdate"] = true,
-					["uid"] = "8b8XXXWNcdJ",
+					["parent"] = "Crok: Anchors: Full HD",
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["internalVersion"] = 90,
-					["width"] = 358,
+					["config"] = {
+					},
+					["height"] = 35,
+					["anchorFrameType"] = "SCREEN",
 					["useAdjustededMin"] = false,
 					["regionType"] = "aurabar",
-					["frameStrata"] = 1,
-					["selfPoint"] = "CENTER",
+					["alpha"] = 1,
+					["icon"] = true,
 					["icon_side"] = "LEFT",
-					["sparkHidden"] = "NEVER",
+					["id"] = "Anchor: Pull & Break Timers",
 					["customText"] = "function()\n    local senderName = (WeakAuras.IsOptionsOpen() and WeakAuras.me) or aura_env.state.senderName\n    local label = Merfin:L('Pull Timer by %s')\n    return string.format(label, WA_ClassColorName(senderName))\nend",
 					["sparkHeight"] = 30,
 					["texture"] = "Merfin Status Bar 1",
-					["zoom"] = 0,
 					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["zoom"] = 0,
 					["spark"] = false,
 					["tocversion"] = 30300,
-					["id"] = "Anchor: Pull & Break Timers",
-					["icon"] = true,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["height"] = 35,
-					["config"] = {
-					},
+					["sparkHidden"] = "NEVER",
+					["selfPoint"] = "CENTER",
+					["frameStrata"] = 1,
+					["width"] = 358,
+					["internalVersion"] = 90,
+					["uid"] = "8b8XXXWNcdJ",
 					["inverse"] = false,
-					["parent"] = "Crok: Anchors: Full HD",
+					["preferToUpdate"] = true,
 					["orientation"] = "HORIZONTAL",
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
+					["displayIcon"] = "Interface\\Icons\\Ability_Warrior_OffensiveStance",
+					["information"] = {
 					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
+					["xOffset"] = 0,
 				},
 				["Anchor: Reminders Icon Urgent"] = {
 					["iconSource"] = -1,
@@ -2809,9 +2808,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -2819,19 +2818,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\Ability_Mage_MoltenArmor'\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\Ability_Mage_MoltenArmor'\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -2842,20 +2841,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2867,7 +2866,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2876,12 +2875,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 40,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -2893,40 +2892,21 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
-					["xOffset"] = 0,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["information"] = {
-					},
-					["displayIcon"] = "Interface\\Icons\\Ability_GhoulFrenzy",
-					["selfPoint"] = "CENTER",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["preferToUpdate"] = true,
-					["uid"] = "xOPxSxF(PQd",
-					["zoom"] = 0.3,
-					["width"] = 45,
-					["cooldownTextDisabled"] = false,
-					["useCooldownModRate"] = true,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Reminders Icon Urgent",
-					["icon"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Reminders Icons Urgent",
+					["cooldown"] = false,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -2941,15 +2921,34 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["parent"] = "Anchor: Reminders Icons Urgent",
+					["url"] = "https://discord.gg/merfin",
+					["preferToUpdate"] = true,
+					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["zoom"] = 0.3,
+					["frameStrata"] = 1,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Reminders Icon Urgent",
+					["icon"] = true,
+					["useCooldownModRate"] = true,
+					["width"] = 45,
+					["cooldownTextDisabled"] = false,
+					["uid"] = "xOPxSxF(PQd",
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\Ability_GhoulFrenzy",
+					["information"] = {
+					},
+					["xOffset"] = 0,
 				},
-				["Anchor: Paladin Auras Icon"] = {
+				["Anchor: DT Main Panel Icon"] = {
 					["iconSource"] = -1,
 					["authorOptions"] = {
 					},
@@ -2962,9 +2961,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -2972,19 +2971,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PowerWordShield',\n            'Interface\\\\Icons\\\\Spell_Holy_Renew',\n            'Interface\\\\Icons\\\\Spell_Holy_FlashHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_GreaterHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_PrayerOfHealing02',\n            'Interface\\\\Icons\\\\Spell_Holy_InnerFire',\n            'Interface\\\\Icons\\\\Spell_Holy_WordFortitude',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineSpirit',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordPain',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordDominate',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n            'Interface\\\\Icons\\\\Spell_Frost_FrostBolt02',\n            'Interface\\\\Icons\\\\Spell_Fire_FlameBolt',\n            'Interface\\\\Icons\\\\Spell_Nature_Lightning',\n            'Interface\\\\Icons\\\\Spell_Nature_Rejuvenation',\n        }\n        \n        for i = 1, 15 do\n            states:Update(tostring(i), {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 5 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -2995,20 +2994,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -3020,7 +3019,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3029,57 +3028,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "%c",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_text_format_c_pad_max"] = 8,
-							["text_fixedWidth"] = 64,
-							["text_text_format_c_format"] = "Unit",
-							["rotateText"] = "NONE",
-							["text_text_format_c_color"] = "class",
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
-							["text_fontType"] = "OUTLINE",
-							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "LEFT",
-							["text_automaticWidth"] = "Auto",
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 2,
-							["text_font"] = "Merfin Font 1",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_c_abbreviate"] = false,
-							["text_text_format_p_time_legacy_floor"] = false,
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_c_realm_name"] = "never",
-							["anchor_point"] = "RIGHT",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_c_pad_mode"] = "left",
-							["text_text_format_c_abbreviate_max"] = 8,
-						}, -- [3]
 					},
-					["height"] = 27,
+					["height"] = 64,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -3091,41 +3045,43 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
-					["xOffset"] = 0,
-					["information"] = {
-					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_CrusaderAura",
-					["selfPoint"] = "CENTER",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["cooldown"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["icon"] = true,
-					["uid"] = "FR)G(7M0HHY",
-					["cooldownTextDisabled"] = false,
-					["width"] = 27,
-					["useCooldownModRate"] = true,
-					["zoom"] = 0.3,
-					["parent"] = "Anchor: Paladin Auras",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Paladin Auras Icon",
-					["url"] = "https://discord.gg/merfin",
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
+					["parent"] = "Anchor: DT Main Panel",
 					["config"] = {
 					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: DT Main Panel Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 64,
+					["zoom"] = 0.3,
+					["uid"] = "cWYQ)i60nUL",
 					["inverse"] = false,
-					["preferToUpdate"] = true,
-					["customText"] = "function()\n    return WeakAuras.me\nend",
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -3140,165 +3096,21 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-				},
-				["Anchor: Target Raid Debuffs"] = {
-					["arcLength"] = 360,
-					["controlledChildren"] = {
-						"Anchor: Target Raid Debuffs Icon", -- [1]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\Icons\\Spell_Shadow_ChillTouch",
-					["anchorPoint"] = "TOPLEFT",
-					["sharedFrameLevel"] = true,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["rowSpace"] = 1,
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["unit"] = "player",
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = 1,
-					["internalVersion"] = 90,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["align"] = "RIGHT",
-					["yOffset"] = -1,
-					["useLimit"] = false,
-					["rotation"] = 0,
-					["fullCircle"] = true,
-					["stagger"] = 0,
-					["subRegions"] = {
-					},
-					["space"] = -1,
-					["config"] = {
-					},
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["uid"] = "xMm4JzI9ns9",
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["regionType"] = "dynamicgroup",
-					["animate"] = false,
-					["customGrow"] = "",
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
-					["borderSize"] = 2,
-					["sort"] = "none",
-					["gridWidth"] = 5,
-					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOMLEFT",
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["radius"] = 200,
-					["borderOffset"] = 4,
-					["parent"] = "Crok: Anchors: Full HD",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Target Raid Debuffs",
-					["grow"] = "RIGHT",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Target",
-					["sortHybridTable"] = {
-						["Anchor: Target Raid Debuffs Icon"] = false,
-					},
-					["gridType"] = "RD",
-					["conditions"] = {
-					},
 					["information"] = {
 					},
 					["xOffset"] = 0,
 				},
-				["Anchor: Reminders Icons"] = {
+				["Anchor: Reminders Texts"] = {
 					["arcLength"] = 360,
 					["controlledChildren"] = {
-						"Anchor: Reminders Icon", -- [1]
+						"Anchor: Reminders Text", -- [1]
 					},
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["authorOptions"] = {
 					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\reminder_icons",
-					["anchorPoint"] = "TOPRIGHT",
+					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\reminder_texts",
+					["anchorPoint"] = "CENTER",
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -3311,15 +3123,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -3328,7 +3140,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -3338,37 +3150,33 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
-					["align"] = "RIGHT",
-					["yOffset"] = 320,
-					["useLimit"] = false,
+					["align"] = "CENTER",
 					["rotation"] = 0,
-					["fullCircle"] = true,
-					["stagger"] = 0,
+					["xOffset"] = 0,
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
-					},
+					["useLimit"] = false,
+					["fullCircle"] = true,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -3380,50 +3188,322 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "rjE0QtSTGb8",
+					["gridType"] = "RD",
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["grow"] = "VERTICAL",
 					["animate"] = false,
-					["customGrow"] = "",
+					["borderInset"] = 1,
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
-					["sort"] = "none",
-					["gridWidth"] = 5,
-					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOM",
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["radius"] = 200,
-					["borderOffset"] = 4,
-					["parent"] = "Anchor: Reminders",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Reminders Icons",
-					["grow"] = "HORIZONTAL",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
 					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: Reminders Icon"] = false,
+					["config"] = {
 					},
-					["gridType"] = "RD",
+					["sortHybridTable"] = {
+						["Anchor: Reminders Text"] = false,
+					},
+					["gridWidth"] = 5,
+					["alpha"] = 1,
+					["constantFactor"] = "RADIUS",
+					["sort"] = "none",
+					["borderOffset"] = 4,
+					["radius"] = 200,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Reminders Texts",
+					["selfPoint"] = "CENTER",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["space"] = 2,
+					["uid"] = "m2V5jmtfuRv",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: Reminders",
 					["conditions"] = {
 					},
+					["information"] = {
+					},
+					["yOffset"] = 0,
+				},
+				["Anchor: DT Cast Bar"] = {
+					["sparkWidth"] = 2,
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = -322,
+					["anchorPoint"] = "CENTER",
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["icon_color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["enableGradient"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+						0, -- [3]
+						100, -- [4]
+					},
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["barColor"] = {
+						0.14117647058824, -- [1]
+						0.14117647058824, -- [2]
+						0.14117647058824, -- [3]
+						1, -- [4]
+					},
+					["desaturate"] = false,
+					["backgroundColor"] = {
+						0.6156862745098, -- [1]
+						0.6156862745098, -- [2]
+						0.6156862745098, -- [3]
+						0.80000001192093, -- [4]
+					},
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["sparkOffsetY"] = 0,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subforeground",
+						}, -- [2]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [3]
+						{
+							["text_shadowXOffset"] = 1,
+							["text_text"] = "%p",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "RIGHT",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = -1,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_shadowYOffset"] = -1,
+							["text_anchorYOffset"] = 0,
+							["text_text_format_n_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_visible"] = true,
+							["anchor_point"] = "INNER_RIGHT",
+							["text_fontSize"] = 17,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
+						}, -- [4]
+						{
+							["text_shadowXOffset"] = 1,
+							["text_text"] = "Cast Name",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "LEFT",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 1,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_shadowYOffset"] = -1,
+							["text_anchorYOffset"] = 0,
+							["text_text_format_n_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_visible"] = true,
+							["anchor_point"] = "INNER_LEFT",
+							["text_fontSize"] = 15,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
+						}, -- [5]
+					},
+					["gradientOrientation"] = "HORIZONTAL",
+					["textureSource"] = "LSM",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["sparkBlendMode"] = "ADD",
+					["useAdjustededMax"] = false,
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["preferToUpdate"] = true,
+					["selfPoint"] = "CENTER",
+					["icon"] = true,
+					["config"] = {
+					},
+					["height"] = 35,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["icon_side"] = "LEFT",
+					["sparkOffsetX"] = 0,
+					["id"] = "Anchor: DT Cast Bar",
+					["sparkHeight"] = 33,
+					["texture"] = "Merfin Status Bar 1",
+					["sparkTexture"] = "Interface\\AddOns\\WeakAuras\\Media\\Textures\\Square_FullWhite",
+					["zoom"] = 0,
+					["spark"] = true,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
+					["parent"] = "Anchor: DPS/Tank Panels",
+					["alpha"] = 1,
+					["width"] = 358,
+					["sparkColor"] = {
+						0.6156862745098, -- [1]
+						0.6156862745098, -- [2]
+						0.6156862745098, -- [3]
+						1, -- [4]
+					},
+					["uid"] = "YnRHCuepHZA",
+					["inverse"] = false,
+					["internalVersion"] = 90,
+					["orientation"] = "HORIZONTAL",
+					["displayIcon"] = "Interface\\Icons\\Spell_Frost_FrostBolt02",
 					["information"] = {
 					},
 					["xOffset"] = 0,
@@ -3451,15 +3531,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -3468,7 +3548,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -3477,20 +3557,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -3498,7 +3578,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -3510,7 +3590,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -3527,23 +3607,23 @@ CrokUI:LoadData({
 					["regionType"] = "group",
 					["borderSize"] = 2,
 					["borderOffset"] = 4,
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: Reminders",
-					["uid"] = "KpZjf4OwX5t",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
 					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
 					["borderInset"] = 1,
-					["selfPoint"] = "CENTER",
-					["parent"] = "Crok: Anchors: Full HD",
+					["uid"] = "KpZjf4OwX5t",
 					["frameStrata"] = 1,
+					["parent"] = "Crok: Anchors: Full HD",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 				},
 				["Anchor: Escape Items"] = {
 					["arcLength"] = 360,
@@ -3568,15 +3648,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -3585,7 +3665,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -3595,37 +3675,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["yOffset"] = 120,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["rotation"] = 0,
 					["fullCircle"] = true,
-					["stagger"] = 0,
+					["gridType"] = "RD",
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
+					["sortHybridTable"] = {
+						["Anchor: Escape Items Icon"] = false,
 					},
+					["anchorFrameFrame"] = "ElvUF_Player",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -3637,31 +3718,31 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "6MQqglvPiW6",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["limit"] = 5,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["sort"] = "none",
-					["gridWidth"] = 5,
 					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOM",
+					["alpha"] = 1,
+					["grow"] = "HORIZONTAL",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
 					["radius"] = 200,
@@ -3669,21 +3750,20 @@ CrokUI:LoadData({
 					["parent"] = "Crok: Anchors: Full HD",
 					["tocversion"] = 30300,
 					["id"] = "Anchor: Escape Items",
-					["grow"] = "HORIZONTAL",
-					["alpha"] = 1,
+					["selfPoint"] = "BOTTOM",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SCREEN",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: Escape Items Icon"] = false,
+					["stepAngle"] = 15,
+					["config"] = {
 					},
-					["gridType"] = "RD",
+					["uid"] = "6MQqglvPiW6",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 120,
 				},
 				["Anchor: H Power Bar"] = {
 					["sparkWidth"] = 10,
@@ -3700,9 +3780,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -3710,19 +3790,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -3744,20 +3824,20 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -3769,7 +3849,12 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["desaturate"] = false,
-					["xOffset"] = 0,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
 					["sparkOffsetY"] = 0,
 					["subRegions"] = {
 						{
@@ -3780,17 +3865,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 1,
@@ -3818,18 +3903,18 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 2,
 							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_visible"] = true,
+							["text_shadowYOffset"] = -1,
 							["text_text_format_n_format"] = "none",
 							["anchor_point"] = "INNER_TOP",
 							["text_fontSize"] = 17,
 							["anchorXOffset"] = 0,
-							["text_shadowYOffset"] = -1,
+							["text_visible"] = true,
 						}, -- [4]
 					},
 					["gradientOrientation"] = "HORIZONTAL",
 					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -3841,47 +3926,51 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
-					["information"] = {
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
 					["icon"] = false,
 					["selfPoint"] = "CENTER",
-					["sparkOffsetX"] = 0,
-					["uid"] = "7EgCznizPYg",
+					["height"] = 13,
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["preferToUpdate"] = true,
-					["width"] = 361,
-					["icon_side"] = "RIGHT",
-					["frameStrata"] = 1,
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "Merfin Status Bar 1",
-					["sparkHidden"] = "NEVER",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: H Power Bar",
-					["internalVersion"] = 90,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["parent"] = "Anchor: H Resource Bars",
 					["config"] = {
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["parent"] = "Anchor: H Resource Bars",
+					["anchorFrameType"] = "SCREEN",
+					["icon_side"] = "RIGHT",
+					["alpha"] = 1,
+					["internalVersion"] = 90,
+					["sparkHeight"] = 30,
+					["texture"] = "Merfin Status Bar 1",
+					["id"] = "Anchor: H Power Bar",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["spark"] = false,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["frameStrata"] = 1,
+					["width"] = 361,
+					["preferToUpdate"] = true,
+					["uid"] = "7EgCznizPYg",
 					["inverse"] = false,
-					["height"] = 13,
+					["sparkOffsetX"] = 0,
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
@@ -3897,91 +3986,422 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: Equipped Items Icon"] = {
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\inv_jewelry_trinket_04', \n            'Interface\\\\Icons\\\\inv_jewelry_trinket_04',\n            \n        }\n        \n        for i = 1, 2 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [2]
+					},
+					["height"] = 30,
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["cooldown"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Anchor: Equipped Items",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Equipped Items Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "m5MCQw6QI7g",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: External Defensives Icon"] = {
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PainSupression',\n            'Interface\\\\Icons\\\\Spell_Holy_PainSupression', \n            'Interface\\\\Icons\\\\Spell_Holy_PainSupression',\n        }\n        \n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [2]
+					},
+					["height"] = 30,
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["cooldown"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Anchor: External Defensives",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: External Defensives Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "vPXelxhYfUp",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: H Cast Bar"] = {
+					["sparkWidth"] = 2,
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = -216,
+					["anchorPoint"] = "CENTER",
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["icon_color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["enableGradient"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+						0, -- [3]
+						100, -- [4]
+					},
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["barColor"] = {
+						0.14117647058824, -- [1]
+						0.14117647058824, -- [2]
+						0.14117647058824, -- [3]
+						1, -- [4]
+					},
+					["desaturate"] = false,
+					["backgroundColor"] = {
+						0.6156862745098, -- [1]
+						0.6156862745098, -- [2]
+						0.6156862745098, -- [3]
+						0.80000001192093, -- [4]
+					},
 					["barColor2"] = {
 						1, -- [1]
 						1, -- [2]
 						0, -- [3]
 						1, -- [4]
 					},
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
-				},
-				["Anchor: Reminders Icon"] = {
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\Ability_Mage_MoltenArmor'\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
+					["sparkOffsetY"] = 0,
 					["subRegions"] = {
 						{
 							["type"] = "subbackground",
 						}, -- [1]
 						{
+							["type"] = "subforeground",
+						}, -- [2]
+						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3990,12 +4410,91 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [2]
+							["type"] = "subborder",
+						}, -- [3]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "%p",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "RIGHT",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = -1,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 0,
+							["text_text_format_n_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_visible"] = true,
+							["anchor_point"] = "INNER_RIGHT",
+							["text_fontSize"] = 15,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
+						}, -- [4]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "Cast Name",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "LEFT",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 1,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 0,
+							["text_text_format_n_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_visible"] = true,
+							["anchor_point"] = "INNER_LEFT",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_precision"] = 1,
+						}, -- [5]
 					},
-					["height"] = 45,
+					["gradientOrientation"] = "HORIZONTAL",
+					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -4007,39 +4506,13 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
+					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Reminders Icons",
-					["uid"] = "AHILDsG(fnP",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 50,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Reminders Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -4054,155 +4527,45 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-				},
-				["Anchor: Raid Buff HUD"] = {
-					["arcLength"] = 360,
-					["controlledChildren"] = {
-						"Anchor: Consumables Bar Icon 2", -- [1]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["authorOptions"] = {
-					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\Icons\\Spell_Holy_PrayerOfFortitude",
-					["anchorPoint"] = "BOTTOMRIGHT",
-					["sharedFrameLevel"] = true,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["rowSpace"] = -1,
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["unit"] = "player",
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = -1,
-					["internalVersion"] = 90,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["align"] = "RIGHT",
-					["yOffset"] = -25,
-					["useLimit"] = false,
-					["rotation"] = 0,
-					["fullCircle"] = true,
-					["stagger"] = 0,
-					["subRegions"] = {
-					},
-					["space"] = -1,
+					["selfPoint"] = "CENTER",
+					["icon"] = true,
 					["config"] = {
 					},
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["uid"] = "oig3J(GnLJr",
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["regionType"] = "dynamicgroup",
-					["animate"] = false,
-					["customGrow"] = "",
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
-					["borderSize"] = 2,
-					["sort"] = "none",
-					["gridWidth"] = 5,
+					["height"] = 25,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["anchorFrameType"] = "SCREEN",
 					["frameStrata"] = 1,
-					["selfPoint"] = "TOPRIGHT",
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["radius"] = 200,
-					["borderOffset"] = 4,
-					["parent"] = "Crok: Anchors: Full HD",
+					["icon_side"] = "LEFT",
+					["sparkOffsetX"] = 0,
+					["id"] = "Anchor: H Cast Bar",
+					["sparkHeight"] = 23,
+					["texture"] = "Merfin Status Bar 1",
+					["sparkTexture"] = "Interface\\AddOns\\WeakAuras\\Media\\Textures\\Square_FullWhite",
+					["zoom"] = 0,
+					["spark"] = true,
 					["tocversion"] = 30300,
-					["id"] = "Anchor: Raid Buff HUD",
-					["grow"] = "GRID",
+					["sparkHidden"] = "NEVER",
+					["parent"] = "Anchor: Healer Panels",
 					["alpha"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "Minimap",
-					["sortHybridTable"] = {
-						["Anchor: Consumables Bar Icon 2"] = false,
+					["width"] = 496,
+					["sparkColor"] = {
+						0.6156862745098, -- [1]
+						0.6156862745098, -- [2]
+						0.6156862745098, -- [3]
+						1, -- [4]
 					},
-					["gridType"] = "LD",
-					["conditions"] = {
-					},
+					["uid"] = "fxG15(7fMDZ",
+					["inverse"] = false,
+					["internalVersion"] = 90,
+					["orientation"] = "HORIZONTAL",
+					["displayIcon"] = "Interface\\Icons\\Spell_Frost_FrostBolt02",
 					["information"] = {
 					},
 					["xOffset"] = 0,
 				},
-				["Anchor: Target Raid Debuffs Icon"] = {
+				["Anchor: H Main Panel Icon"] = {
 					["iconSource"] = -1,
 					["authorOptions"] = {
 					},
@@ -4215,9 +4578,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -4225,19 +4588,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PowerWordShield',\n            'Interface\\\\Icons\\\\Spell_Holy_Renew',\n            'Interface\\\\Icons\\\\Spell_Holy_FlashHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_GreaterHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_PrayerOfHealing02',\n            'Interface\\\\Icons\\\\Spell_Holy_InnerFire',\n            'Interface\\\\Icons\\\\Spell_Holy_WordFortitude',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineSpirit',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordPain',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordDominate',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n            'Interface\\\\Icons\\\\Spell_Frost_FrostBolt02',\n            'Interface\\\\Icons\\\\Spell_Fire_FlameBolt',\n            'Interface\\\\Icons\\\\Spell_Nature_Lightning',\n            'Interface\\\\Icons\\\\Spell_Nature_Rejuvenation',\n        }\n        \n        for i = 1, 10 do\n            states:Update(tostring(i), {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 5 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\Spell_Shadow_ChillTouch',\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -4248,20 +4611,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -4273,7 +4636,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -4282,12 +4645,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
-					["height"] = 30,
+					["height"] = 33,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -4299,7 +4662,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -4307,31 +4670,35 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
+					["cooldown"] = false,
 					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Target Raid Debuffs",
-					["uid"] = "XKNDNH3Zmzn",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 42,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Target Raid Debuffs Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["icon"] = true,
+					["parent"] = "Anchor: H Main Panel",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: H Main Panel Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 37,
+					["zoom"] = 0.3,
+					["uid"] = "6r9RAEfUCSc",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -4346,13 +4713,9 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["information"] = {
 					},
+					["xOffset"] = 0,
 				},
 				["Anchor: External Defensives"] = {
 					["arcLength"] = 360,
@@ -4377,15 +4740,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -4394,7 +4757,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -4404,37 +4767,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["yOffset"] = 33,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["rotation"] = 0,
 					["fullCircle"] = true,
-					["stagger"] = 0,
+					["gridType"] = "RD",
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
+					["sortHybridTable"] = {
+						["Anchor: External Defensives Icon"] = false,
 					},
+					["anchorFrameFrame"] = "ElvUF_Player",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -4446,31 +4810,31 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "(zY42R27Xky",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["limit"] = 5,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["sort"] = "none",
-					["gridWidth"] = 5,
 					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOMRIGHT",
+					["alpha"] = 1,
+					["grow"] = "LEFT",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
 					["radius"] = 200,
@@ -4478,161 +4842,20 @@ CrokUI:LoadData({
 					["parent"] = "Crok: Anchors: Full HD",
 					["tocversion"] = 30300,
 					["id"] = "Anchor: External Defensives",
-					["grow"] = "LEFT",
-					["alpha"] = 1,
+					["selfPoint"] = "BOTTOMRIGHT",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: External Defensives Icon"] = false,
-					},
-					["gridType"] = "RD",
-					["conditions"] = {
-					},
-					["information"] = {
-					},
-					["xOffset"] = 0,
-				},
-				["Anchor: Reminders Icons Urgent"] = {
-					["arcLength"] = 360,
-					["controlledChildren"] = {
-						"Anchor: Reminders Icon Urgent", -- [1]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\reminder_urgent_icons",
-					["anchorPoint"] = "TOPRIGHT",
-					["sharedFrameLevel"] = true,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["rowSpace"] = 1,
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["unit"] = "player",
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = 1,
-					["internalVersion"] = 90,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["align"] = "RIGHT",
-					["yOffset"] = -80,
-					["useLimit"] = false,
-					["rotation"] = 0,
-					["fullCircle"] = true,
-					["stagger"] = 0,
-					["subRegions"] = {
-					},
-					["space"] = -1,
+					["stepAngle"] = 15,
 					["config"] = {
 					},
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["uid"] = "fyEGqPCtqq3",
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["regionType"] = "dynamicgroup",
-					["animate"] = false,
-					["customGrow"] = "",
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
-					["borderSize"] = 2,
-					["sort"] = "none",
-					["gridWidth"] = 5,
-					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOM",
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["radius"] = 200,
-					["borderOffset"] = 4,
-					["parent"] = "Anchor: Reminders",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Reminders Icons Urgent",
-					["grow"] = "HORIZONTAL",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: Reminders Icon Urgent"] = false,
-					},
-					["gridType"] = "RD",
+					["uid"] = "(zY42R27Xky",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 33,
 				},
 				["Anchor: Consumables Bar Icon"] = {
 					["iconSource"] = -1,
@@ -4647,9 +4870,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -4657,19 +4880,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 7 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\INV_Alchemy_Elixir_04'\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 7 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\INV_Alchemy_Elixir_04'\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -4680,20 +4903,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -4705,7 +4928,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -4714,12 +4937,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 35,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -4731,7 +4954,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -4739,31 +4962,35 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
+					["cooldown"] = false,
 					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Consumables Bar",
-					["uid"] = "GmghDW0G(gn",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 40,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Consumables Bar Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["icon"] = true,
+					["parent"] = "Anchor: Consumables Bar",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Consumables Bar Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 40,
+					["zoom"] = 0.3,
+					["uid"] = "GmghDW0G(gn",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -4778,13 +5005,1334 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: H Minor Panel Icon"] = {
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PowerWordShield',\n            'Interface\\\\Icons\\\\Spell_Holy_Renew',\n            'Interface\\\\Icons\\\\Spell_Holy_FlashHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_GreaterHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_PrayerOfHealing02',\n            'Interface\\\\Icons\\\\Spell_Holy_InnerFire',\n            'Interface\\\\Icons\\\\Spell_Holy_WordFortitude',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineSpirit',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordPain',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordDominate',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n            'Interface\\\\Icons\\\\Spell_Frost_FrostBolt02',\n            'Interface\\\\Icons\\\\Spell_Fire_FlameBolt',\n            'Interface\\\\Icons\\\\Spell_Nature_Lightning',\n            'Interface\\\\Icons\\\\Spell_Nature_Rejuvenation',\n        }\n        \n        for i = 1, 12 do\n            states:Update(tostring(i), {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [2]
+					},
+					["height"] = 30,
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
+					["cooldown"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Anchor: H Minor Cooldowns",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: H Minor Panel Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "mAtIgE76haL",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: Healer Panels"] = {
+					["controlledChildren"] = {
+						"Anchor: H Top Panel", -- [1]
+						"Anchor: H Resource Bars", -- [2]
+						"Anchor: H Main Panel", -- [3]
+						"Anchor: H Minor Cooldowns", -- [4]
+						"Anchor: H Cast Bar", -- [5]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["authorOptions"] = {
+					},
+					["preferToUpdate"] = true,
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\healer.tga",
+					["anchorPoint"] = "CENTER",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["debuffType"] = "HELPFUL",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["internalVersion"] = 90,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["subRegions"] = {
+					},
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["scale"] = 1,
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "group",
+					["borderSize"] = 2,
+					["borderOffset"] = 4,
+					["xOffset"] = 0,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Healer Panels",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "UIPARENT",
+					["borderInset"] = 1,
+					["uid"] = "DcbYuY5sNZd",
+					["frameStrata"] = 1,
+					["parent"] = "Anchor: Class Packs",
+					["selfPoint"] = "CENTER",
+					["conditions"] = {
+					},
+					["information"] = {
+					},
+					["yOffset"] = 0,
+				},
+				["Anchor: Consumables Bar"] = {
+					["arcLength"] = 360,
+					["controlledChildren"] = {
+						"Anchor: Consumables Bar Icon", -- [1]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["authorOptions"] = {
+					},
+					["preferToUpdate"] = true,
+					["groupIcon"] = "Interface\\Icons\\INV_Alchemy_Elixir_04",
+					["anchorPoint"] = "BOTTOMLEFT",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["rowSpace"] = -1,
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["debuffType"] = "HELPFUL",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = -1,
+					["internalVersion"] = 90,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["align"] = "RIGHT",
+					["xOffset"] = -10,
+					["useLimit"] = false,
+					["rotation"] = 0,
+					["fullCircle"] = true,
+					["gridType"] = "LU",
+					["subRegions"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: Consumables Bar Icon"] = false,
+					},
+					["anchorFrameFrame"] = "ElvUF_Player",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["borderInset"] = 1,
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["limit"] = 5,
+					["animate"] = false,
+					["customGrow"] = "",
+					["scale"] = 1,
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "dynamicgroup",
+					["borderSize"] = 2,
+					["sort"] = "none",
+					["frameStrata"] = 1,
+					["alpha"] = 1,
+					["grow"] = "GRID",
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["radius"] = 200,
+					["borderOffset"] = 4,
+					["parent"] = "Crok: Anchors: Full HD",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Consumables Bar",
+					["selfPoint"] = "BOTTOMRIGHT",
+					["gridWidth"] = 5,
+					["anchorFrameType"] = "SELECTFRAME",
+					["stepAngle"] = 15,
+					["config"] = {
+					},
+					["uid"] = "guLIt39VPyQ",
+					["space"] = -1,
+					["stagger"] = 0,
+					["conditions"] = {
+					},
+					["information"] = {
+					},
+					["yOffset"] = 0,
+				},
+				["Anchor: Equipped Items"] = {
+					["arcLength"] = 360,
+					["controlledChildren"] = {
+						"Anchor: Equipped Items Icon", -- [1]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["authorOptions"] = {
+					},
+					["preferToUpdate"] = true,
+					["groupIcon"] = "Interface\\Icons\\inv_jewelry_trinket_04",
+					["anchorPoint"] = "TOPRIGHT",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["rowSpace"] = 1,
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["debuffType"] = "HELPFUL",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = 1,
+					["internalVersion"] = 90,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["align"] = "RIGHT",
+					["xOffset"] = 0,
+					["useLimit"] = false,
+					["rotation"] = 0,
+					["fullCircle"] = true,
+					["gridType"] = "RD",
+					["subRegions"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: Equipped Items Icon"] = false,
+					},
+					["anchorFrameFrame"] = "ElvUF_Player",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["borderInset"] = 1,
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["limit"] = 5,
+					["animate"] = false,
+					["customGrow"] = "",
+					["scale"] = 1,
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "dynamicgroup",
+					["borderSize"] = 2,
+					["sort"] = "none",
+					["frameStrata"] = 1,
+					["alpha"] = 1,
+					["grow"] = "LEFT",
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["radius"] = 200,
+					["borderOffset"] = 4,
+					["parent"] = "Crok: Anchors: Full HD",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Equipped Items",
+					["selfPoint"] = "BOTTOMRIGHT",
+					["gridWidth"] = 5,
+					["anchorFrameType"] = "SELECTFRAME",
+					["stepAngle"] = 15,
+					["config"] = {
+					},
+					["uid"] = "NW)9IveV1Q6",
+					["space"] = -1,
+					["stagger"] = 0,
+					["conditions"] = {
+					},
+					["information"] = {
+					},
+					["yOffset"] = -1,
+				},
+				["Anchor: DT Minor Cooldowns"] = {
+					["arcLength"] = 360,
+					["controlledChildren"] = {
+						"Anchor: DT Minor Panel Icon", -- [1]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["authorOptions"] = {
+					},
+					["preferToUpdate"] = true,
+					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\minor_cooldowns.tga",
+					["anchorPoint"] = "BOTTOMLEFT",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["rowSpace"] = 1,
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["debuffType"] = "HELPFUL",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = 1,
+					["internalVersion"] = 90,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["align"] = "RIGHT",
+					["xOffset"] = 0,
+					["rotation"] = 0,
+					["useLimit"] = false,
+					["fullCircle"] = true,
+					["subRegions"] = {
+					},
+					["gridType"] = "RD",
+					["grow"] = "HORIZONTAL",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["borderInset"] = 1,
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["config"] = {
+					},
+					["animate"] = false,
+					["customGrow"] = "",
+					["scale"] = 1,
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "dynamicgroup",
+					["borderSize"] = 2,
+					["limit"] = 5,
+					["sortHybridTable"] = {
+						["Anchor: DT Minor Panel Icon"] = false,
+					},
+					["gridWidth"] = 5,
+					["alpha"] = 1,
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["sort"] = "none",
+					["borderOffset"] = 4,
+					["radius"] = 200,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: DT Minor Cooldowns",
+					["selfPoint"] = "BOTTOM",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["space"] = -1,
+					["uid"] = "qFSThxE9gDf",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: DPS/Tank Panels",
+					["conditions"] = {
+					},
+					["information"] = {
+					},
+					["yOffset"] = -378,
+				},
+				["Anchor: DT Minor Panel Icon"] = {
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [2]
+					},
+					["height"] = 30,
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["cooldown"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Anchor: DT Minor Cooldowns",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: DT Minor Panel Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "HuY0VKdl)BP",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: DT Top Panel"] = {
+					["arcLength"] = 360,
+					["controlledChildren"] = {
+						"Anchor: DT Top Panel Icon", -- [1]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["authorOptions"] = {
+					},
+					["preferToUpdate"] = true,
+					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\buffs_panel.tga",
+					["anchorPoint"] = "BOTTOMLEFT",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["rowSpace"] = 1,
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["debuffType"] = "HELPFUL",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = 1,
+					["internalVersion"] = 90,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["align"] = "RIGHT",
+					["xOffset"] = 0,
+					["rotation"] = 0,
+					["useLimit"] = false,
+					["fullCircle"] = true,
+					["subRegions"] = {
+					},
+					["gridType"] = "RD",
+					["grow"] = "HORIZONTAL",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["borderInset"] = 1,
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["config"] = {
+					},
+					["animate"] = false,
+					["customGrow"] = "",
+					["scale"] = 1,
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "dynamicgroup",
+					["borderSize"] = 2,
+					["limit"] = 5,
+					["sortHybridTable"] = {
+						["Anchor: DT Top Panel Icon"] = false,
+					},
+					["gridWidth"] = 5,
+					["alpha"] = 1,
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["sort"] = "none",
+					["borderOffset"] = 4,
+					["radius"] = 200,
+					["tocversion"] = 30300,
+					["id"] = "Anchor: DT Top Panel",
+					["selfPoint"] = "BOTTOM",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["space"] = -1,
+					["uid"] = "zLwjOT3RoRB",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: DPS/Tank Panels",
+					["conditions"] = {
+					},
+					["information"] = {
+					},
+					["yOffset"] = -202,
+				},
+				["Anchor: H Top Panel Icon"] = {
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [2]
+					},
+					["height"] = 30,
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["cooldown"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Anchor: H Top Panel",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: H Top Panel Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 35,
+					["zoom"] = 0.3,
+					["uid"] = "SMw0jWx3f27",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
+				},
+				["Anchor: DT Swing Timer"] = {
+					["sparkWidth"] = 10,
+					["iconSource"] = -1,
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "custom",
+								["custom_type"] = "stateupdate",
+								["custom_hide"] = "timed",
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
+								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
+								["spellIds"] = {
+								},
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["icon_color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["enableGradient"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+						0, -- [3]
+						100, -- [4]
+					},
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["barColor"] = {
+						0.7215686274509801, -- [1]
+						0.81960784313725, -- [2]
+						0.94901960784314, -- [3]
+						0.90000000596046, -- [4]
+					},
+					["desaturate"] = false,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
+					["sparkOffsetY"] = 0,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subforeground",
+						}, -- [2]
+						{
+							["border_offset"] = 0,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [3]
+					},
+					["gradientOrientation"] = "HORIZONTAL",
+					["textureSource"] = "LSM",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["sparkBlendMode"] = "ADD",
+					["useAdjustededMax"] = false,
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["icon"] = false,
+					["selfPoint"] = "CENTER",
+					["height"] = 11,
+					["sparkColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["config"] = {
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["parent"] = "Anchor: DT Resource Bars",
+					["anchorFrameType"] = "SCREEN",
+					["icon_side"] = "RIGHT",
+					["alpha"] = 1,
+					["internalVersion"] = 90,
+					["sparkHeight"] = 30,
+					["texture"] = "Merfin Status Bar 1",
+					["id"] = "Anchor: DT Swing Timer",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["spark"] = false,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["frameStrata"] = 1,
+					["width"] = 309,
+					["preferToUpdate"] = true,
+					["uid"] = "nCeI6Bzdz3t",
+					["inverse"] = false,
+					["sparkOffsetX"] = 0,
+					["orientation"] = "HORIZONTAL",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["property"] = "alpha",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = -1,
+								["variable"] = "customcheck",
+								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
+							},
+						}, -- [1]
+					},
+					["information"] = {
+					},
+					["xOffset"] = 0,
 				},
 				["Crok: Anchors: Full HD"] = {
 					["controlledChildren"] = {
@@ -4819,15 +6367,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -4836,7 +6384,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -4845,20 +6393,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -4867,7 +6415,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -4879,7 +6427,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -4898,343 +6446,32 @@ CrokUI:LoadData({
 					["borderOffset"] = 4,
 					["tocversion"] = 30300,
 					["id"] = "Crok: Anchors: Full HD",
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["alpha"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["borderInset"] = 1,
 					["config"] = {
 					},
+					["borderInset"] = 1,
 					["uid"] = ")43EZvVrUZ)",
-					["selfPoint"] = "CENTER",
 					["frameStrata"] = 1,
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 					},
-					["xOffset"] = 0,
-				},
-				["Anchor: Healer Panels"] = {
-					["controlledChildren"] = {
-						"Anchor: H Top Panel", -- [1]
-						"Anchor: H Resource Bars", -- [2]
-						"Anchor: H Main Panel", -- [3]
-						"Anchor: H Minor Cooldowns", -- [4]
-						"Anchor: H Cast Bar", -- [5]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\healer.tga",
-					["anchorPoint"] = "CENTER",
-					["sharedFrameLevel"] = true,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["unit"] = "player",
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["internalVersion"] = 90,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["subRegions"] = {
-					},
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["scale"] = 1,
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["regionType"] = "group",
-					["borderSize"] = 2,
-					["borderOffset"] = 4,
 					["yOffset"] = 0,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Healer Panels",
-					["uid"] = "DcbYuY5sNZd",
-					["alpha"] = 1,
-					["anchorFrameType"] = "UIPARENT",
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["selfPoint"] = "CENTER",
-					["parent"] = "Anchor: Class Packs",
-					["frameStrata"] = 1,
-					["conditions"] = {
-					},
-					["information"] = {
-					},
-					["xOffset"] = 0,
 				},
-				["Anchor: DT Swing Timer"] = {
-					["sparkWidth"] = 10,
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["icon_color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["enableGradient"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-						0, -- [3]
-						100, -- [4]
-					},
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["barColor"] = {
-						0.7215686274509801, -- [1]
-						0.81960784313725, -- [2]
-						0.94901960784314, -- [3]
-						0.90000000596046, -- [4]
-					},
-					["desaturate"] = false,
-					["xOffset"] = 0,
-					["sparkOffsetY"] = 0,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subforeground",
-						}, -- [2]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_area"] = "bar",
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [3]
-					},
-					["gradientOrientation"] = "HORIZONTAL",
-					["textureSource"] = "LSM",
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["sparkBlendMode"] = "ADD",
-					["useAdjustededMax"] = false,
-					["information"] = {
-					},
-					["icon"] = false,
-					["selfPoint"] = "CENTER",
-					["sparkOffsetX"] = 0,
-					["uid"] = "nCeI6Bzdz3t",
-					["sparkColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["preferToUpdate"] = true,
-					["width"] = 309,
-					["icon_side"] = "RIGHT",
-					["frameStrata"] = 1,
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "Merfin Status Bar 1",
-					["sparkHidden"] = "NEVER",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Swing Timer",
-					["internalVersion"] = 90,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["parent"] = "Anchor: DT Resource Bars",
-					["config"] = {
-					},
-					["inverse"] = false,
-					["height"] = 11,
-					["orientation"] = "HORIZONTAL",
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
-				},
-				["Anchor: Equipped Items"] = {
+				["Anchor: Reminders Icons Urgent"] = {
 					["arcLength"] = 360,
 					["controlledChildren"] = {
-						"Anchor: Equipped Items Icon", -- [1]
+						"Anchor: Reminders Icon Urgent", -- [1]
 					},
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["authorOptions"] = {
 					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\Icons\\inv_jewelry_trinket_04",
+					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\reminder_urgent_icons",
 					["anchorPoint"] = "TOPRIGHT",
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
@@ -5248,15 +6485,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -5265,7 +6502,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -5275,175 +6512,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["yOffset"] = -1,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["rotation"] = 0,
 					["fullCircle"] = true,
-					["stagger"] = 0,
+					["gridType"] = "RD",
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
+					["sortHybridTable"] = {
+						["Anchor: Reminders Icon Urgent"] = false,
 					},
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["uid"] = "NW)9IveV1Q6",
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["regionType"] = "dynamicgroup",
-					["animate"] = false,
-					["customGrow"] = "",
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
-					["borderSize"] = 2,
-					["sort"] = "none",
-					["gridWidth"] = 5,
-					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOMRIGHT",
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["radius"] = 200,
-					["borderOffset"] = 4,
-					["parent"] = "Crok: Anchors: Full HD",
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Equipped Items",
-					["grow"] = "LEFT",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
 					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: Equipped Items Icon"] = false,
-					},
-					["gridType"] = "RD",
-					["conditions"] = {
-					},
-					["information"] = {
-					},
-					["xOffset"] = 0,
-				},
-				["Anchor: DT Minor Cooldowns"] = {
-					["arcLength"] = 360,
-					["controlledChildren"] = {
-						"Anchor: DT Minor Panel Icon", -- [1]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\minor_cooldowns.tga",
-					["anchorPoint"] = "BOTTOMLEFT",
-					["sharedFrameLevel"] = true,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["rowSpace"] = 1,
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["unit"] = "player",
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = 1,
-					["internalVersion"] = 90,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["align"] = "RIGHT",
-					["yOffset"] = -378,
-					["rotation"] = 0,
-					["useLimit"] = false,
-					["fullCircle"] = true,
-					["subRegions"] = {
-					},
-					["parent"] = "Anchor: DPS/Tank Panels",
-					["stagger"] = 0,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -5455,56 +6555,54 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["regionType"] = "dynamicgroup",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["uid"] = "qFSThxE9gDf",
+					["limit"] = 5,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
-					["limit"] = 5,
-					["space"] = -1,
+					["sort"] = "none",
 					["frameStrata"] = 1,
-					["gridWidth"] = 5,
+					["alpha"] = 1,
+					["grow"] = "HORIZONTAL",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOM",
-					["borderOffset"] = 4,
 					["radius"] = 200,
+					["borderOffset"] = 4,
+					["parent"] = "Anchor: Reminders",
 					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Minor Cooldowns",
-					["sort"] = "none",
-					["alpha"] = 1,
+					["id"] = "Anchor: Reminders Icons Urgent",
+					["selfPoint"] = "BOTTOM",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: DT Minor Panel Icon"] = false,
-					},
+					["stepAngle"] = 15,
 					["config"] = {
 					},
-					["borderInset"] = 1,
-					["grow"] = "HORIZONTAL",
-					["gridType"] = "RD",
+					["uid"] = "fyEGqPCtqq3",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = -80,
 				},
-				["Anchor: DT Minor Panel Icon"] = {
+				["Anchor: Target Raid Debuffs Icon"] = {
 					["iconSource"] = -1,
 					["authorOptions"] = {
 					},
@@ -5517,9 +6615,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -5527,19 +6625,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 5 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\Spell_Shadow_ChillTouch',\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -5550,20 +6648,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -5575,7 +6673,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -5584,12 +6682,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
 					["height"] = 30,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -5601,7 +6699,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -5609,31 +6707,35 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
+					["cooldown"] = false,
 					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: DT Minor Cooldowns",
-					["uid"] = "HuY0VKdl)BP",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Minor Panel Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["icon"] = true,
+					["parent"] = "Anchor: Target Raid Debuffs",
+					["config"] = {
+					},
+					["alpha"] = 1,
+					["cooldownTextDisabled"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Target Raid Debuffs Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 42,
+					["zoom"] = 0.3,
+					["uid"] = "XKNDNH3Zmzn",
+					["inverse"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -5648,316 +6750,21 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-				},
-				["Anchor: H Top Panel Icon"] = {
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\INV_Stone_04',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineIntervention',\n            'Interface\\\\Icons\\\\Ability_Warrior_ShieldWall',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n        }\n\n        for i = 1, 4 do\n            states:Update(tostring(i), {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true,\n                icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [2]
-					},
-					["height"] = 30,
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
 					["information"] = {
 					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: H Top Panel",
-					["uid"] = "SMw0jWx3f27",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: H Top Panel Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 				},
-				["Anchor: DT Top Panel"] = {
+				["Anchor: Raid Buff HUD"] = {
 					["arcLength"] = 360,
 					["controlledChildren"] = {
-						"Anchor: DT Top Panel Icon", -- [1]
+						"Anchor: Consumables Bar Icon 2", -- [1]
 					},
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["authorOptions"] = {
 					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\buffs_panel.tga",
-					["anchorPoint"] = "BOTTOMLEFT",
-					["sharedFrameLevel"] = true,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["rowSpace"] = 1,
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["unit"] = "player",
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = 1,
-					["internalVersion"] = 90,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["align"] = "RIGHT",
-					["yOffset"] = -202,
-					["rotation"] = 0,
-					["useLimit"] = false,
-					["fullCircle"] = true,
-					["subRegions"] = {
-					},
-					["parent"] = "Anchor: DPS/Tank Panels",
-					["stagger"] = 0,
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["regionType"] = "dynamicgroup",
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["uid"] = "zLwjOT3RoRB",
-					["animate"] = false,
-					["customGrow"] = "",
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
-					["borderSize"] = 2,
-					["limit"] = 5,
-					["space"] = -1,
-					["frameStrata"] = 1,
-					["gridWidth"] = 5,
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOM",
-					["borderOffset"] = 4,
-					["radius"] = 200,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Top Panel",
-					["sort"] = "none",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: DT Top Panel Icon"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "HORIZONTAL",
-					["gridType"] = "RD",
-					["conditions"] = {
-					},
-					["information"] = {
-					},
-					["xOffset"] = 0,
-				},
-				["Anchor: Consumables Bar"] = {
-					["arcLength"] = 360,
-					["controlledChildren"] = {
-						"Anchor: Consumables Bar Icon", -- [1]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\Icons\\INV_Alchemy_Elixir_04",
-					["anchorPoint"] = "BOTTOMLEFT",
+					["groupIcon"] = "Interface\\Icons\\Spell_Holy_PrayerOfFortitude",
+					["anchorPoint"] = "BOTTOMRIGHT",
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -5970,15 +6777,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -5987,7 +6794,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -5997,37 +6804,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["useLimit"] = false,
 					["rotation"] = 0,
 					["fullCircle"] = true,
-					["stagger"] = 0,
+					["gridType"] = "LD",
 					["subRegions"] = {
 					},
-					["space"] = -1,
-					["config"] = {
+					["sortHybridTable"] = {
+						["Anchor: Consumables Bar Icon 2"] = false,
 					},
+					["anchorFrameFrame"] = "Minimap",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -6039,55 +6847,54 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "guLIt39VPyQ",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["regionType"] = "dynamicgroup",
+					["limit"] = 5,
 					["animate"] = false,
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["sort"] = "none",
-					["gridWidth"] = 5,
 					["frameStrata"] = 1,
-					["selfPoint"] = "BOTTOMRIGHT",
+					["alpha"] = 1,
+					["grow"] = "GRID",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
 					["radius"] = 200,
 					["borderOffset"] = 4,
 					["parent"] = "Crok: Anchors: Full HD",
 					["tocversion"] = 30300,
-					["id"] = "Anchor: Consumables Bar",
-					["grow"] = "GRID",
-					["alpha"] = 1,
+					["id"] = "Anchor: Raid Buff HUD",
+					["selfPoint"] = "TOPRIGHT",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SELECTFRAME",
-					["limit"] = 5,
-					["borderInset"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["sortHybridTable"] = {
-						["Anchor: Consumables Bar Icon"] = false,
+					["stepAngle"] = 15,
+					["config"] = {
 					},
-					["gridType"] = "LU",
+					["uid"] = "oig3J(GnLJr",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = -10,
+					["yOffset"] = -25,
 				},
-				["Anchor: H Minor Panel Icon"] = {
+				["Anchor: Reminders Icon"] = {
 					["iconSource"] = -1,
 					["authorOptions"] = {
 					},
@@ -6100,9 +6907,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -6110,19 +6917,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = 'Interface\\\\Icons\\\\Ability_Mage_MoltenArmor'\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PowerWordShield',\n            'Interface\\\\Icons\\\\Spell_Holy_Renew',\n            'Interface\\\\Icons\\\\Spell_Holy_FlashHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_GreaterHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_PrayerOfHealing02',\n            'Interface\\\\Icons\\\\Spell_Holy_InnerFire',\n            'Interface\\\\Icons\\\\Spell_Holy_WordFortitude',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineSpirit',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordPain',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordDominate',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n            'Interface\\\\Icons\\\\Spell_Frost_FrostBolt02',\n            'Interface\\\\Icons\\\\Spell_Fire_FlameBolt',\n            'Interface\\\\Icons\\\\Spell_Nature_Lightning',\n            'Interface\\\\Icons\\\\Spell_Nature_Rejuvenation',\n        }\n        \n        for i = 1, 12 do\n            states:Update(tostring(i), {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -6133,20 +6940,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -6158,7 +6965,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -6167,12 +6974,12 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 					},
-					["height"] = 30,
+					["height"] = 45,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -6184,7 +6991,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -6192,606 +6999,35 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: H Minor Cooldowns",
-					["uid"] = "mAtIgE76haL",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: H Minor Panel Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
-					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-				},
-				["Anchor: H Main Panel Icon"] = {
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PowerWordShield',\n            'Interface\\\\Icons\\\\Spell_Holy_Renew',\n            'Interface\\\\Icons\\\\Spell_Holy_FlashHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_GreaterHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_PrayerOfHealing02',\n            'Interface\\\\Icons\\\\Spell_Holy_InnerFire',\n            'Interface\\\\Icons\\\\Spell_Holy_WordFortitude',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineSpirit',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordPain',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordDominate',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n            'Interface\\\\Icons\\\\Spell_Frost_FrostBolt02',\n            'Interface\\\\Icons\\\\Spell_Fire_FlameBolt',\n            'Interface\\\\Icons\\\\Spell_Nature_Lightning',\n            'Interface\\\\Icons\\\\Spell_Nature_Rejuvenation',\n        }\n        \n        for i = 1, 10 do\n            states:Update(tostring(i), {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [2]
-					},
-					["height"] = 33,
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: H Main Panel",
-					["uid"] = "6r9RAEfUCSc",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 37,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: H Main Panel Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
 					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-				},
-				["Anchor: H Cast Bar"] = {
-					["sparkWidth"] = 2,
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = -216,
-					["anchorPoint"] = "CENTER",
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["icon_color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["enableGradient"] = false,
+					["preferToUpdate"] = true,
+					["icon"] = true,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
-						0, -- [3]
-						100, -- [4]
 					},
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["barColor"] = {
-						0.14117647058824, -- [1]
-						0.14117647058824, -- [2]
-						0.14117647058824, -- [3]
-						1, -- [4]
-					},
-					["desaturate"] = false,
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["sparkOffsetY"] = 0,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subforeground",
-						}, -- [2]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_area"] = "bar",
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [3]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "%p",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "RIGHT",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_text_format_p_time_format"] = 0,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = -1,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
-							["text_text_format_n_format"] = "none",
-							["anchor_point"] = "INNER_RIGHT",
-							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [4]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "Cast Name",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "LEFT",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_text_format_p_time_format"] = 0,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 1,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
-							["text_text_format_n_format"] = "none",
-							["anchor_point"] = "INNER_LEFT",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [5]
-					},
-					["gradientOrientation"] = "HORIZONTAL",
-					["textureSource"] = "LSM",
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["sparkBlendMode"] = "ADD",
-					["useAdjustededMax"] = false,
-					["displayIcon"] = "Interface\\Icons\\Spell_Frost_FrostBolt02",
-					["preferToUpdate"] = true,
-					["internalVersion"] = 90,
-					["icon"] = true,
-					["uid"] = "fxG15(7fMDZ",
-					["sparkColor"] = {
-						0.6156862745098, -- [1]
-						0.6156862745098, -- [2]
-						0.6156862745098, -- [3]
-						1, -- [4]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["width"] = 496,
-					["alpha"] = 1,
-					["icon_side"] = "LEFT",
-					["parent"] = "Anchor: Healer Panels",
-					["sparkHidden"] = "NEVER",
-					["sparkHeight"] = 23,
-					["texture"] = "Merfin Status Bar 1",
-					["zoom"] = 0,
-					["sparkTexture"] = "Interface\\AddOns\\WeakAuras\\Media\\Textures\\Square_FullWhite",
-					["spark"] = true,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: H Cast Bar",
-					["sparkOffsetX"] = 0,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["height"] = 25,
+					["parent"] = "Anchor: Reminders Icons",
 					["config"] = {
 					},
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["orientation"] = "HORIZONTAL",
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["backgroundColor"] = {
-						0.6156862745098, -- [1]
-						0.6156862745098, -- [2]
-						0.6156862745098, -- [3]
-						0.80000001192093, -- [4]
-					},
-				},
-				["Anchor: External Defensives Icon"] = {
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PainSupression',\n            'Interface\\\\Icons\\\\Spell_Holy_PainSupression', \n            'Interface\\\\Icons\\\\Spell_Holy_PainSupression',\n        }\n        \n        for i = 1, 3 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [2]
-					},
-					["height"] = 30,
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: External Defensives",
-					["uid"] = "vPXelxhYfUp",
+					["alpha"] = 1,
 					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: External Defensives Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Reminders Icon",
+					["frameStrata"] = 1,
+					["useCooldownModRate"] = true,
+					["width"] = 50,
+					["zoom"] = 0.3,
+					["uid"] = "AHILDsG(fnP",
 					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
+					["url"] = "https://discord.gg/merfin",
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -6806,165 +7042,9 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-				},
-				["Anchor: Equipped Items Icon"] = {
-					["iconSource"] = -1,
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\inv_jewelry_trinket_04', \n            'Interface\\\\Icons\\\\inv_jewelry_trinket_04',\n            \n        }\n        \n        for i = 1, 2 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [2]
-					},
-					["height"] = 30,
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
 					["information"] = {
 					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: Equipped Items",
-					["uid"] = "m5MCQw6QI7g",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 35,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Equipped Items Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 				},
 				["Anchor: H Resource Bars"] = {
 					["arcLength"] = 360,
@@ -6990,15 +7070,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -7007,7 +7087,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -7017,33 +7097,33 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "CENTER",
 					["rotation"] = 0,
-					["yOffset"] = -173,
+					["xOffset"] = 0,
 					["subRegions"] = {
 					},
 					["useLimit"] = false,
 					["fullCircle"] = true,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -7055,55 +7135,55 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["parent"] = "Anchor: Healer Panels",
+					["gridType"] = "RD",
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["stagger"] = 0,
+					["grow"] = "UP",
 					["animate"] = false,
-					["regionType"] = "dynamicgroup",
+					["borderInset"] = 1,
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["uid"] = "DSmivCnuE91",
-					["space"] = -1,
-					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: H Power Bar"] = false,
+						["Anchor: H Swing Timer"] = false,
+					},
 					["gridWidth"] = 5,
+					["alpha"] = 1,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOM",
+					["sort"] = "none",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
 					["id"] = "Anchor: H Resource Bars",
-					["sort"] = "none",
-					["alpha"] = 1,
+					["selfPoint"] = "BOTTOM",
+					["frameStrata"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: H Swing Timer"] = false,
-						["Anchor: H Power Bar"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "UP",
-					["gridType"] = "RD",
+					["space"] = -1,
+					["uid"] = "DSmivCnuE91",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Anchor: Healer Panels",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = -173,
 				},
 				["Anchor: Licious Loot Popups"] = {
 					["sparkWidth"] = 10,
@@ -7118,9 +7198,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["icon_color"] = {
@@ -7142,7 +7222,7 @@ CrokUI:LoadData({
 					["sparkOffsetY"] = 0,
 					["gradientOrientation"] = "HORIZONTAL",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -7154,7 +7234,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -7187,19 +7267,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 1 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true, \n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 1 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true, \n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -7213,20 +7293,20 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -7241,17 +7321,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -7268,8 +7348,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = false,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_format"] = "timed",
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = -1,
 							["text_color"] = {
@@ -7281,15 +7361,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_format"] = 0,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_format"] = 0,
 							["anchor_point"] = "RIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_legacy_floor"] = false,
 						}, -- [4]
 					},
 					["height"] = 40,
@@ -7297,307 +7377,46 @@ CrokUI:LoadData({
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["zoom"] = 0.3,
-					["cooldown"] = true,
-					["anchorFrameFrame"] = "Minimap",
-					["uid"] = "jVpxALfMbr0",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["icon_side"] = "RIGHT",
-					["preferToUpdate"] = true,
-					["sparkHeight"] = 30,
-					["anchorFrameParent"] = false,
-					["parent"] = "Crok: Anchors: Full HD",
-					["width"] = 275,
-					["useCooldownModRate"] = true,
-					["semver"] = "2.0.11",
-					["id"] = "Anchor: Licious Loot Popups",
-					["sparkHidden"] = "NEVER",
-					["xOffset"] = 0,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["icon"] = true,
-					["information"] = {
-						["forceEvents"] = false,
-					},
-					["inverse"] = false,
-					["exrtLastSync"] = 1750112497,
-					["orientation"] = "HORIZONTAL",
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["property"] = "alpha",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = -1,
-								["variable"] = "customcheck",
-								["value"] = "function()\n    return not WeakAuras.IsOptionsOpen()\nend",
-							},
-						}, -- [1]
-					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
 					["backgroundColor"] = {
 						0, -- [1]
 						0, -- [2]
 						0, -- [3]
 						0.5, -- [4]
 					},
-				},
-				["Anchor: DT Cast Bar"] = {
-					["sparkWidth"] = 2,
-					["iconSource"] = -1,
-					["authorOptions"] = {
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = -322,
-					["anchorPoint"] = "CENTER",
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
-					["url"] = "https://discord.gg/merfin",
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-						},
-						["finish"] = {
-						},
+					["anchorFrameFrame"] = "Minimap",
+					["uid"] = "jVpxALfMbr0",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["exrtLastSync"] = 1750112497,
+					["icon_side"] = "RIGHT",
+					["preferToUpdate"] = true,
+					["information"] = {
+						["forceEvents"] = false,
 					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "custom",
-								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
-								["spellIds"] = {
-								},
-								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        states:Update('', {\n                progressType   = 'timed',\n                duration       = duration,\n                expirationTime = duration + GetTime(),\n                autoHide       = true, \n        })\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["icon_color"] = {
+					["sparkHeight"] = 30,
+					["icon"] = true,
+					["anchorFrameType"] = "SELECTFRAME",
+					["frameStrata"] = 1,
+					["semver"] = "2.0.11",
+					["xOffset"] = 0,
+					["id"] = "Anchor: Licious Loot Popups",
+					["sparkHidden"] = "NEVER",
+					["useCooldownModRate"] = true,
+					["width"] = 275,
+					["parent"] = "Crok: Anchors: Full HD",
+					["anchorFrameParent"] = false,
+					["inverse"] = false,
+					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["enableGradient"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-						0, -- [3]
-						100, -- [4]
-					},
-					["animation"] = {
-						["start"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["barColor"] = {
-						0.14117647058824, -- [1]
-						0.14117647058824, -- [2]
-						0.14117647058824, -- [3]
-						1, -- [4]
-					},
-					["desaturate"] = false,
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["sparkOffsetY"] = 0,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subforeground",
-						}, -- [2]
-						{
-							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_area"] = "bar",
-							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
-						}, -- [3]
-						{
-							["text_shadowXOffset"] = 1,
-							["text_text"] = "%p",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "RIGHT",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_text_format_p_time_format"] = 0,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = -1,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
-							["text_shadowYOffset"] = -1,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
-							["text_text_format_n_format"] = "none",
-							["anchor_point"] = "INNER_RIGHT",
-							["text_fontSize"] = 17,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [4]
-						{
-							["text_shadowXOffset"] = 1,
-							["text_text"] = "Cast Name",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "LEFT",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_text_format_p_time_format"] = 0,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 1,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_anchorYOffset"] = 0,
-							["text_shadowYOffset"] = -1,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
-							["text_text_format_n_format"] = "none",
-							["anchor_point"] = "INNER_LEFT",
-							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [5]
-					},
-					["gradientOrientation"] = "HORIZONTAL",
-					["textureSource"] = "LSM",
-					["load"] = {
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["sparkBlendMode"] = "ADD",
-					["useAdjustededMax"] = false,
-					["displayIcon"] = "Interface\\Icons\\Spell_Frost_FrostBolt02",
-					["preferToUpdate"] = true,
-					["internalVersion"] = 90,
-					["icon"] = true,
-					["uid"] = "YnRHCuepHZA",
-					["sparkColor"] = {
-						0.6156862745098, -- [1]
-						0.6156862745098, -- [2]
-						0.6156862745098, -- [3]
-						1, -- [4]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["width"] = 358,
-					["alpha"] = 1,
-					["icon_side"] = "LEFT",
-					["parent"] = "Anchor: DPS/Tank Panels",
-					["sparkHidden"] = "NEVER",
-					["sparkHeight"] = 33,
-					["texture"] = "Merfin Status Bar 1",
-					["zoom"] = 0,
-					["sparkTexture"] = "Interface\\AddOns\\WeakAuras\\Media\\Textures\\Square_FullWhite",
-					["spark"] = true,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Cast Bar",
-					["sparkOffsetX"] = 0,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["height"] = 35,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
@@ -7613,30 +7432,20 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["backgroundColor"] = {
-						0.6156862745098, -- [1]
-						0.6156862745098, -- [2]
-						0.6156862745098, -- [3]
-						0.80000001192093, -- [4]
-					},
+					["cooldown"] = true,
+					["zoom"] = 0.3,
 				},
-				["Anchor: Reminders Texts"] = {
+				["Anchor: Reminders Icons"] = {
 					["arcLength"] = 360,
 					["controlledChildren"] = {
-						"Anchor: Reminders Text", -- [1]
+						"Anchor: Reminders Icon", -- [1]
 					},
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["authorOptions"] = {
 					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\reminder_texts",
-					["anchorPoint"] = "CENTER",
+					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\reminder_icons",
+					["anchorPoint"] = "TOPRIGHT",
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -7649,15 +7458,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -7666,7 +7475,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -7676,33 +7485,38 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
-					["align"] = "CENTER",
+					["align"] = "RIGHT",
+					["xOffset"] = 0,
+					["useLimit"] = false,
 					["rotation"] = 0,
-					["yOffset"] = 0,
+					["fullCircle"] = true,
+					["gridType"] = "RD",
 					["subRegions"] = {
 					},
-					["useLimit"] = false,
-					["fullCircle"] = true,
+					["sortHybridTable"] = {
+						["Anchor: Reminders Icon"] = false,
+					},
+					["anchorFrameFrame"] = "ElvUF_Player",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -7714,56 +7528,194 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["parent"] = "Anchor: Reminders",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["stagger"] = 0,
+					["limit"] = 5,
 					["animate"] = false,
-					["regionType"] = "dynamicgroup",
+					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
-					["limit"] = 5,
-					["uid"] = "m2V5jmtfuRv",
-					["space"] = 2,
-					["frameStrata"] = 1,
-					["gridWidth"] = 5,
-					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "CENTER",
-					["borderOffset"] = 4,
-					["radius"] = 200,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: Reminders Texts",
 					["sort"] = "none",
+					["frameStrata"] = 1,
 					["alpha"] = 1,
+					["grow"] = "HORIZONTAL",
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["radius"] = 200,
+					["borderOffset"] = 4,
+					["parent"] = "Anchor: Reminders",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Reminders Icons",
+					["selfPoint"] = "BOTTOM",
+					["gridWidth"] = 5,
 					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: Reminders Text"] = false,
-					},
+					["stepAngle"] = 15,
 					["config"] = {
 					},
-					["borderInset"] = 1,
-					["grow"] = "VERTICAL",
-					["gridType"] = "RD",
+					["uid"] = "rjE0QtSTGb8",
+					["space"] = -1,
+					["stagger"] = 0,
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 320,
 				},
-				["Anchor: DT Main Panel Icon"] = {
+				["Anchor: Target Raid Debuffs"] = {
+					["arcLength"] = 360,
+					["controlledChildren"] = {
+						"Anchor: Target Raid Debuffs Icon", -- [1]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["authorOptions"] = {
+					},
+					["preferToUpdate"] = true,
+					["groupIcon"] = "Interface\\Icons\\Spell_Shadow_ChillTouch",
+					["anchorPoint"] = "TOPLEFT",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["rowSpace"] = 1,
+					["url"] = "https://discord.gg/merfin",
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["debuffType"] = "HELPFUL",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = 1,
+					["internalVersion"] = 90,
+					["animation"] = {
+						["start"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["duration_type"] = "seconds",
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["align"] = "RIGHT",
+					["xOffset"] = 0,
+					["useLimit"] = false,
+					["rotation"] = 0,
+					["fullCircle"] = true,
+					["gridType"] = "RD",
+					["subRegions"] = {
+					},
+					["sortHybridTable"] = {
+						["Anchor: Target Raid Debuffs Icon"] = false,
+					},
+					["anchorFrameFrame"] = "ElvUF_Target",
+					["load"] = {
+						["size"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["borderInset"] = 1,
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["limit"] = 5,
+					["animate"] = false,
+					["customGrow"] = "",
+					["scale"] = 1,
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["regionType"] = "dynamicgroup",
+					["borderSize"] = 2,
+					["sort"] = "none",
+					["frameStrata"] = 1,
+					["alpha"] = 1,
+					["grow"] = "RIGHT",
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["radius"] = 200,
+					["borderOffset"] = 4,
+					["parent"] = "Crok: Anchors: Full HD",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Target Raid Debuffs",
+					["selfPoint"] = "BOTTOMLEFT",
+					["gridWidth"] = 5,
+					["anchorFrameType"] = "SELECTFRAME",
+					["stepAngle"] = 15,
+					["config"] = {
+					},
+					["uid"] = "xMm4JzI9ns9",
+					["space"] = -1,
+					["stagger"] = 0,
+					["conditions"] = {
+					},
+					["information"] = {
+					},
+					["yOffset"] = -1,
+				},
+				["Anchor: Paladin Auras Icon"] = {
 					["iconSource"] = -1,
 					["authorOptions"] = {
 					},
@@ -7776,9 +7728,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -7786,19 +7738,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "stateupdate",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "timed",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        for i = 1, 5 do\n            states:Update(i, {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n            })\n        end\n    end\nend",
 								["events"] = "WA_DELAYED_PLAYER_ENTERING_WORLD",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["custom"] = "function(states, event)\n    if event == 'OPTIONS' or event == 'WA_DELAYED_PLAYER_ENTERING_WORLD' then\n        local duration = event == 'OPTIONS' and 5 or 0.1\n        local icons = {\n            'Interface\\\\Icons\\\\Spell_Holy_PowerWordShield',\n            'Interface\\\\Icons\\\\Spell_Holy_Renew',\n            'Interface\\\\Icons\\\\Spell_Holy_FlashHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_GreaterHeal',\n            'Interface\\\\Icons\\\\Spell_Holy_PrayerOfHealing02',\n            'Interface\\\\Icons\\\\Spell_Holy_InnerFire',\n            'Interface\\\\Icons\\\\Spell_Holy_WordFortitude',\n            'Interface\\\\Icons\\\\Spell_Holy_DivineSpirit',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordPain',\n            'Interface\\\\Icons\\\\Spell_Shadow_ShadowWordDominate',\n            'Interface\\\\Icons\\\\Spell_Shadow_UnholyFrenzy',\n            'Interface\\\\Icons\\\\Spell_Frost_FrostBolt02',\n            'Interface\\\\Icons\\\\Spell_Fire_FlameBolt',\n            'Interface\\\\Icons\\\\Spell_Nature_Lightning',\n            'Interface\\\\Icons\\\\Spell_Nature_Rejuvenation',\n        }\n        \n        for i = 1, 15 do\n            states:Update(tostring(i), {\n                    progressType   = 'timed',\n                    duration       = duration,\n                    expirationTime = duration + GetTime(),\n                    autoHide       = true,\n                    icon           = icons[i],\n            })\n        end\n    end\nend",
-								["names"] = {
-								},
-								["custom_hide"] = "timed",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -7809,20 +7761,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -7834,7 +7786,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -7843,12 +7795,57 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "%c",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_text_format_c_pad_max"] = 8,
+							["text_fixedWidth"] = 64,
+							["text_text_format_c_format"] = "Unit",
+							["rotateText"] = "NONE",
+							["text_text_format_c_color"] = "class",
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_fontType"] = "OUTLINE",
+							["text_fontSize"] = 13,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "LEFT",
+							["text_automaticWidth"] = "Auto",
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 2,
+							["text_font"] = "Merfin Font 1",
+							["text_text_format_c_abbreviate_max"] = 8,
+							["text_text_format_c_pad_mode"] = "left",
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_c_abbreviate"] = false,
+							["text_text_format_p_time_legacy_floor"] = false,
+							["text_text_format_p_time_format"] = 0,
+							["text_text_format_c_realm_name"] = "never",
+							["anchor_point"] = "RIGHT",
+							["text_text_format_p_time_precision"] = 1,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+						}, -- [3]
 					},
-					["height"] = 64,
+					["height"] = 27,
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -7860,39 +7857,21 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["information"] = {
-					},
-					["preferToUpdate"] = true,
-					["selfPoint"] = "CENTER",
-					["url"] = "https://discord.gg/merfin",
-					["parent"] = "Anchor: DT Main Panel",
-					["uid"] = "cWYQ)i60nUL",
-					["cooldownTextDisabled"] = false,
-					["zoom"] = 0.3,
-					["width"] = 64,
-					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Main Panel Icon",
-					["useCooldownModRate"] = true,
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["icon"] = true,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -7907,26 +7886,45 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["customText"] = "function()\n    return WeakAuras.me\nend",
+					["preferToUpdate"] = true,
+					["icon"] = true,
+					["config"] = {
 					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["cooldownTextDisabled"] = false,
+					["url"] = "https://discord.gg/merfin",
+					["tocversion"] = 30300,
+					["id"] = "Anchor: Paladin Auras Icon",
+					["parent"] = "Anchor: Paladin Auras",
+					["useCooldownModRate"] = true,
+					["width"] = 27,
+					["zoom"] = 0.3,
+					["uid"] = "FR)G(7M0HHY",
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_CrusaderAura",
+					["information"] = {
+					},
+					["xOffset"] = 0,
 				},
-				["Anchor: DT Resource Bars"] = {
+				["Anchor: Paladin Auras"] = {
 					["arcLength"] = 360,
 					["controlledChildren"] = {
-						"Anchor: DT Power Bar", -- [1]
-						"Anchor: DT Swing Timer", -- [2]
+						"Anchor: Paladin Auras Icon", -- [1]
 					},
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["authorOptions"] = {
 					},
 					["preferToUpdate"] = true,
-					["groupIcon"] = "Interface\\AddOns\\MerfinPlus\\Media\\icons\\WeakAuras\\resource_bars.tga",
-					["anchorPoint"] = "CENTER",
+					["groupIcon"] = "Interface\\Icons\\Spell_Holy_CrusaderAura",
+					["anchorPoint"] = "LEFT",
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -7939,15 +7937,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -7956,7 +7954,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -7966,33 +7964,35 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
-					["align"] = "CENTER",
+					["align"] = "LEFT",
+					["xOffset"] = 2,
 					["rotation"] = 0,
-					["yOffset"] = -228.00001887488,
-					["subRegions"] = {
-					},
 					["useLimit"] = false,
 					["fullCircle"] = true,
+					["subRegions"] = {
+					},
+					["gridType"] = "RD",
+					["grow"] = "UP",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -8004,58 +8004,58 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["parent"] = "Anchor: DPS/Tank Panels",
+					["borderInset"] = 1,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["stagger"] = 0,
+					["config"] = {
+					},
 					["animate"] = false,
-					["regionType"] = "dynamicgroup",
+					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["borderEdge"] = "Square Full White",
-					["stepAngle"] = 15,
+					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["uid"] = "dTvwlasF9qg",
-					["space"] = -1,
-					["frameStrata"] = 1,
+					["sortHybridTable"] = {
+						["Anchor: Paladin Auras Icon"] = false,
+					},
 					["gridWidth"] = 5,
+					["alpha"] = 1,
+					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
-					["selfPoint"] = "BOTTOM",
+					["sort"] = "none",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
-					["id"] = "Anchor: DT Resource Bars",
-					["sort"] = "none",
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["sortHybridTable"] = {
-						["Anchor: DT Swing Timer"] = false,
-						["Anchor: DT Power Bar"] = false,
-					},
-					["config"] = {
-					},
-					["borderInset"] = 1,
-					["grow"] = "UP",
-					["gridType"] = "RD",
+					["id"] = "Anchor: Paladin Auras",
+					["selfPoint"] = "BOTTOMLEFT",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "UIPARENT",
+					["space"] = 2,
+					["uid"] = "4teohVdXT)a",
+					["stepAngle"] = 15,
+					["stagger"] = 0,
+					["parent"] = "Crok: Anchors: Full HD",
 					["conditions"] = {
 					},
 					["information"] = {
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 40,
 				},
 			},
 			["name"] = "UI Anchors Full HD",
+			["root"] = "Crok: Anchors: Full HD",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

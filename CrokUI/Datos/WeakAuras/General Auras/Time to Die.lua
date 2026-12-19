@@ -3,7 +3,6 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/General Auras/Time to Die.lua",
 		["cat"] = "general",
 		["entry"] = {
-			["root"] = "Crok: Time to Die Target",
 			["displays"] = {
 				["Crok: Time to Die Target"] = {
 					["sparkWidth"] = 10,
@@ -13,11 +12,11 @@ CrokUI:LoadData({
 						{
 							["type"] = "input",
 							["default"] = "target",
-							["width"] = 1,
-							["key"] = "unit",
-							["length"] = 10,
-							["name"] = "Unit",
 							["useLength"] = false,
+							["name"] = "Unit",
+							["length"] = 10,
+							["key"] = "unit",
+							["width"] = 1,
 						}, -- [1]
 						{
 							["softMin"] = 0,
@@ -28,8 +27,8 @@ CrokUI:LoadData({
 							["min"] = 0,
 							["default"] = 0,
 							["softMax"] = 100,
-							["name"] = "%HP",
 							["key"] = "pctHP",
+							["name"] = "%HP",
 						}, -- [2]
 						{
 							["softMin"] = 0.1,
@@ -41,8 +40,8 @@ CrokUI:LoadData({
 							["min"] = 0.1,
 							["default"] = 0.2,
 							["softMax"] = 2,
-							["name"] = "Refresh Rate",
 							["key"] = "refreshRate",
+							["name"] = "Refresh Rate",
 						}, -- [3]
 						{
 							["type"] = "number",
@@ -52,9 +51,9 @@ CrokUI:LoadData({
 							["desc"] = "Show only if TTD is under this value (in seconds)",
 							["min"] = 2,
 							["default"] = 600,
-							["width"] = 1,
-							["name"] = "Maximum Duration",
 							["key"] = "duration",
+							["name"] = "Maximum Duration",
+							["width"] = 1,
 						}, -- [4]
 						{
 							["type"] = "number",
@@ -64,9 +63,9 @@ CrokUI:LoadData({
 							["desc"] = "Limit dataset age in seconds",
 							["min"] = 5,
 							["default"] = 10.4,
-							["width"] = 1,
-							["name"] = "History Time",
 							["key"] = "historyTime",
+							["name"] = "History Time",
+							["width"] = 1,
 						}, -- [5]
 						{
 							["type"] = "number",
@@ -76,9 +75,9 @@ CrokUI:LoadData({
 							["desc"] = "Limit dataset entries",
 							["min"] = 20,
 							["default"] = 100,
-							["width"] = 1,
-							["name"] = "History Count",
 							["key"] = "historyCount",
+							["name"] = "History Count",
+							["width"] = 1,
 						}, -- [6]
 					},
 					["displayText"] = "%c",
@@ -94,11 +93,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "-- Credit to Aethys https://github.com/herotc/hero-lib\n\nlocal cache = {}\nlocal units = {}\n\nlocal iterableUnits = {\"focus\", \"target\", \"mouseover\"}\n\nfor i=1,5 do\n    iterableUnits[#iterableUnits+1] = \"boss\"..i\nend\n\nfor i=1,40 do\n    iterableUnits[#iterableUnits+1] = \"nameplate\"..i\nend\n\nfunction aura_env.TTDRefresh()\n    local currentTime = GetTime()\n    local checkedUnits = {}\n    local historyCount = aura_env.config.historyCount\n    local historyTime = aura_env.config.historyTime\n    \n    for _, unit in ipairs(iterableUnits) do\n        if UnitExists(unit) then\n            local GUID = UnitGUID(unit)\n            if not checkedUnits[GUID] then\n                checkedUnits[GUID] = true\n                local health = UnitHealth(unit)\n                local maxHealth = UnitHealthMax(unit)\n                local healthPercentage = health ~= -1 and maxHealth ~= -1 and health / maxHealth * 100\n                -- Check if it's a valid unit\n                if UnitCanAttack(\"player\", unit) and healthPercentage < 100 then\n                    local unitTable = units[GUID]\n                    -- Check if we have seen one time this unit, if we don't then initialize it.\n                    if not unitTable or healthPercentage > unitTable[1][1][2] then\n                        unitTable = { {}, currentTime }\n                        units[GUID] = unitTable\n                    end\n                    local values = unitTable[1]\n                    local time = currentTime - unitTable[2]\n                    -- Check if the % HP changed since the last check (or if there were none)\n                    if #values == 0 or healthPercentage ~= values[1][2] then\n                        local value\n                        local lastIndex = #cache\n                        -- Check if we can re-use a table from the cache -- Buds: i have doubt on the value of reusing table, with the high cost of tinsert on 1st index\n                        if lastIndex == 0 then\n                            value = { time, healthPercentage }\n                        else\n                            value = cache[lastIndex]\n                            cache[lastIndex] = nil\n                            value[1] = time\n                            value[2] = healthPercentage\n                        end\n                        table.insert(values, 1, value)\n                        local n = #values\n                        -- Delete values that are no longer valid\n                        while (n > historyCount) or (time - values[n][1] > historyTime) do\n                            cache[#cache + 1] = values[n]\n                            values[n] = nil\n                            n = n - 1\n                        end\n                    end\n                end\n            end\n        end\n    end\nend\n\nfunction aura_env.TimeToX(guid, percentage, minSamples)\n    --if self:IsDummy() then return 6666 end\n    --if self:IsAPlayer() and Player:CanAttack(self) then return 25 end\n    local seconds = 8888\n    local unitTable = units[guid]\n    -- Simple linear regression\n    -- ( E(x^2)  E(x) )  ( a )  ( E(xy) )\n    -- ( E(x)     n  )  ( b ) = ( E(y)  )\n    -- Format of the above: ( 2x2 Matrix ) * ( 2x1 Vector ) = ( 2x1 Vector )\n    -- Solve to find a and b, satisfying y = a + bx\n    -- Matrix arithmetic has been expanded and solved to make the following operation as fast as possible\n    if unitTable then\n        local values = unitTable[1]\n        local n = #values\n        if n > minSamples then\n            local a, b = 0, 0\n            local Ex2, Ex, Exy, Ey = 0, 0, 0, 0\n            \n            local value, x, y\n            for i = 1, n do\n                value = values[i]\n                x, y = value[1], value[2]\n                \n                Ex2 = Ex2 + x * x\n                Ex = Ex + x\n                Exy = Exy + x * y\n                Ey = Ey + y\n            end\n            -- invariant to find matrix inverse\n            local invariant = 1 / (Ex2 * n - Ex * Ex)\n            -- Solve for a and b\n            a = (-Ex * Exy * invariant) + (Ex2 * Ey * invariant)\n            b = (n * Exy * invariant) - (Ex * Ey * invariant)\n            if b ~= 0 then\n                -- Use best fit line to calculate estimated time to reach target health\n                seconds = (percentage - a) / b\n                -- Subtract current time to obtain \"time remaining\"\n                seconds = math.min(7777, seconds - (GetTime() - unitTable[2]))\n                if seconds < 0 then seconds = 9999 end\n            end\n        end\n    end\n    return seconds\nend",
 							["do_custom"] = true,
-						},
-						["finish"] = {
 						},
 					},
 					["icon_color"] = {
@@ -117,7 +116,12 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["desaturate"] = false,
-					["xOffset"] = 0,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.5, -- [4]
+					},
 					["font"] = "Merfin Font 1",
 					["sparkOffsetY"] = 0,
 					["text2FontFlags"] = "OUTLINE",
@@ -138,7 +142,10 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["zoneIds"] = "",
+						["size"] = {
+							["multi"] = {
+							},
+						},
 						["use_encounterid"] = false,
 						["difficulty"] = {
 							["multi"] = {
@@ -148,7 +155,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent2"] = {
+						["role"] = {
 							["multi"] = {
 							},
 						},
@@ -156,32 +163,24 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
 						["pvptalent"] = {
 							["multi"] = {
 							},
 						},
-						["role"] = {
+						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent2"] = {
 							["multi"] = {
 							},
 						},
+						["zoneIds"] = "",
 					},
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["icon"] = false,
+					["orientation"] = "HORIZONTAL",
+					["desc"] = "",
 					["textFlags"] = "None",
-					["text2Point"] = "CENTER",
+					["preferToUpdate"] = false,
 					["timerColor"] = {
 						1, -- [1]
 						1, -- [2]
@@ -189,39 +188,39 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["shadowXOffset"] = 1,
-					["text1Point"] = "BOTTOMRIGHT",
+					["text2"] = "%p",
 					["smoothProgress"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "text",
 					["stacks"] = false,
-					["width"] = 300,
+					["anchorFrameType"] = "SELECTFRAME",
 					["text2FontSize"] = 24,
-					["borderOffset"] = 5,
 					["zoom"] = 0,
-					["sparkHidden"] = "NEVER",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["id"] = "Crok: Time to Die Target",
 					["texture"] = "Blizzard",
 					["textFont"] = "Merfin Font 1",
-					["cooldownTextDisabled"] = false,
+					["borderOffset"] = 5,
 					["auto"] = true,
 					["tocversion"] = 30300,
-					["alpha"] = 1,
+					["uid"] = "OCmBk85vC0P",
 					["timerFont"] = "Merfin Font 1",
-					["text2Enabled"] = false,
-					["timerSize"] = 12,
-					["borderInset"] = 11,
+					["alpha"] = 1,
+					["displayTextRight"] = "%c",
 					["config"] = {
 						["historyTime"] = 10,
-						["refreshRate"] = 0.2,
+						["historyCount"] = 100,
 						["pctHP"] = 0,
 						["duration"] = 600,
-						["historyCount"] = 100,
+						["refreshRate"] = 0.2,
 						["unit"] = "target",
 					},
-					["text1Containment"] = "INSIDE",
-					["text2Font"] = "Merfin Font 1",
-					["text1"] = "%c",
+					["borderInset"] = 11,
+					["semver"] = "1.0.4",
+					["text1FontFlags"] = "OUTLINE",
+					["anchorFrameParent"] = false,
 					["fixedWidth"] = 200,
-					["stacksFlags"] = "None",
+					["stacksFont"] = "Merfin Font 1",
 					["textColor"] = {
 						1, -- [1]
 						1, -- [2]
@@ -229,7 +228,7 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["outline"] = "OUTLINE|SLUG",
-					["stacksSize"] = 12,
+					["spark"] = false,
 					["borderBackdrop"] = "Blizzard Tooltip",
 					["wagoID"] = "9s-AdOTgx",
 					["color"] = {
@@ -241,39 +240,39 @@ CrokUI:LoadData({
 					["justify"] = "RIGHT",
 					["customText"] = "function(_, _, number)\n    if not number then return end\n    local H = floor(number/3600)\n    local M = floor((number - (floor(number/3600) * 3600)) / 60)\n    local S = number - math.floor(number/60)*60\n    if H>0 then\n        return (\"%02d:%02d:%02d\"):format(H, M, S)\n    elseif M>0 then\n        return (\"%02d:%02d\"):format(M, S)\n    else\n        return floor(S)\n    end\nend\n\n\n\n\n\n\n\n",
 					["shadowYOffset"] = -1,
-					["customTextUpdate"] = "event",
-					["borderInFront"] = true,
-					["displayTextLeft"] = "%n",
-					["text2Color"] = {
+					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["sparkRotationMode"] = "AUTO",
+					["borderSize"] = 16,
+					["anchorFrameFrame"] = "WeakAuras:Anchor: Time to Die Target",
+					["borderEdge"] = "None",
+					["customTextUpdate"] = "event",
 					["automaticWidth"] = "Auto",
-					["textSize"] = 12,
+					["displayTextLeft"] = "%n",
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "custom",
 								["type"] = "custom",
-								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
 								["custom_type"] = "status",
-								["subeventPrefix"] = "SPELL",
-								["spellIds"] = {
-								},
+								["custom"] = "function()\n    local time = GetTime()\n    if not aura_env.last or aura_env.last < time - aura_env.config.refreshRate then\n        aura_env.last = time\n        aura_env.TTDRefresh()\n        local unit = aura_env.config.unit\n        if UnitExists(unit) then\n            local GUID = UnitGUID(unit)\n            aura_env.TTD = aura_env.TimeToX(GUID, aura_env.config.pctHP, 3)\n            if aura_env.TTD < 7777 and aura_env.TTD < aura_env.config.duration then\n                aura_env.show = true\n                return true\n            end            \n        end\n        aura_env.show = false\n    end\n    return aura_env.show\nend",
+								["events"] = "",
 								["event"] = "Health",
-								["names"] = {
-								},
+								["unit"] = "player",
 								["customDuration"] = "function() return aura_env.TTD or 0, aura_env.config.duration, true end",
 								["customName"] = "\n\n",
-								["events"] = "",
+								["spellIds"] = {
+								},
 								["genericShowOn"] = "showOnActive",
 								["check"] = "update",
-								["custom"] = "function()\n    local time = GetTime()\n    if not aura_env.last or aura_env.last < time - aura_env.config.refreshRate then\n        aura_env.last = time\n        aura_env.TTDRefresh()\n        local unit = aura_env.config.unit\n        if UnitExists(unit) then\n            local GUID = UnitGUID(unit)\n            aura_env.TTD = aura_env.TimeToX(GUID, aura_env.config.pctHP, 3)\n            if aura_env.TTD < 7777 and aura_env.TTD < aura_env.config.duration then\n                aura_env.show = true\n                return true\n            end            \n        end\n        aura_env.show = false\n    end\n    return aura_env.show\nend",
-								["subeventSuffix"] = "_CAST_START",
-								["custom_hide"] = "custom",
+								["names"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -283,92 +282,97 @@ CrokUI:LoadData({
 					},
 					["sparkHeight"] = 30,
 					["internalVersion"] = 90,
-					["sparkRotation"] = 0,
+					["sparkOffsetX"] = 0,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["backdropInFront"] = false,
 					["text"] = false,
-					["text1Font"] = "Merfin Font 1",
-					["stickyDuration"] = false,
-					["height"] = 30.000001907349,
-					["text2Containment"] = "INSIDE",
-					["version"] = 5,
-					["displayText_format_c_format"] = "none",
-					["timer"] = true,
-					["timerFlags"] = "None",
-					["useAdjustededMax"] = false,
-					["sparkBlendMode"] = "ADD",
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["fontSize"] = 21,
-					["source"] = "import",
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-					},
 					["text1Color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["sparkOffsetX"] = 0,
+					["stickyDuration"] = false,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+					},
+					["source"] = "import",
+					["version"] = 5,
+					["displayText_format_c_format"] = "none",
+					["height"] = 30.000001907349,
+					["timerFlags"] = "None",
+					["backdropColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.5, -- [4]
+					},
+					["sparkBlendMode"] = "ADD",
+					["useAdjustededMax"] = false,
+					["fontSize"] = 21,
+					["text2Containment"] = "INSIDE",
+					["timer"] = true,
+					["text1Font"] = "Merfin Font 1",
+					["sparkRotation"] = 0,
 					["border"] = false,
-					["borderEdge"] = "None",
-					["anchorFrameFrame"] = "WeakAuras:Anchor: Time to Die Target",
-					["borderSize"] = 16,
-					["sparkColor"] = {
+					["text2Color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
+					["textSize"] = 12,
+					["borderInFront"] = true,
+					["sparkRotationMode"] = "AUTO",
 					["icon_side"] = "RIGHT",
-					["spark"] = false,
-					["stacksFont"] = "Merfin Font 1",
-					["anchorFrameParent"] = false,
-					["text1FontFlags"] = "OUTLINE",
-					["semver"] = "1.0.4",
+					["stacksSize"] = 12,
+					["stacksFlags"] = "None",
+					["text1"] = "%c",
+					["text2Font"] = "Merfin Font 1",
+					["text1Containment"] = "INSIDE",
 					["stacksColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["displayTextRight"] = "%c",
-					["uid"] = "OCmBk85vC0P",
-					["id"] = "Crok: Time to Die Target",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["timerSize"] = 12,
+					["text2Enabled"] = false,
+					["sparkHidden"] = "NEVER",
+					["cooldownTextDisabled"] = false,
 					["frameStrata"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["text2"] = "%p",
-					["preferToUpdate"] = false,
+					["width"] = 300,
+					["text1Point"] = "BOTTOMRIGHT",
+					["text2Point"] = "CENTER",
 					["inverse"] = false,
-					["desc"] = "",
-					["orientation"] = "HORIZONTAL",
+					["icon"] = false,
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
 					["conditions"] = {
 					},
 					["information"] = {
@@ -376,15 +380,11 @@ CrokUI:LoadData({
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.5, -- [4]
-					},
+					["xOffset"] = 0,
 				},
 			},
 			["name"] = "Time to Die",
+			["root"] = "Crok: Time to Die Target",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

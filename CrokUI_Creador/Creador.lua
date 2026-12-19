@@ -28,42 +28,77 @@ local CSTATE = {
 ---------------------------------------------------------------------------
 -- Almacen (SavedVariables de este addon)
 ---------------------------------------------------------------------------
--- CrokUI_Archivos[ruta] = contenido de un archivo. La ruta es la del archivo final.
--- CrokUI_Borrados[ruta] = true  -> lo que tu borraste a proposito (el .bat lo pasa a Respaldos).
---
--- MODO ACUMULATIVO: en cada sesion se suman al almacen todos los archivos que ya trae
--- CrokUI\Datos y que no esten aqui. Asi nunca se pierde un perfil o aura antiguo aunque
--- ya no lo tengas en /wa, en el addon, o se haya borrado este SavedVariables.
-local merged = false
+-- MODO ACUMULATIVO (ligero)
+--   Base:       lo que ya trae CrokUI\Datos (M.loadedFiles). NO se copia al SavedVariables.
+--   Pendientes: CrokUI_Archivos[ruta] = solo lo capturado/cambiado que aun no esta en Datos.
+--   Borrados:   CrokUI_Borrados[ruta] = true -> lo que quitaste a proposito.
+-- Cada captura lleva un "stamp". Cuando Separar Datos la escribe en Datos, el archivo lleva
+-- el mismo stamp: al entrar al juego el Creador ve que ya esta aplicada y la saca de
+-- pendientes. Asi el SavedVariables se queda pequeño y el /reload es rapido.
+local cleaned, view = false, nil
+local stampN = 0
+
+local function Base()
+	M:LoadDatos()
+	return M.loadedFiles or {}
+end
 
 local function Borrados()
 	if type(CrokUI_Borrados) ~= "table" then CrokUI_Borrados = {} end
 	return CrokUI_Borrados
 end
 
-local function Store()
+local function Pending()
 	if type(CrokUI_Archivos) ~= "table" then CrokUI_Archivos = {} end
-	if not merged then
-		merged = true
-		M:LoadDatos()
-		local bor = Borrados()
-		for path, t in pairs(M.loadedFiles) do
-			if CrokUI_Archivos[path] == nil and not bor[path] then CrokUI_Archivos[path] = t end
+	if not cleaned then
+		cleaned = true
+		local base, bor = Base(), Borrados()
+		for path, t in pairs(CrokUI_Archivos) do
+			local d = base[path]
+			-- ya esta en Datos (mismo stamp) -> aplicada. Tambien limpia la copia gigante
+			-- que hacia la version anterior (sin stamp en ninguno de los dos lados).
+			if d and d.stamp == t.stamp then CrokUI_Archivos[path] = nil end
+		end
+		for path in pairs(bor) do
+			if not base[path] then bor[path] = nil end   -- ya borrado del disco
 		end
 	end
 	return CrokUI_Archivos
 end
 
+-- vista de lectura: Datos + pendientes - borrados (solo referencias, no copia datos)
+local function Store()
+	if view then return view end
+	local pend, bor = Pending(), Borrados()
+	view = {}
+	for path, t in pairs(Base()) do
+		if not bor[path] then view[path] = t end
+	end
+	for path, t in pairs(pend) do view[path] = t end
+	return view
+end
+
 local function Put(path, t)
-	Store()[path] = t
+	stampN = stampN + 1
+	t.stamp = time() .. "-" .. stampN
+	Pending()[path] = t
 	Borrados()[path] = nil
+	view = nil
 	C.dirty = true
 end
 
 local function Remove(path)
-	Store()[path] = nil
-	Borrados()[path] = true
+	Pending()[path] = nil
+	if Base()[path] then Borrados()[path] = true end
+	view = nil
 	C.dirty = true
+end
+
+local function PendingCount()
+	local n = 0
+	for _ in pairs(Pending()) do n = n + 1 end
+	for _ in pairs(Borrados()) do n = n + 1 end
+	return n
 end
 
 -- ruta libre: si ya existe otro archivo con ese nombre, se añade " (2)", " (3)"...
@@ -881,6 +916,8 @@ function C:RefreshMenu()
 		wa.state:SetTextColor(0.5, 0.5, 0.5)
 	end
 	local txt = "Addons capturados: " .. done .. " / " .. total
+	local pend = PendingCount()
+	if pend > 0 then txt = txt .. "   |cff33ccff" .. pend .. " cambio(s) pendientes de subir|r" end
 	if C.dirty then txt = ORANGE .. "Sin guardar|r   " .. txt end
 	menu.progress:SetText(txt)
 end
@@ -949,4 +986,12 @@ function C:Toggle()
 	M:LoadDatos()
 	self:Create()
 	if self.frame:IsShown() then self.frame:Hide() else self:ShowMenu() end
+end
+
+-- al guardar (/reload o salir) se quitan de pendientes las capturas que ya estan en Datos,
+-- aunque no se haya abierto el Creador en esta sesion: el SavedVariables se queda pequeño.
+do
+	local ev = CreateFrame("Frame")
+	ev:RegisterEvent("PLAYER_LOGOUT")
+	ev:SetScript("OnEvent", function() pcall(Pending) end)
 end

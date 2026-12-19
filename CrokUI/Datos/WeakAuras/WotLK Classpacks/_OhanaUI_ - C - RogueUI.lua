@@ -4,6 +4,7 @@ CrokUI:LoadData({
 		["cat"] = "classpacks",
 		["entry"] = {
 			["root"] = "[OhanaUI] - C - RogueUI",
+			["name"] = "[OhanaUI] - C - RogueUI",
 			["displays"] = {
 				["[Rogue] NightElf Racial"] = {
 					["iconSource"] = -1,
@@ -18,9 +19,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -38,17 +39,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Fusión de las Sombras",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 58984,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -59,20 +60,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -85,7 +86,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -94,7 +95,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
@@ -130,36 +131,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "ar4UrNx5eEn",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] NightElf Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] NightElf Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "ar4UrNx5eEn",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -194,11 +199,7 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Poisons Warning"] = {
@@ -213,8 +214,8 @@ CrokUI:LoadData({
 					["preferToUpdate"] = false,
 					["yOffset"] = 65,
 					["sortHybridTable"] = {
-						["[Rogue] Weapon Enchant Missing(MH)"] = false,
 						["[Rogue] Weapon Enchant Missing(OH)"] = false,
+						["[Rogue] Weapon Enchant Missing(MH)"] = false,
 					},
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
@@ -228,16 +229,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["names"] = {
-								},
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -245,7 +245,8 @@ CrokUI:LoadData({
 								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Health",
-								["unit"] = "player",
+								["names"] = {
+								},
 							},
 							["untrigger"] = {
 							},
@@ -255,18 +256,19 @@ CrokUI:LoadData({
 					["radius"] = 200,
 					["selfPoint"] = "CENTER",
 					["align"] = "CENTER",
-					["rotation"] = 0,
-					["fullCircle"] = true,
-					["borderInset"] = 1,
+					["rowSpace"] = 1,
 					["stagger"] = 0,
 					["internalVersion"] = 90,
+					["rotation"] = 0,
+					["authorOptions"] = {
+					},
 					["version"] = 6,
 					["subRegions"] = {
 					},
-					["anchorPoint"] = "CENTER",
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
+					["gridType"] = "RD",
+					["regionType"] = "dynamicgroup",
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -278,21 +280,22 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["uid"] = "95TF(rT8N5A",
+					["config"] = {
+					},
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["grow"] = "HORIZONTAL",
+					["sort"] = "none",
 					["source"] = "import",
-					["alpha"] = 1,
+					["frameStrata"] = 2,
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
@@ -300,27 +303,27 @@ CrokUI:LoadData({
 					["stepAngle"] = 15,
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["frameStrata"] = 2,
-					["useLimit"] = false,
+					["gridWidth"] = 5,
+					["animate"] = false,
 					["parent"] = "[OhanaUI] - C - RogueUI",
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -329,23 +332,21 @@ CrokUI:LoadData({
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Poisons Warning",
-					["animate"] = false,
-					["gridWidth"] = 5,
+					["useLimit"] = false,
+					["alpha"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["sort"] = "none",
-					["config"] = {
-					},
-					["regionType"] = "dynamicgroup",
-					["gridType"] = "RD",
-					["authorOptions"] = {
-					},
+					["grow"] = "HORIZONTAL",
+					["borderInset"] = 1,
+					["uid"] = "95TF(rT8N5A",
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
+					["anchorPoint"] = "CENTER",
 					["conditions"] = {
 					},
 					["information"] = {
 						["forceEvents"] = true,
 						["showNilIsFalse"] = true,
 					},
-					["rowSpace"] = 1,
+					["fullCircle"] = true,
 				},
 				["[OhanaUI] - C - RogueUI"] = {
 					["controlledChildren"] = {
@@ -378,16 +379,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["names"] = {
-								},
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -395,7 +395,8 @@ CrokUI:LoadData({
 								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Health",
-								["unit"] = "player",
+								["names"] = {
+								},
 							},
 							["untrigger"] = {
 							},
@@ -404,20 +405,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -427,7 +428,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -439,7 +440,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -460,22 +461,22 @@ CrokUI:LoadData({
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[OhanaUI] - C - RogueUI",
+					["selfPoint"] = "CENTER",
 					["frameStrata"] = 2,
-					["alpha"] = 1,
 					["anchorFrameType"] = "SCREEN",
 					["xOffset"] = -4.000020584559138,
 					["config"] = {
 					},
 					["uid"] = "5FWWlYzKBee",
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
 					["borderInset"] = 1,
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
 					["conditions"] = {
 					},
 					["information"] = {
 						["forceEvents"] = true,
 						["showNilIsFalse"] = true,
 					},
-					["selfPoint"] = "CENTER",
+					["alpha"] = 1,
 				},
 				["[Rogue] Orc Racial"] = {
 					["iconSource"] = -1,
@@ -490,9 +491,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -510,17 +511,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Furia sangrienta",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 20572,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -531,20 +532,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -557,7 +558,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -566,7 +567,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
@@ -602,36 +603,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "3kcOd)7yjfm",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Orc Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Orc Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "3kcOd)7yjfm",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -666,11 +671,7 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Hysteria"] = {
@@ -686,9 +687,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -705,11 +706,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -723,20 +724,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -749,7 +750,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -758,7 +759,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -770,9 +771,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -785,17 +786,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -824,48 +825,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "kWz6x3YcVvP",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Hysteria",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Hysteria",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "kWz6x3YcVvP",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Killing Spree"] = {
 					["iconSource"] = -1,
@@ -880,9 +881,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -899,9 +900,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -919,20 +920,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Asesinato múltiple",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 51690,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -945,20 +946,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -971,7 +972,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -980,7 +981,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -992,9 +993,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1007,21 +1008,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -1030,11 +1031,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1043,7 +1044,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -1081,36 +1082,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "rPm2HMCiC1)",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Killing Spree",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Killing Spree",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "rPm2HMCiC1)",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -1189,11 +1194,7 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] CD - Gouge"] = {
@@ -1219,12 +1220,12 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
+								["spellName"] = 1776,
 								["names"] = {
 								},
-								["spellName"] = 1776,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1241,12 +1242,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -1254,8 +1255,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -1266,7 +1267,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1275,7 +1276,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -1287,9 +1288,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1302,30 +1303,31 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
@@ -1336,7 +1338,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -1344,50 +1345,50 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "iGo)mNmGfqt",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Gouge",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Gouge",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "iGo)mNmGfqt",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
 				},
 				["[Rogue] Low quantity:Wound Poison VII"] = {
@@ -1408,32 +1409,32 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["count_operator"] = "<",
+								["debuffType"] = "HELPFUL",
 								["itemName"] = 43235,
 								["use_count"] = true,
 								["subeventSuffix"] = "_CAST_START",
-								["use_exact_itemName"] = true,
+								["type"] = "item",
 								["use_genericShowOn"] = true,
 								["use_itemName"] = true,
 								["unit"] = "player",
-								["names"] = {
-								},
+								["genericShowOn"] = "showOnCooldown",
+								["subeventPrefix"] = "SPELL",
 								["count"] = "11",
+								["event"] = "Item Count",
 								["spellIds"] = {
 								},
-								["event"] = "Item Count",
-								["subeventPrefix"] = "SPELL",
-								["genericShowOn"] = "showOnCooldown",
-								["type"] = "item",
-								["debuffType"] = "HELPFUL",
+								["names"] = {
+								},
+								["use_exact_itemName"] = true,
+								["count_operator"] = "<",
 							},
 							["untrigger"] = {
 							},
@@ -1447,8 +1448,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
 							["colorR"] = 0.4,
@@ -1456,30 +1457,30 @@ CrokUI:LoadData({
 							["colorB"] = 0.4,
 							["colorG"] = 0.4,
 							["use_translate"] = false,
-							["scalex"] = 1,
-							["duration"] = "1.5",
+							["colorA"] = 1,
+							["scaley"] = 1,
 							["type"] = "custom",
-							["rotate"] = 0,
+							["easeStrength"] = 1,
 							["easeType"] = "none",
 							["translateFunc"] = "function(progress, startX, startY, deltaX, deltaY)\n    return startX + (progress * deltaX), startY + (progress * deltaY)\nend\n",
 							["use_color"] = true,
 							["alpha"] = 0,
-							["colorType"] = "pulseHSV",
-							["y"] = 0,
 							["x"] = 0,
-							["translateType"] = "straightTranslate",
+							["y"] = 0,
+							["colorType"] = "pulseHSV",
 							["preset"] = "alphaPulse",
+							["translateType"] = "straightTranslate",
 							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return WeakAuras.GetHSVTransition(newProgress, r1, g1, b1, a1, r2, g2, b2, a2)\nend\n",
-							["easeStrength"] = 1,
-							["scaley"] = 1,
-							["colorA"] = 1,
+							["rotate"] = 0,
+							["duration"] = "1.5",
+							["scalex"] = 1,
 						},
 						["finish"] = {
 							["type"] = "none",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "slideright",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -1490,7 +1491,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1499,7 +1500,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -1512,7 +1513,7 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "RIGHT",
 							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
+							["text_anchorYOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 2,
 							["text_color"] = {
@@ -1522,7 +1523,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_shadowColor"] = {
 								0, -- [1]
@@ -1536,8 +1537,8 @@ CrokUI:LoadData({
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["text_shadowXOffset"] = 0,
 						}, -- [3]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -1550,7 +1551,7 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "RIGHT",
 							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
+							["text_anchorYOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 2,
 							["text_color"] = {
@@ -1560,7 +1561,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_shadowColor"] = {
 								0, -- [1]
@@ -1574,8 +1575,8 @@ CrokUI:LoadData({
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["text_shadowXOffset"] = 0,
 						}, -- [4]
 					},
 					["height"] = 36,
@@ -1598,16 +1599,16 @@ CrokUI:LoadData({
 							},
 						},
 						["use_class"] = true,
-						["level_operator"] = {
-							">=", -- [1]
-						},
-						["use_alive"] = true,
-						["use_vehicleUi"] = false,
-						["use_level"] = true,
+						["use_combat"] = false,
 						["level"] = {
 							"80", -- [1]
 						},
-						["use_combat"] = false,
+						["use_vehicleUi"] = false,
+						["use_level"] = true,
+						["use_alive"] = true,
+						["level_operator"] = {
+							">=", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -1616,14 +1617,46 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["source"] = "import",
 					["cooldownEdge"] = false,
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["authorOptions"] = {
+					},
+					["selfPoint"] = "CENTER",
+					["icon"] = true,
+					["uid"] = "goLercf2Pow",
+					["frameStrata"] = 2,
+					["width"] = 36,
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Low quantity:Wound Poison VII",
+					["xOffset"] = 0,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["parent"] = "[Rogue] Missings Poisons",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = "==",
-								["value"] = "0",
 								["variable"] = "stacks",
+								["value"] = "0",
 							},
 							["changes"] = {
 								{
@@ -1638,39 +1671,7 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["adjustedMax"] = "",
-					["icon"] = true,
-					["config"] = {
-					},
-					["parent"] = "[Rogue] Missings Poisons",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["xOffset"] = 0,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Low quantity:Wound Poison VII",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 36,
-					["frameStrata"] = 2,
-					["uid"] = "goLercf2Pow",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["authorOptions"] = {
-					},
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Potion of Speed"] = {
@@ -1700,16 +1701,16 @@ CrokUI:LoadData({
 								["ownOnly"] = true,
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["names"] = {
+								["auranames"] = {
 								},
+								["type"] = "aura2",
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
 								["combineMode"] = "showLowest",
-								["type"] = "aura2",
-								["auranames"] = {
+								["names"] = {
 								},
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -1718,9 +1719,10 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "item",
-								["spellName"] = 0,
+								["debuffType"] = "HELPFUL",
 								["subeventSuffix"] = "_CAST_START",
-								["itemName"] = 40211,
+								["names"] = {
+								},
 								["use_genericShowOn"] = true,
 								["use_itemName"] = true,
 								["unit"] = "player",
@@ -1728,12 +1730,11 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["event"] = "Cooldown Progress (Item)",
-								["subeventPrefix"] = "SPELL",
 								["genericShowOn"] = "showAlways",
-								["names"] = {
-								},
-								["debuffType"] = "HELPFUL",
+								["subeventPrefix"] = "SPELL",
+								["event"] = "Cooldown Progress (Item)",
+								["itemName"] = 40211,
+								["spellName"] = 0,
 							},
 							["untrigger"] = {
 							},
@@ -1745,13 +1746,13 @@ CrokUI:LoadData({
 								["use_genericShowOn"] = true,
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
-								["debuffType"] = "HELPFUL",
-								["count"] = "0",
-								["itemName"] = 40211,
-								["use_itemName"] = true,
-								["event"] = "Item Count",
-								["type"] = "item",
 								["count_operator"] = ">=",
+								["count"] = "0",
+								["type"] = "item",
+								["event"] = "Item Count",
+								["use_itemName"] = true,
+								["itemName"] = 40211,
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1759,11 +1760,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 								["use_unit"] = true,
 								["use_alive"] = false,
 								["event"] = "Conditions",
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1779,20 +1780,20 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -1805,7 +1806,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1814,7 +1815,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -1829,11 +1830,11 @@ CrokUI:LoadData({
 							["text_selfPoint"] = "BOTTOMRIGHT",
 							["text_automaticWidth"] = "Fixed",
 							["text_fixedWidth"] = 64,
-							["text_text_format_s_abbreviate_max"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 							["anchorYOffset"] = 0,
-							["text_justify"] = "RIGHT",
+							["text_text_format_s_abbreviate_max"] = 3,
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
@@ -1845,17 +1846,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_anchorYOffset"] = -1,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_3.s_format"] = "none",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_s_abbreviate"] = true,
 							["text_fontType"] = "OUTLINE",
+							["text_anchorYOffset"] = -1,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_text_format_3.s_format"] = "none",
+							["text_text_format_s_abbreviate"] = true,
+							["text_shadowYOffset"] = 0,
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_justify"] = "RIGHT",
 						}, -- [3]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -1870,11 +1871,11 @@ CrokUI:LoadData({
 							["text_selfPoint"] = "BOTTOMRIGHT",
 							["text_automaticWidth"] = "Fixed",
 							["text_fixedWidth"] = 64,
-							["text_text_format_s_abbreviate_max"] = 3,
+							["text_text_format_p_time_precision"] = 1,
 							["anchorYOffset"] = 0,
-							["text_justify"] = "RIGHT",
+							["text_text_format_s_abbreviate_max"] = 3,
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_format"] = "timed",
 							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
@@ -1886,17 +1887,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_anchorYOffset"] = -1,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_3.s_format"] = "none",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = false,
-							["text_text_format_s_abbreviate"] = true,
 							["text_fontType"] = "OUTLINE",
+							["text_anchorYOffset"] = -1,
+							["text_visible"] = false,
+							["text_wordWrap"] = "WordWrap",
+							["text_text_format_3.s_format"] = "none",
+							["text_text_format_s_abbreviate"] = true,
+							["text_shadowYOffset"] = 0,
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_justify"] = "RIGHT",
 						}, -- [4]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1908,8 +1909,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -1919,26 +1920,26 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_shadowYOffset"] = 0,
 							["text_anchorYOffset"] = 1,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
+							["text_shadowYOffset"] = 0,
 							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_precision"] = 1,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [5]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -1947,11 +1948,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [6]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1960,7 +1961,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [7]
 					},
 					["height"] = 37,
@@ -1982,18 +1983,18 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["level_operator"] = {
-							"==", -- [1]
-						},
+						["use_never"] = false,
 						["use_class"] = true,
 						["use_spellknown"] = false,
 						["use_itemequiped"] = false,
 						["use_vehicleUi"] = false,
-						["use_exact_spellknown"] = false,
 						["level"] = {
 							"80", -- [1]
 						},
-						["use_never"] = false,
+						["use_exact_spellknown"] = false,
+						["level_operator"] = {
+							"==", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -2001,8 +2002,50 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["useTooltip"] = false,
-					["cooldown"] = true,
+					["parent"] = "[Rogue] Specs",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["keepAspectRatio"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+							["custom"] = "",
+							["do_custom"] = false,
+						},
+						["finish"] = {
+						},
+					},
+					["uid"] = "uwWl7FOBFbU",
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Potion of Speed",
+					["selfPoint"] = "CENTER",
+					["alpha"] = 1,
+					["width"] = 37,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["config"] = {
+					},
+					["inverse"] = true,
+					["adjustedMax"] = "",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -2040,8 +2083,8 @@ CrokUI:LoadData({
 									{
 										["trigger"] = 2,
 										["op"] = "==",
-										["value"] = "0",
 										["variable"] = "duration",
+										["value"] = "0",
 									}, -- [2]
 									{
 										["trigger"] = 2,
@@ -2099,8 +2142,8 @@ CrokUI:LoadData({
 							["check"] = {
 								["trigger"] = 3,
 								["op"] = "==",
-								["value"] = "0",
 								["variable"] = "stacks",
+								["value"] = "0",
 							},
 							["changes"] = {
 								{
@@ -2119,50 +2162,8 @@ CrokUI:LoadData({
 							},
 						}, -- [5]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["adjustedMax"] = "",
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-							["custom"] = "",
-							["do_custom"] = false,
-						},
-					},
-					["config"] = {
-					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["width"] = 37,
-					["alpha"] = 1,
-					["selfPoint"] = "CENTER",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Potion of Speed",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 2,
-					["uid"] = "uwWl7FOBFbU",
-					["inverse"] = true,
-					["keepAspectRatio"] = false,
-					["xOffset"] = 0,
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["parent"] = "[Rogue] Specs",
+					["cooldown"] = true,
+					["useTooltip"] = false,
 				},
 				["[Rogue] CD - Troll Racial"] = {
 					["iconSource"] = -1,
@@ -2177,9 +2178,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2196,9 +2197,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -2218,17 +2219,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Rabiar",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 26297,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -2241,20 +2242,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -2267,7 +2268,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2276,7 +2277,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -2288,9 +2289,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2303,21 +2304,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -2326,11 +2327,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2339,7 +2340,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 31,
@@ -2375,36 +2376,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "3JBZZRrTZQ2",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Troll Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Troll Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "3JBZZRrTZQ2",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -2439,11 +2444,7 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] CD - Kick"] = {
@@ -2469,12 +2470,12 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
+								["spellName"] = 1766,
 								["names"] = {
 								},
-								["spellName"] = 1766,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -2491,12 +2492,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -2504,8 +2505,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -2516,7 +2517,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2525,7 +2526,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -2537,9 +2538,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2552,30 +2553,31 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
@@ -2586,7 +2588,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -2594,50 +2595,50 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "xRf7sZb9CIX",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Kick",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Kick",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "xRf7sZb9CIX",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
 				},
 				["[Rogue] Slow Fall"] = {
@@ -2653,9 +2654,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2672,11 +2673,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -2690,20 +2691,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -2716,7 +2717,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2725,7 +2726,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -2737,9 +2738,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2752,17 +2753,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -2789,48 +2790,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "bqqFQoHtFjY",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Slow Fall",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Slow Fall",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "bqqFQoHtFjY",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Levitate"] = {
 					["iconSource"] = -1,
@@ -2845,9 +2846,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2864,11 +2865,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -2882,20 +2883,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -2908,7 +2909,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2917,7 +2918,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -2929,9 +2930,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2944,17 +2945,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -2981,48 +2982,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "2SRVDoRrHCR",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Levitate",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						0.87058823529412, -- [2]
 						0.63921568627451, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Levitate",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "2SRVDoRrHCR",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Bloodlust"] = {
 					["iconSource"] = -1,
@@ -3037,9 +3038,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -3056,11 +3057,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -3074,20 +3075,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -3100,7 +3101,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3109,7 +3110,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -3121,9 +3122,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -3136,17 +3137,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -3173,48 +3174,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "sNlUEdfAN6A",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Bloodlust",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Bloodlust",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "sNlUEdfAN6A",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Vanish"] = {
 					["iconSource"] = -1,
@@ -3229,9 +3230,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -3248,9 +3249,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -3268,20 +3269,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Esfumarse",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 26889,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -3294,20 +3295,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -3320,7 +3321,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3329,7 +3330,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -3341,9 +3342,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -3356,21 +3357,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -3379,11 +3380,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3392,7 +3393,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -3430,36 +3431,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = ")V34MYWae5t",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Vanish",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Vanish",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = ")V34MYWae5t",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -3538,11 +3543,7 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Fear Ward"] = {
@@ -3558,9 +3559,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -3577,11 +3578,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -3595,20 +3596,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -3621,7 +3622,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3630,7 +3631,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -3642,9 +3643,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -3657,17 +3658,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -3704,19 +3705,19 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_1.casterName_pad_max"] = 8,
 							["text_font"] = "Expressway",
 							["text_text_format_1.unitName_format"] = "Unit",
 							["text_anchorYOffset"] = 20,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_1.casterName_pad_mode"] = "left",
 							["text_shadowXOffset"] = 0,
 							["text_visible"] = true,
-							["text_fixedWidth"] = 64,
 							["text_text_format_1.unitName_abbreviate_max"] = 5,
+							["text_fixedWidth"] = 64,
 							["anchor_point"] = "OUTER_TOP",
 							["text_text_format_1.casterName_abbreviate_max"] = 4,
-							["text_text_format_1.casterName_pad_mode"] = "left",
-							["text_text_format_1.casterName_pad_max"] = 8,
+							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
 						}, -- [4]
 					},
 					["height"] = 35,
@@ -3743,48 +3744,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "53n0Dw8BHuv",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Fear Ward",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Fear Ward",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "53n0Dw8BHuv",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Envenom"] = {
 					["iconSource"] = -1,
@@ -3799,9 +3800,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -3818,9 +3819,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -3838,20 +3839,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Envenenar",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 32645,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -3864,20 +3865,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -3890,7 +3891,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3899,7 +3900,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -3911,9 +3912,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -3926,21 +3927,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -3949,11 +3950,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3962,7 +3963,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -4000,36 +4001,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "JzVFkoS5o2p",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Envenom",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						0.4, -- [1]
 						0.4, -- [2]
 						0.4, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Envenom",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "JzVFkoS5o2p",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -4052,11 +4057,7 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Hand of Salvation"] = {
@@ -4072,9 +4073,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -4091,11 +4092,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -4109,20 +4110,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -4135,7 +4136,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -4144,7 +4145,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -4156,9 +4157,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -4171,17 +4172,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -4208,48 +4209,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "6qCgt8CXRRY",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Hand of Salvation",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Hand of Salvation",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "6qCgt8CXRRY",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] RoleUpdate()"] = {
 					["outline"] = "OUTLINE",
@@ -4272,30 +4273,30 @@ CrokUI:LoadData({
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
 								["use_direction"] = true,
+								["use_unit"] = true,
 								["debuffType"] = "HELPFUL",
-								["custom_hide"] = "timed",
-								["spellName"] = 0,
+								["names"] = {
+								},
 								["type"] = "unit",
-								["subeventPrefix"] = "SPELL",
+								["use_talent"] = false,
 								["subeventSuffix"] = "_CAST_START",
 								["custom_type"] = "status",
-								["use_spellId"] = true,
-								["event"] = "Talent Known",
-								["spellIds"] = {
-								},
-								["realSpellName"] = 0,
-								["use_spellName"] = true,
-								["events"] = "WA_INIT",
 								["talent"] = {
 									["multi"] = {
 										[27] = false,
 									},
 								},
-								["check"] = "event",
-								["use_talent"] = false,
-								["names"] = {
+								["event"] = "Talent Known",
+								["events"] = "WA_INIT",
+								["realSpellName"] = 0,
+								["use_spellId"] = true,
+								["spellIds"] = {
 								},
-								["use_unit"] = true,
+								["use_spellName"] = true,
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["spellName"] = 0,
+								["custom_hide"] = "timed",
 							},
 							["untrigger"] = {
 							},
@@ -4307,30 +4308,30 @@ CrokUI:LoadData({
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
 								["use_direction"] = true,
+								["use_unit"] = true,
 								["debuffType"] = "HELPFUL",
-								["custom_hide"] = "timed",
-								["spellName"] = 0,
+								["names"] = {
+								},
 								["type"] = "unit",
-								["subeventPrefix"] = "SPELL",
+								["use_talent"] = false,
 								["subeventSuffix"] = "_CAST_START",
 								["custom_type"] = "status",
-								["use_spellId"] = true,
-								["event"] = "Talent Known",
-								["spellIds"] = {
-								},
-								["realSpellName"] = 0,
-								["use_spellName"] = true,
-								["events"] = "WA_INIT",
 								["talent"] = {
 									["multi"] = {
 										[60] = false,
 									},
 								},
-								["check"] = "event",
-								["use_talent"] = false,
-								["names"] = {
+								["event"] = "Talent Known",
+								["events"] = "WA_INIT",
+								["realSpellName"] = 0,
+								["use_spellId"] = true,
+								["spellIds"] = {
 								},
-								["use_unit"] = true,
+								["use_spellName"] = true,
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["spellName"] = 0,
+								["custom_hide"] = "timed",
 							},
 							["untrigger"] = {
 							},
@@ -4342,30 +4343,30 @@ CrokUI:LoadData({
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
 								["use_direction"] = true,
+								["use_unit"] = true,
 								["debuffType"] = "HELPFUL",
-								["custom_hide"] = "timed",
-								["spellName"] = 0,
+								["names"] = {
+								},
 								["type"] = "unit",
-								["subeventPrefix"] = "SPELL",
+								["use_talent"] = false,
 								["subeventSuffix"] = "_CAST_START",
 								["custom_type"] = "status",
-								["use_spellId"] = true,
-								["event"] = "Talent Known",
-								["spellIds"] = {
-								},
-								["realSpellName"] = 0,
-								["use_spellName"] = true,
-								["events"] = "WA_INIT",
 								["talent"] = {
 									["multi"] = {
 										[108] = false,
 									},
 								},
-								["check"] = "event",
-								["use_talent"] = false,
-								["names"] = {
+								["event"] = "Talent Known",
+								["events"] = "WA_INIT",
+								["realSpellName"] = 0,
+								["use_spellId"] = true,
+								["spellIds"] = {
 								},
-								["use_unit"] = true,
+								["use_spellName"] = true,
+								["check"] = "event",
+								["subeventPrefix"] = "SPELL",
+								["spellName"] = 0,
+								["custom_hide"] = "timed",
 							},
 							["untrigger"] = {
 							},
@@ -4378,20 +4379,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -4405,7 +4406,14 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["height"] = 64,
-					["parent"] = "[OhanaUI] - C - RogueUI",
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
 					["load"] = {
 						["use_class"] = true,
 						["use_never"] = false,
@@ -4415,14 +4423,14 @@ CrokUI:LoadData({
 								[106] = true,
 							},
 						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
 								["ROGUE"] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
 							},
 						},
 						["use_combat"] = false,
@@ -4431,46 +4439,10 @@ CrokUI:LoadData({
 							},
 						},
 					},
-					["cooldown"] = false,
-					["fixedWidth"] = 200,
-					["fontSize"] = 12,
-					["source"] = "import",
-					["displayText_format_n_format"] = "none",
-					["shadowXOffset"] = 1,
-					["shadowYOffset"] = -1,
-					["displayText"] = "",
-					["xOffset"] = 0,
-					["regionType"] = "text",
-					["config"] = {
-					},
-					["automaticWidth"] = "Auto",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownEdge"] = false,
-					["displayText_format_p_time_precision"] = 1,
-					["wordWrap"] = "WordWrap",
-					["justify"] = "LEFT",
-					["zoom"] = 0,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] RoleUpdate()",
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["frameStrata"] = 2,
-					["width"] = 64,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["uid"] = "szUJXqemTrT",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
 					["conditions"] = {
 						{
@@ -4521,19 +4493,48 @@ CrokUI:LoadData({
 							},
 						}, -- [3]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["fontSize"] = 12,
+					["source"] = "import",
+					["displayText_format_n_format"] = "none",
+					["shadowXOffset"] = 1,
+					["shadowYOffset"] = -1,
+					["selfPoint"] = "CENTER",
+					["xOffset"] = 0,
+					["regionType"] = "text",
+					["uid"] = "szUJXqemTrT",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
+					["width"] = 64,
+					["frameStrata"] = 2,
+					["displayText_format_p_time_dynamic_threshold"] = 60,
+					["displayText_format_p_time_precision"] = 1,
+					["wordWrap"] = "WordWrap",
+					["semver"] = "1.5.4",
+					["zoom"] = 0,
+					["justify"] = "LEFT",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] RoleUpdate()",
+					["cooldownEdge"] = false,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["automaticWidth"] = "Auto",
+					["config"] = {
 					},
+					["inverse"] = false,
+					["displayText"] = "",
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["fixedWidth"] = 200,
+					["cooldown"] = false,
+					["parent"] = "[OhanaUI] - C - RogueUI",
 				},
 				["[Rogue] Cold Blood"] = {
 					["iconSource"] = -1,
@@ -4548,9 +4549,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -4567,9 +4568,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -4587,20 +4588,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Sangre fría",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 14177,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -4613,20 +4614,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -4639,7 +4640,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -4648,7 +4649,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -4660,9 +4661,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -4675,21 +4676,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -4698,11 +4699,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -4711,7 +4712,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -4755,36 +4756,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "Gk67tOPdIIm",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Cold Blood",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Cold Blood",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "Gk67tOPdIIm",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -4863,11 +4868,7 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Power Word: Shield"] = {
@@ -4883,9 +4884,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -4902,11 +4903,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -4920,20 +4921,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -4946,7 +4947,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -4955,7 +4956,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -4967,9 +4968,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -4982,17 +4983,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -5021,48 +5022,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "TX6wMwOMPU7",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Power Word: Shield",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Power Word: Shield",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "TX6wMwOMPU7",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] CD - Blind"] = {
 					["iconSource"] = -1,
@@ -5087,12 +5088,12 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
+								["spellName"] = 2094,
 								["names"] = {
 								},
-								["spellName"] = 2094,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -5109,12 +5110,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -5122,8 +5123,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -5134,7 +5135,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -5143,7 +5144,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -5155,9 +5156,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -5170,30 +5171,31 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
@@ -5204,7 +5206,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -5212,50 +5213,50 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "thzxTzuF)MQ",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Blind",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Blind",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "thzxTzuF)MQ",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
 				},
 				["[Rogue] CD - Gnome Racial"] = {
@@ -5271,9 +5272,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -5291,17 +5292,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Artista del escape",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 20589,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -5312,20 +5313,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -5338,7 +5339,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -5347,7 +5348,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -5359,9 +5360,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -5374,17 +5375,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
@@ -5420,43 +5421,43 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "4Tkzdor6VhQ",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Gnome Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Gnome Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "4Tkzdor6VhQ",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] TargetDebuffs"] = {
@@ -5473,9 +5474,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -5497,16 +5498,16 @@ CrokUI:LoadData({
 								["useExactSpellId"] = false,
 								["useIgnoreExactSpellId"] = false,
 								["event"] = "Health",
-								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
 								["spellIds"] = {
 								},
-								["auraspellids"] = {
-								},
+								["useName"] = true,
 								["unit"] = "target",
 								["ignoreAuraSpellids"] = {
 								},
-								["useName"] = true,
-								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
 							},
 							["untrigger"] = {
 							},
@@ -5522,12 +5523,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -5535,8 +5536,8 @@ CrokUI:LoadData({
 							["type"] = "none",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -5547,7 +5548,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -5556,7 +5557,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -5568,9 +5569,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -5583,17 +5584,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 16,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 29,
@@ -5602,10 +5603,8 @@ CrokUI:LoadData({
 						["use_class"] = true,
 						["use_never"] = false,
 						["use_vehicleUi"] = false,
-						["talent"] = {
-							["single"] = 106,
+						["spec"] = {
 							["multi"] = {
-								[106] = true,
 							},
 						},
 						["class"] = {
@@ -5613,8 +5612,10 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["spec"] = {
+						["talent"] = {
+							["single"] = 106,
 							["multi"] = {
+								[106] = true,
 							},
 						},
 						["size"] = {
@@ -5624,15 +5625,51 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["cooldown"] = false,
+					["selfPoint"] = "BOTTOM",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["customText"] = "",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["xOffset"] = 100,
+					["uid"] = "g1KDbIptJgd",
+					["frameStrata"] = 2,
+					["width"] = 38,
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] TargetDebuffs",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["parent"] = "[OhanaUI] - C - RogueUI",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = ">",
-								["value"] = "1",
 								["variable"] = "stacks",
+								["value"] = "1",
 							},
 							["changes"] = {
 								{
@@ -5642,44 +5679,8 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["xOffset"] = 100,
-					["config"] = {
-					},
-					["parent"] = "[OhanaUI] - C - RogueUI",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] TargetDebuffs",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 38,
-					["frameStrata"] = 2,
-					["uid"] = "g1KDbIptJgd",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["customText"] = "",
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["selfPoint"] = "BOTTOM",
+					["cooldown"] = false,
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Human Racial"] = {
 					["iconSource"] = -1,
@@ -5694,9 +5695,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -5714,17 +5715,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Sálvese quien pueda",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 59752,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -5735,20 +5736,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -5761,7 +5762,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -5770,7 +5771,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
@@ -5806,36 +5807,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "CU43KVfUK(Y",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Human Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Human Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "CU43KVfUK(Y",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -5870,11 +5875,7 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Overkill"] = {
@@ -5890,9 +5891,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -5909,11 +5910,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -5927,20 +5928,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -5953,7 +5954,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -5962,7 +5963,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -5974,9 +5975,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -5989,28 +5990,32 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
 					["load"] = {
 						["use_class"] = true,
-						["use_talent"] = false,
+						["size"] = {
+							["multi"] = {
+							},
+						},
 						["talent"] = {
 							["multi"] = {
 								[19] = true,
 							},
 						},
+						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
@@ -6020,56 +6025,52 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_vehicleUi"] = false,
-						["size"] = {
-							["multi"] = {
-							},
-						},
+						["use_talent"] = false,
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "zhTLXfrPtYb",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Overkill",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Overkill",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "zhTLXfrPtYb",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Cloak of Shadows"] = {
 					["iconSource"] = -1,
@@ -6084,9 +6085,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -6103,9 +6104,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -6123,20 +6124,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Capa de las Sombras",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 31224,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -6149,20 +6150,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -6175,7 +6176,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -6184,7 +6185,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -6196,9 +6197,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -6211,21 +6212,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -6234,11 +6235,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -6247,7 +6248,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -6285,36 +6286,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "TEBLuw2yG05",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Cloak of Shadows",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Cloak of Shadows",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "TEBLuw2yG05",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -6393,11 +6398,7 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Feint"] = {
@@ -6413,16 +6414,16 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
 								["type"] = "spell",
-								["debuffType"] = "HELPFUL",
+								["spellName"] = 48659,
 								["subeventSuffix"] = "_CAST_START",
 								["use_matchedRune"] = false,
 								["use_genericShowOn"] = true,
@@ -6433,11 +6434,11 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
-								["use_showgcd"] = true,
 								["unit"] = "player",
-								["spellName"] = 48659,
+								["use_showgcd"] = true,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -6450,14 +6451,14 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -6465,8 +6466,8 @@ CrokUI:LoadData({
 							["type"] = "none",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "slidetop",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -6477,7 +6478,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -6486,28 +6487,28 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = true,
-						["use_vehicleUi"] = false,
 						["talent"] = {
 							["multi"] = {
 								[28] = true,
 								[70] = true,
 							},
 						},
+						["use_vehicleUi"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
 								["ROGUE"] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
 							},
 						},
 						["spellknown"] = 48659,
@@ -6522,36 +6523,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "0C)IvjcbX95",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Feint",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Feint",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "0C)IvjcbX95",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -6602,11 +6607,7 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Troll Racial"] = {
@@ -6622,9 +6623,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -6642,17 +6643,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Rabiar",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 26297,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -6663,20 +6664,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -6689,7 +6690,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -6698,7 +6699,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
@@ -6734,36 +6735,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "detxJucGXU6",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Troll Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Troll Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "detxJucGXU6",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -6798,11 +6803,7 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Rupture"] = {
@@ -6818,9 +6819,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -6837,11 +6838,11 @@ CrokUI:LoadData({
 								["ownOnly"] = true,
 								["spellIds"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["useName"] = true,
 								["names"] = {
 								},
+								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
@@ -6855,20 +6856,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -6881,7 +6882,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -6890,7 +6891,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -6902,9 +6903,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -6917,17 +6918,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -6959,48 +6960,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "bVY2k)ctYvQ",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Rupture",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Rupture",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "bVY2k)ctYvQ",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Missings Poisons"] = {
 					["grow"] = "RIGHT",
@@ -7023,16 +7024,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["names"] = {
-								},
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -7040,7 +7040,8 @@ CrokUI:LoadData({
 								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Health",
-								["unit"] = "player",
+								["names"] = {
+								},
 							},
 							["untrigger"] = {
 							},
@@ -7048,21 +7049,27 @@ CrokUI:LoadData({
 					},
 					["columnSpace"] = 1,
 					["internalVersion"] = 90,
-					["space"] = -1,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
 					["useLimit"] = true,
 					["align"] = "RIGHT",
 					["radius"] = 200,
-					["frameStrata"] = 2,
 					["gridType"] = "RD",
+					["selfPoint"] = "BOTTOMLEFT",
 					["stagger"] = 0,
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
+					["uid"] = "Ty(7Usn5wqR",
 					["version"] = 6,
 					["subRegions"] = {
 					},
-					["parent"] = "[OhanaUI] - C - RogueUI",
-					["borderInset"] = 1,
+					["source"] = "import",
+					["config"] = {
+					},
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -7074,48 +7081,29 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
+					["xOffset"] = 0,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["limit"] = 2,
+					["sort"] = "none",
 					["animate"] = false,
-					["alpha"] = 1,
+					["gridWidth"] = 5,
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["anchorFrameFrame"] = "ElvUF_Player",
 					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
-					["sort"] = "none",
-					["borderEdge"] = "Square Full White",
+					["limit"] = 2,
+					["stepAngle"] = 15,
 					["rotation"] = 0,
 					["sortHybridTable"] = {
 						["[Rogue] Low quantity:Instant Poison IX"] = false,
@@ -7129,27 +7117,40 @@ CrokUI:LoadData({
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Missings Poisons",
-					["stepAngle"] = 15,
-					["gridWidth"] = 5,
+					["borderEdge"] = "Square Full White",
+					["frameStrata"] = 2,
 					["anchorFrameType"] = "SELECTFRAME",
-					["xOffset"] = 0,
-					["config"] = {
+					["alpha"] = 1,
+					["borderInset"] = 1,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
 					},
-					["source"] = "import",
-					["uid"] = "Ty(7Usn5wqR",
-					["selfPoint"] = "BOTTOMLEFT",
+					["parent"] = "[OhanaUI] - C - RogueUI",
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
 					["conditions"] = {
 					},
 					["information"] = {
 						["forceEvents"] = true,
 						["showNilIsFalse"] = true,
 					},
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
+					["space"] = -1,
 				},
 				["[Rogue] Slice and Dice"] = {
 					["iconSource"] = -1,
@@ -7164,9 +7165,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -7179,16 +7180,16 @@ CrokUI:LoadData({
 								["event"] = "Health",
 								["unit"] = "player",
 								["ownOnly"] = true,
-								["subeventSuffix"] = "_CAST_START",
+								["useName"] = true,
 								["spellIds"] = {
 								},
-								["names"] = {
-								},
-								["subeventPrefix"] = "SPELL",
 								["auranames"] = {
 									"6774", -- [1]
 								},
-								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -7205,12 +7206,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -7218,8 +7219,8 @@ CrokUI:LoadData({
 							["type"] = "none",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -7230,7 +7231,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -7239,7 +7240,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -7251,9 +7252,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -7266,17 +7267,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 16,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 29,
@@ -7309,40 +7310,39 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["xOffset"] = -100,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
 					},
-					["selfPoint"] = "BOTTOM",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "lZAgdeoiYVr",
+					["zoom"] = 0.3,
+					["width"] = 38,
+					["useCooldownModRate"] = true,
 					["cooldownTextDisabled"] = false,
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Slice and Dice",
 					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 38,
-					["zoom"] = 0.3,
-					["uid"] = "lZAgdeoiYVr",
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "BOTTOM",
+					["config"] = {
+					},
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
+					["adjustedMax"] = "",
+					["icon"] = true,
 					["conditions"] = {
 						{
 							["check"] = {
@@ -7358,12 +7358,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Weapon Enchant Missing(MH)"] = {
 					["iconSource"] = 0,
@@ -7379,9 +7380,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -7399,15 +7400,15 @@ CrokUI:LoadData({
 								["use_showOn"] = true,
 								["use_itemName"] = true,
 								["type"] = "item",
-								["event"] = "Weapon Enchant",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["use_unit"] = true,
 								["spellIds"] = {
 								},
 								["remaining_operator"] = "<",
 								["showOn"] = "showOnActive",
-								["use_unit"] = true,
-								["names"] = {
-								},
+								["subeventPrefix"] = "SPELL",
+								["event"] = "Weapon Enchant",
 								["weapon"] = "main",
 							},
 							["untrigger"] = {
@@ -7417,10 +7418,10 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "unit",
 								["use_alwaystrue"] = true,
-								["use_unit"] = true,
+								["unit"] = "player",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Conditions",
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -7439,8 +7440,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
 							["colorR"] = 0.4,
@@ -7448,27 +7449,27 @@ CrokUI:LoadData({
 							["colorA"] = 1,
 							["colorG"] = 0.4,
 							["type"] = "custom",
-							["scalex"] = 1,
+							["colorB"] = 0.4,
 							["easeType"] = "none",
-							["duration_type"] = "seconds",
+							["x"] = 0,
 							["scaley"] = 1,
 							["alpha"] = 0,
-							["rotate"] = 0,
+							["easeStrength"] = 1,
 							["y"] = 0,
 							["colorType"] = "pulseHSV",
 							["use_color"] = true,
 							["preset"] = "alphaPulse",
 							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return WeakAuras.GetHSVTransition(newProgress, r1, g1, b1, a1, r2, g2, b2, a2)\nend\n",
-							["easeStrength"] = 1,
-							["x"] = 0,
-							["colorB"] = 0.4,
+							["rotate"] = 0,
+							["duration_type"] = "seconds",
+							["scalex"] = 1,
 						},
 						["finish"] = {
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -7479,7 +7480,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -7488,7 +7489,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -7501,7 +7502,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_format"] = 0,
+							["text_anchorYOffset"] = 2,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -7509,7 +7510,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["text_wordWrap"] = "WordWrap",
@@ -7523,8 +7524,8 @@ CrokUI:LoadData({
 							},
 							["anchor_point"] = "OUTER_TOP",
 							["text_fontSize"] = 10,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 2,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -7537,7 +7538,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_format"] = 0,
+							["text_anchorYOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -7545,7 +7546,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["text_wordWrap"] = "WordWrap",
@@ -7559,17 +7560,13 @@ CrokUI:LoadData({
 							},
 							["anchor_point"] = "OUTER_BOTTOM",
 							["text_fontSize"] = 10,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [4]
 					},
 					["height"] = 30,
 					["load"] = {
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
+						["ingroup"] = {
 						},
 						["use_size"] = false,
 						["use_level"] = true,
@@ -7578,78 +7575,82 @@ CrokUI:LoadData({
 								[60] = true,
 							},
 						},
-						["ingroup"] = {
+						["level"] = {
+							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
+							},
 						},
-						["use_exact_spellknown"] = false,
+						["use_alive"] = true,
 						["use_talent"] = false,
 						["use_class"] = true,
 						["use_spellknown"] = false,
-						["use_zoneIds"] = false,
-						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_alive"] = true,
-						["level"] = {
-							"80", -- [1]
+						["use_vehicleUi"] = false,
+						["use_zoneIds"] = false,
+						["use_exact_spellknown"] = false,
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
 								["party"] = true,
-								["fortyman"] = true,
+								["twenty"] = true,
 								["ten"] = true,
 								["twentyfive"] = true,
-								["twenty"] = true,
+								["fortyman"] = true,
 								["pvp"] = true,
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["keepAspectRatio"] = false,
-					["cooldown"] = false,
-					["conditions"] = {
+					["preferToUpdate"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
+					["displayIcon"] = "Interface\\Icons\\Ability_Poisons",
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["icon"] = true,
-					["cooldownEdge"] = false,
+					["customText"] = "",
+					["xOffset"] = 0,
 					["authorOptions"] = {
 					},
-					["config"] = {
-					},
+					["uid"] = "5lZe69bYs(k",
+					["frameStrata"] = 2,
+					["width"] = 30,
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Weapon Enchant Missing(MH)",
+					["selfPoint"] = "CENTER",
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["selfPoint"] = "CENTER",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Weapon Enchant Missing(MH)",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 30,
-					["frameStrata"] = 2,
-					["uid"] = "5lZe69bYs(k",
-					["inverse"] = false,
-					["xOffset"] = 0,
-					["customText"] = "",
-					["displayIcon"] = "Interface\\Icons\\Ability_Poisons",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["cooldownEdge"] = false,
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["keepAspectRatio"] = false,
 				},
 				["[Rogue] Intervene"] = {
 					["iconSource"] = -1,
@@ -7664,9 +7665,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -7681,15 +7682,15 @@ CrokUI:LoadData({
 								["auraspellids"] = {
 									"3411", -- [1]
 								},
-								["subeventSuffix"] = "_CAST_START",
+								["useName"] = false,
 								["spellIds"] = {
 								},
-								["names"] = {
-								},
-								["subeventPrefix"] = "SPELL",
 								["auranames"] = {
 								},
-								["useName"] = false,
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -7703,20 +7704,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -7729,7 +7730,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -7738,7 +7739,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -7750,9 +7751,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -7765,17 +7766,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -7802,48 +7803,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "qH2glB(U9nW",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Intervene",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Intervene",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "qH2glB(U9nW",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] CD - Dismantle"] = {
 					["iconSource"] = -1,
@@ -7868,12 +7869,12 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
+								["spellName"] = 51722,
 								["names"] = {
 								},
-								["spellName"] = 51722,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -7890,12 +7891,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -7903,8 +7904,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -7915,7 +7916,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -7924,7 +7925,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -7936,9 +7937,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -7951,30 +7952,31 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
@@ -7985,7 +7987,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -7993,50 +7994,50 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "x6xrLFihf5y",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Dismantle",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Dismantle",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "x6xrLFihf5y",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
 				},
 				["[Rogue] CD - Scourge Racial"] = {
@@ -8052,9 +8053,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -8072,17 +8073,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Voluntad de los Renegados",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 7744,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -8093,20 +8094,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -8119,7 +8120,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -8128,7 +8129,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -8140,9 +8141,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -8155,17 +8156,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
@@ -8201,43 +8202,43 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "lGj4FtAUqOn",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Scourge Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Scourge Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "lGj4FtAUqOn",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Trickz of the Trade"] = {
@@ -8253,9 +8254,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -8263,22 +8264,22 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["useName"] = true,
 								["useGroup_count"] = true,
-								["group_countOperator"] = ">",
+								["debuffType"] = "HELPFUL",
 								["ownOnly"] = true,
 								["event"] = "Health",
 								["names"] = {
 								},
-								["unit"] = "group",
-								["subeventSuffix"] = "_CAST_START",
+								["auranames"] = {
+									"57934", -- [1]
+								},
+								["type"] = "aura2",
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
 								["group_count"] = "0",
-								["type"] = "aura2",
-								["auranames"] = {
-									"57934", -- [1]
-								},
-								["debuffType"] = "HELPFUL",
+								["subeventSuffix"] = "_CAST_START",
+								["unit"] = "group",
+								["group_countOperator"] = ">",
 							},
 							["untrigger"] = {
 							},
@@ -8295,20 +8296,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Secretos del oficio",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 57934,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -8321,20 +8322,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -8347,7 +8348,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -8356,7 +8357,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -8368,9 +8369,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -8383,21 +8384,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -8406,11 +8407,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -8419,7 +8420,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -8457,36 +8458,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "8VK3(oQFZyg",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Trickz of the Trade",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Trickz of the Trade",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "8VK3(oQFZyg",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -8565,11 +8570,7 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Low quantity:Instant Poison IX"] = {
@@ -8590,32 +8591,32 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["count_operator"] = "<",
+								["debuffType"] = "HELPFUL",
 								["itemName"] = 43231,
 								["use_count"] = true,
 								["subeventSuffix"] = "_CAST_START",
-								["use_exact_itemName"] = true,
+								["type"] = "item",
 								["use_genericShowOn"] = true,
 								["use_itemName"] = true,
 								["unit"] = "player",
-								["names"] = {
-								},
+								["genericShowOn"] = "showOnCooldown",
+								["subeventPrefix"] = "SPELL",
 								["count"] = "11",
+								["event"] = "Item Count",
 								["spellIds"] = {
 								},
-								["event"] = "Item Count",
-								["subeventPrefix"] = "SPELL",
-								["genericShowOn"] = "showOnCooldown",
-								["type"] = "item",
-								["debuffType"] = "HELPFUL",
+								["names"] = {
+								},
+								["use_exact_itemName"] = true,
+								["count_operator"] = "<",
 							},
 							["untrigger"] = {
 							},
@@ -8629,8 +8630,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
 							["colorR"] = 0.4,
@@ -8638,30 +8639,30 @@ CrokUI:LoadData({
 							["colorB"] = 0.4,
 							["colorG"] = 0.4,
 							["use_translate"] = false,
-							["scalex"] = 1,
-							["duration"] = "1.5",
+							["colorA"] = 1,
+							["scaley"] = 1,
 							["type"] = "custom",
-							["rotate"] = 0,
+							["easeStrength"] = 1,
 							["easeType"] = "none",
 							["translateFunc"] = "function(progress, startX, startY, deltaX, deltaY)\n    return startX + (progress * deltaX), startY + (progress * deltaY)\nend\n",
 							["use_color"] = true,
 							["alpha"] = 0,
-							["colorType"] = "pulseHSV",
-							["y"] = 0,
 							["x"] = 0,
-							["translateType"] = "straightTranslate",
+							["y"] = 0,
+							["colorType"] = "pulseHSV",
 							["preset"] = "alphaPulse",
+							["translateType"] = "straightTranslate",
 							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return WeakAuras.GetHSVTransition(newProgress, r1, g1, b1, a1, r2, g2, b2, a2)\nend\n",
-							["easeStrength"] = 1,
-							["scaley"] = 1,
-							["colorA"] = 1,
+							["rotate"] = 0,
+							["duration"] = "1.5",
+							["scalex"] = 1,
 						},
 						["finish"] = {
 							["type"] = "none",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "slideright",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -8672,7 +8673,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -8681,7 +8682,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -8694,7 +8695,7 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "RIGHT",
 							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
+							["text_anchorYOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 2,
 							["text_color"] = {
@@ -8704,7 +8705,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_shadowColor"] = {
 								0, -- [1]
@@ -8718,8 +8719,8 @@ CrokUI:LoadData({
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["text_shadowXOffset"] = 0,
 						}, -- [3]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -8732,7 +8733,7 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "RIGHT",
 							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
+							["text_anchorYOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 2,
 							["text_color"] = {
@@ -8742,7 +8743,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_shadowColor"] = {
 								0, -- [1]
@@ -8756,8 +8757,8 @@ CrokUI:LoadData({
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["text_shadowXOffset"] = 0,
 						}, -- [4]
 					},
 					["height"] = 36,
@@ -8780,16 +8781,16 @@ CrokUI:LoadData({
 							},
 						},
 						["use_class"] = true,
-						["level_operator"] = {
-							">=", -- [1]
-						},
-						["use_alive"] = true,
-						["use_vehicleUi"] = false,
-						["use_level"] = true,
+						["use_combat"] = false,
 						["level"] = {
 							"80", -- [1]
 						},
-						["use_combat"] = false,
+						["use_vehicleUi"] = false,
+						["use_level"] = true,
+						["use_alive"] = true,
+						["level_operator"] = {
+							">=", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -8798,14 +8799,46 @@ CrokUI:LoadData({
 					["useAdjustededMax"] = false,
 					["source"] = "import",
 					["cooldownEdge"] = false,
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["authorOptions"] = {
+					},
+					["selfPoint"] = "CENTER",
+					["icon"] = true,
+					["uid"] = "ULFvY)FVW68",
+					["frameStrata"] = 2,
+					["width"] = 36,
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Low quantity:Instant Poison IX",
+					["xOffset"] = 0,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["parent"] = "[Rogue] Missings Poisons",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = "==",
-								["value"] = "0",
 								["variable"] = "stacks",
+								["value"] = "0",
 							},
 							["changes"] = {
 								{
@@ -8820,85 +8853,53 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["adjustedMax"] = "",
-					["icon"] = true,
-					["config"] = {
-					},
-					["parent"] = "[Rogue] Missings Poisons",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["xOffset"] = 0,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Low quantity:Instant Poison IX",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 36,
-					["frameStrata"] = 2,
-					["uid"] = "ULFvY)FVW68",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["authorOptions"] = {
-					},
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
-				["[Rogue] Dwarf Racial"] = {
+				["[Rogue] Low quantity:Deadly Poison IX"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["preferToUpdate"] = false,
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["track"] = "auto",
-								["use_matchedRune"] = false,
-								["use_charges"] = false,
-								["genericShowOn"] = "showOnReady",
-								["unit"] = "player",
-								["use_showgcd"] = false,
-								["use_trackcharge"] = false,
 								["debuffType"] = "HELPFUL",
-								["use_remaining"] = false,
+								["itemName"] = 43233,
+								["use_count"] = true,
 								["subeventSuffix"] = "_CAST_START",
-								["use_spellCount"] = false,
-								["event"] = "Cooldown Progress (Spell)",
+								["type"] = "item",
 								["use_genericShowOn"] = true,
-								["realSpellName"] = "Forma de piedra",
-								["use_spellName"] = true,
+								["use_itemName"] = true,
+								["unit"] = "player",
+								["genericShowOn"] = "showOnCooldown",
+								["subeventPrefix"] = "SPELL",
+								["count"] = "11",
+								["event"] = "Item Count",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
-								["spellName"] = 20594,
-								["use_track"] = true,
 								["names"] = {
 								},
+								["use_exact_itemName"] = true,
+								["count_operator"] = "<",
 							},
 							["untrigger"] = {
 							},
@@ -8906,25 +8907,45 @@ CrokUI:LoadData({
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
+					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
+							["type"] = "preset",
 							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
+							["colorR"] = 0.4,
 							["duration_type"] = "seconds",
+							["colorB"] = 0.4,
+							["colorG"] = 0.4,
+							["use_translate"] = false,
+							["colorA"] = 1,
+							["scaley"] = 1,
+							["type"] = "custom",
+							["easeStrength"] = 1,
 							["easeType"] = "none",
+							["translateFunc"] = "function(progress, startX, startY, deltaX, deltaY)\n    return startX + (progress * deltaX), startY + (progress * deltaY)\nend\n",
+							["use_color"] = true,
+							["alpha"] = 0,
+							["x"] = 0,
+							["y"] = 0,
+							["colorType"] = "pulseHSV",
+							["preset"] = "alphaPulse",
+							["translateType"] = "straightTranslate",
+							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return WeakAuras.GetHSVTransition(newProgress, r1, g1, b1, a1, r2, g2, b2, a2)\nend\n",
+							["rotate"] = 0,
+							["duration"] = "1.5",
+							["scalex"] = 1,
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
-							["duration_type"] = "seconds",
 							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "slideright",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -8935,7 +8956,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -8944,11 +8965,89 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text_format_s_format"] = "none",
+							["text_text"] = "%s",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "BOTTOMRIGHT",
+							["text_automaticWidth"] = "Fixed",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "RIGHT",
+							["rotateText"] = "NONE",
+							["text_anchorYOffset"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 2,
+							["text_color"] = {
+								1, -- [1]
+								0.7843137254902, -- [2]
+								0.23529411764706, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["anchorXOffset"] = 0,
+							["text_shadowYOffset"] = 0,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_visible"] = true,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "INNER_BOTTOMRIGHT",
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["text_shadowXOffset"] = 0,
+						}, -- [3]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text_format_s_format"] = "none",
+							["text_text"] = "0",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "BOTTOMRIGHT",
+							["text_automaticWidth"] = "Fixed",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "RIGHT",
+							["rotateText"] = "NONE",
+							["text_anchorYOffset"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 2,
+							["text_color"] = {
+								1, -- [1]
+								0.7843137254902, -- [2]
+								0.23529411764706, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["anchorXOffset"] = 0,
+							["text_shadowYOffset"] = 0,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_visible"] = false,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "INNER_BOTTOMRIGHT",
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 1,
+							["text_shadowXOffset"] = 0,
+						}, -- [4]
 					},
-					["height"] = 31,
+					["height"] = 36,
 					["load"] = {
+						["ingroup"] = {
+						},
 						["use_never"] = false,
 						["talent"] = {
 							["multi"] = {
@@ -8957,18 +9056,26 @@ CrokUI:LoadData({
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
-								["ROGUE"] = true,
+								["PALADIN"] = true,
 							},
 						},
+						["level_operator"] = {
+							">=", -- [1]
+						},
+						["use_combat"] = false,
+						["level"] = {
+							"80", -- [1]
+						},
 						["use_class"] = true,
-						["use_spellknown"] = true,
+						["use_spellknown"] = false,
+						["use_level"] = true,
 						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
+						["use_alive"] = true,
 						["use_exact_spellknown"] = false,
-						["spellknown"] = 20594,
 						["size"] = {
 							["multi"] = {
 							},
@@ -8976,79 +9083,62 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
-					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Dwarf Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "pe)tNnJzhqv",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
-					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "spellUsable",
-								["value"] = 0,
-							},
-							["changes"] = {
-								{
-									["value"] = {
-										0.4, -- [1]
-										0.4, -- [2]
-										0.4, -- [3]
-										1, -- [4]
-									},
-									["property"] = "color",
-								}, -- [1]
-							},
-						}, -- [1]
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "onCooldown",
-								["value"] = 1,
-							},
-							["linked"] = true,
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-							},
-						}, -- [2]
-					},
+					["cooldownEdge"] = false,
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["displayIcon"] = "",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["authorOptions"] = {
+					},
+					["selfPoint"] = "CENTER",
+					["icon"] = true,
+					["uid"] = "RrsQw7Cg(lP",
+					["frameStrata"] = 2,
+					["width"] = 36,
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Low quantity:Deadly Poison IX",
+					["xOffset"] = 0,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["parent"] = "[Rogue] Missings Poisons",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["op"] = "==",
+								["variable"] = "stacks",
+								["value"] = "0",
+							},
+							["changes"] = {
+								{
+								}, -- [1]
+								{
+									["property"] = "sub.3.text_visible",
+								}, -- [2]
+								{
+									["value"] = true,
+									["property"] = "sub.4.text_visible",
+								}, -- [3]
+							},
+						}, -- [1]
+					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Master's Call"] = {
@@ -9064,9 +9154,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -9083,11 +9173,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -9101,20 +9191,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -9127,7 +9217,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -9136,7 +9226,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -9148,9 +9238,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -9163,17 +9253,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -9200,48 +9290,48 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "askQWz9rFKd",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Master's Call",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Master's Call",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "askQWz9rFKd",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
 				["[Rogue] Utility"] = {
 					["grow"] = "RIGHT",
@@ -9261,12 +9351,7 @@ CrokUI:LoadData({
 					["wagoID"] = "jDIlZXsGS",
 					["parent"] = "[OhanaUI] - C - RogueUI",
 					["preferToUpdate"] = false,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
+					["gridType"] = "RD",
 					["yOffset"] = 1,
 					["sortHybridTable"] = {
 						["[Rogue] NightElf Racial"] = false,
@@ -9280,24 +9365,28 @@ CrokUI:LoadData({
 						["[Rogue] Scourge Racial"] = false,
 						["[Rogue] Feint"] = false,
 					},
-					["useAnchorPerUnit"] = false,
-					["sharedFrameLevel"] = true,
-					["fullCircle"] = true,
 					["rowSpace"] = -1,
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["useAnchorPerUnit"] = false,
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["names"] = {
-								},
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -9305,7 +9394,8 @@ CrokUI:LoadData({
 								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Health",
-								["unit"] = "player",
+								["names"] = {
+								},
 							},
 							["untrigger"] = {
 							},
@@ -9313,23 +9403,41 @@ CrokUI:LoadData({
 					},
 					["columnSpace"] = -1,
 					["internalVersion"] = 90,
-					["stagger"] = 0,
-					["selfPoint"] = "TOPLEFT",
-					["align"] = "LEFT",
 					["authorOptions"] = {
 					},
-					["arcLength"] = 360,
+					["selfPoint"] = "TOPLEFT",
+					["align"] = "LEFT",
+					["gridWidth"] = 6,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
 					["desc"] = "",
-					["rotation"] = 0,
-					["useLimit"] = true,
+					["stagger"] = 0,
+					["borderInset"] = 1,
 					["version"] = 6,
 					["subRegions"] = {
 					},
-					["config"] = {
-					},
-					["source"] = "import",
+					["uid"] = "Av4mqYkwR6Q",
+					["borderEdge"] = "Square Full White",
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -9341,26 +9449,26 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["stepAngle"] = 15,
+					["xOffset"] = 0,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["alpha"] = 1,
-					["animate"] = false,
-					["xOffset"] = 0,
+					["frameStrata"] = 2,
+					["source"] = "import",
+					["sort"] = "none",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["anchorFrameFrame"] = "ElvUF_Player",
-					["regionType"] = "dynamicgroup",
+					["stepAngle"] = 15,
 					["borderSize"] = 2,
 					["limit"] = 6,
 					["radius"] = 200,
@@ -9373,855 +9481,269 @@ CrokUI:LoadData({
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Utility",
-					["sort"] = "none",
-					["frameStrata"] = 2,
+					["regionType"] = "dynamicgroup",
+					["alpha"] = 1,
 					["anchorFrameType"] = "SELECTFRAME",
-					["borderEdge"] = "Square Full White",
-					["uid"] = "Av4mqYkwR6Q",
-					["borderInset"] = 1,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
+					["animate"] = false,
+					["config"] = {
 					},
-					["gridWidth"] = 6,
+					["useLimit"] = true,
+					["rotation"] = 0,
+					["arcLength"] = 360,
 					["conditions"] = {
 					},
 					["information"] = {
 						["forceEvents"] = true,
 						["showNilIsFalse"] = true,
 					},
-					["gridType"] = "RD",
+					["fullCircle"] = true,
 				},
-				["[Rogue] Adrenaline Rush"] = {
-					["iconSource"] = -1,
+				["[Rogue] Combo Point #5"] = {
+					["sparkWidth"] = 10,
+					["sparkOffsetX"] = 0,
 					["wagoID"] = "jDIlZXsGS",
 					["xOffset"] = 0,
 					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
+					["authorOptions"] = {
+					},
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"13750", -- [1]
+								["type"] = "unit",
+								["power"] = {
+									"5", -- [1]
 								},
-								["ownOnly"] = true,
-								["event"] = "Health",
-								["unit"] = "player",
-								["spellIds"] = {
+								["power_operator"] = {
+									">=", -- [1]
 								},
-								["names"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["useName"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						{
-							["trigger"] = {
-								["track"] = "cooldown",
-								["use_matchedRune"] = false,
-								["use_charges"] = false,
-								["genericShowOn"] = "showAlways",
-								["subeventPrefix"] = "SPELL",
-								["use_showgcd"] = true,
-								["remaining"] = "60",
-								["debuffType"] = "HELPFUL",
-								["use_remaining"] = false,
-								["subeventSuffix"] = "_CAST_START",
+								["use_power"] = true,
+								["event"] = "Power",
 								["use_unit"] = true,
 								["names"] = {
 								},
-								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
-								["realSpellName"] = "Subidón de adrenalina",
-								["use_spellName"] = true,
-								["spellIds"] = {
-								},
-								["remaining_operator"] = "==",
-								["spellName"] = 13750,
-								["use_genericShowOn"] = true,
-								["use_track"] = true,
-								["unit"] = "player",
-							},
-							["untrigger"] = {
-							},
-						}, -- [2]
-						["disjunctive"] = "custom",
-						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "CENTER",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 1,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [3]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								1, -- [1]
-								0.7843137254902, -- [2]
-								0.23529411764706, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = false,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
-						}, -- [4]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = false,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
-						}, -- [5]
-					},
-					["height"] = 37,
-					["load"] = {
-						["use_never"] = false,
-						["talent"] = {
-							["single"] = 60,
-							["multi"] = {
-								[60] = true,
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
-						},
-						["use_class"] = true,
-						["use_spellknown"] = true,
-						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["use_exact_spellknown"] = false,
-						["spellknown"] = 13750,
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["cooldown"] = true,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
-					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Adrenaline Rush",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "7F9wC5kIjQe",
-					["inverse"] = true,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
-					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "show",
-								["value"] = 1,
-							},
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "sub.4.border_visible",
-								}, -- [1]
-								{
-									["value"] = true,
-									["property"] = "sub.5.border_visible",
-								}, -- [2]
-								{
-									["property"] = "inverse",
-								}, -- [3]
-							},
-						}, -- [1]
-						{
-							["check"] = {
-								["trigger"] = 2,
-								["variable"] = "spellUsable",
-								["value"] = 0,
-							},
-							["linked"] = true,
-							["changes"] = {
-								{
-									["value"] = {
-										0.4, -- [1]
-										0.4, -- [2]
-										0.4, -- [3]
-										1, -- [4]
-									},
-									["property"] = "color",
-								}, -- [1]
-							},
-						}, -- [2]
-						{
-							["check"] = {
-								["trigger"] = 2,
-								["variable"] = "onCooldown",
-								["value"] = 1,
-							},
-							["linked"] = true,
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-							},
-						}, -- [3]
-						{
-							["check"] = {
-								["trigger"] = -2,
-								["variable"] = "AND",
-								["checks"] = {
-									{
-										["trigger"] = 1,
-										["variable"] = "show",
-										["value"] = 0,
-									}, -- [1]
-									{
-										["trigger"] = 2,
-										["variable"] = "onCooldown",
-										["value"] = 0,
-									}, -- [2]
-								},
-							},
-							["changes"] = {
-								{
-									["property"] = "sub.3.text_visible",
-								}, -- [1]
-							},
-						}, -- [4]
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["iconInset"] = 0,
-				},
-				["[Rogue] Soulstone Resurrection"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
-					["preferToUpdate"] = false,
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["showClones"] = false,
-								["type"] = "aura2",
-								["auranames"] = {
-									"47883", -- [1]
-								},
-								["ownOnly"] = false,
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
+								["powertype"] = 4,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["use_powertype"] = true,
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
+						{
+							["trigger"] = {
+								["type"] = "unit",
+								["use_alwaystrue"] = true,
+								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
+								["event"] = "Conditions",
+								["use_unit"] = true,
+							},
+							["untrigger"] = {
+							},
+						}, -- [2]
 						["disjunctive"] = "any",
 						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%1.casterName",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_text_format_1.casterName_format"] = "Unit",
-							["text_text_format_1.unitName_abbreviate"] = true,
-							["rotateText"] = "NONE",
-							["text_text_format_1.casterName_abbreviate"] = true,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_shadowYOffset"] = 0,
-							["text_text_format_1.casterName_pad"] = false,
-							["text_wordWrap"] = "WordWrap",
-							["text_fontType"] = "OUTLINE",
-							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_1.unitName_realm_name"] = "never",
-							["text_text_format_1.unitName_color"] = "class",
-							["text_text_format_1.casterName_realm_name"] = "never",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "TOP",
-							["text_automaticWidth"] = "Auto",
-							["text_text_format_1.casterName_color"] = "class",
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["type"] = "subtext",
-							["anchorXOffset"] = 0,
-							["text_font"] = "Expressway",
-							["text_text_format_1.unitName_format"] = "Unit",
-							["text_anchorYOffset"] = 16,
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowXOffset"] = 0,
-							["text_visible"] = true,
-							["text_fixedWidth"] = 64,
-							["text_text_format_1.unitName_abbreviate_max"] = 5,
-							["anchor_point"] = "OUTER_TOP",
-							["text_text_format_1.casterName_abbreviate_max"] = 4,
-							["text_text_format_1.casterName_pad_mode"] = "left",
-							["text_text_format_1.casterName_pad_max"] = 8,
-						}, -- [3]
-					},
-					["height"] = 35,
-					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
+					["icon_color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Soulstone Resurrection",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "vX7oZPi990y",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
+					["internalVersion"] = 90,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["conditions"] = {
-					},
+					["selfPoint"] = "CENTER",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-				},
-				["[Rogue] CD - Orc Racial"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"20572", -- [1]
-								},
-								["ownOnly"] = true,
-								["event"] = "Health",
-								["unit"] = "player",
-								["spellIds"] = {
-								},
-								["names"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["useName"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						{
-							["trigger"] = {
-								["track"] = "auto",
-								["use_matchedRune"] = false,
-								["use_charges"] = false,
-								["genericShowOn"] = "showOnCooldown",
-								["unit"] = "player",
-								["use_showgcd"] = false,
-								["use_trackcharge"] = false,
-								["debuffType"] = "HELPFUL",
-								["use_remaining"] = false,
-								["subeventSuffix"] = "_CAST_START",
-								["use_spellCount"] = false,
-								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
-								["realSpellName"] = "Furia sangrienta",
-								["use_spellName"] = true,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
-								["spellName"] = 20572,
-								["use_track"] = true,
-								["names"] = {
-								},
-							},
-							["untrigger"] = {
-							},
-						}, -- [2]
-						["disjunctive"] = "custom",
-						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
+					["enableGradient"] = false,
+					["barColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0, -- [4]
 					},
 					["desaturate"] = false,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.70000001788139, -- [4]
+					},
+					["uid"] = "YGPAQs0mmfM",
 					["version"] = 6,
 					["subRegions"] = {
 						{
 							["type"] = "subbackground",
 						}, -- [1]
 						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								0.60000002384186, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["type"] = "subforeground",
 						}, -- [2]
 						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "CENTER",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 1,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
+							["border_size"] = 1,
+							["border_offset"] = 0,
+							["border_visible"] = true,
+							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["anchor_area"] = "bar",
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
 						}, -- [3]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								1, -- [1]
-								0.7843137254902, -- [2]
-								0.23529411764706, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = false,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
-						}, -- [4]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = false,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
-						}, -- [5]
 					},
-					["height"] = 31,
+					["gradientOrientation"] = "HORIZONTAL",
+					["textureSource"] = "LSM",
 					["load"] = {
-						["use_never"] = false,
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
 						["talent"] = {
+							["single"] = 70,
+							["multi"] = {
+								[70] = true,
+							},
+						},
+						["spec"] = {
 							["multi"] = {
 							},
 						},
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
-								["ROGUE"] = true,
 							},
 						},
-						["use_class"] = true,
-						["use_spellknown"] = true,
-						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["use_exact_spellknown"] = false,
-						["spellknown"] = 20572,
 						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
+					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
+					["height"] = 12,
 					["source"] = "import",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["toolTipArea"] = "ICON",
 					["config"] = {
 					},
-					["color"] = {
+					["icon"] = false,
+					["width"] = 58,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["alpha"] = 1,
+					["parent"] = "[Rogue] Combo Points",
+					["icon_side"] = "RIGHT",
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["sparkHeight"] = 30,
+					["texture"] = "OhanaDegraded",
+					["spark"] = false,
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Combo Point #5",
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["preferToUpdate"] = false,
+					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
-						0.60000002384186, -- [4]
+						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Orc Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "VyttOFCnQLb",
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
+					["sparkOffsetY"] = 0,
+					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
-								["variable"] = "show",
-								["value"] = 1,
+								["op"] = ">=",
+								["variable"] = "power",
+								["value"] = "5",
 							},
 							["changes"] = {
 								{
-									["property"] = "color",
-								}, -- [1]
-								{
-									["property"] = "inverse",
-								}, -- [2]
-								{
 									["value"] = {
-										0, -- [1]
-										0, -- [2]
+										0.86666666666667, -- [1]
+										0.011764705882353, -- [2]
 										0, -- [3]
 										1, -- [4]
 									},
-									["property"] = "sub.2.border_color",
-								}, -- [3]
-								{
-									["value"] = true,
-									["property"] = "sub.4.border_visible",
-								}, -- [4]
-								{
-									["value"] = true,
-									["property"] = "sub.5.border_visible",
-								}, -- [5]
+									["property"] = "backgroundColor",
+								}, -- [1]
 							},
 						}, -- [1]
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["op"] = "==",
+								["variable"] = "power",
+								["value"] = "5",
+							},
+							["changes"] = {
+								{
+									["value"] = {
+										["sound_type"] = "Play",
+										["sound"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Sounds\\sonar.ogg",
+										["sound_channel"] = "Master",
+									},
+									["property"] = "sound",
+								}, -- [1]
+							},
+						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
-					["iconInset"] = 0,
+					["iconSource"] = -1,
 				},
 				["[Rogue] Hunger For Blood"] = {
 					["iconSource"] = -1,
@@ -10236,9 +9758,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -10255,9 +9777,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -10275,20 +9797,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Hambre de sangre",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 63848,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -10301,20 +9823,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -10327,7 +9849,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -10336,7 +9858,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -10348,9 +9870,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -10363,21 +9885,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -10386,11 +9908,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -10399,7 +9921,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -10437,36 +9959,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = ")(Y1EqgMZ)H",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Hunger For Blood",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						0.4, -- [1]
 						0.4, -- [2]
 						0.4, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Hunger For Blood",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = ")(Y1EqgMZ)H",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -10489,773 +10015,33 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["iconInset"] = 0,
-				},
-				["[Rogue] Hand of Freedom"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
-					["preferToUpdate"] = false,
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["showClones"] = false,
-								["type"] = "aura2",
-								["auranames"] = {
-									"1044", -- [1]
-								},
-								["ownOnly"] = false,
-								["event"] = "Health",
-								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "AUTO",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 20,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [3]
-					},
-					["height"] = 35,
-					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Hand of Freedom",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "gfv57p5A4vo",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-				},
-				["[Rogue] Cooldowns"] = {
-					["grow"] = "GRID",
-					["controlledChildren"] = {
-						"[Rogue] CD - Evasion", -- [1]
-						"[Rogue] CD - Stealth", -- [2]
-						"[Rogue] CD - Dwarf Racial", -- [3]
-						"[Rogue] CD - NightElf Racial", -- [4]
-						"[Rogue] CD - Orc Racial", -- [5]
-						"[Rogue] CD - Troll Racial", -- [6]
-						"[Rogue] CD - Blind", -- [7]
-						"[Rogue] CD - Deadly Throw", -- [8]
-						"[Rogue] CD - Dismantle", -- [9]
-						"[Rogue] CD - Distract", -- [10]
-						"[Rogue] CD - Feint", -- [11]
-						"[Rogue] CD - Gouge", -- [12]
-						"[Rogue] CD - Kick", -- [13]
-						"[Rogue] CD - Kidney Shot", -- [14]
-						"[Rogue] CD - Human Racial", -- [15]
-						"[Rogue] CD - Gnome Racial", -- [16]
-						"[Rogue] CD - Scourge Racial", -- [17]
-						"[Rogue] CD - BloodElf Racial", -- [18]
-					},
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[OhanaUI] - C - RogueUI",
-					["preferToUpdate"] = false,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["yOffset"] = -32,
-					["sortHybridTable"] = {
-						["[Rogue] CD - Stealth"] = false,
-						["[Rogue] CD - Deadly Throw"] = false,
-						["[Rogue] CD - Dismantle"] = false,
-						["[Rogue] CD - Gouge"] = false,
-						["[Rogue] CD - Evasion"] = false,
-						["[Rogue] CD - Troll Racial"] = false,
-						["[Rogue] CD - BloodElf Racial"] = false,
-						["[Rogue] CD - Kick"] = false,
-						["[Rogue] CD - Orc Racial"] = false,
-						["[Rogue] CD - Feint"] = false,
-						["[Rogue] CD - NightElf Racial"] = false,
-						["[Rogue] CD - Kidney Shot"] = false,
-						["[Rogue] CD - Distract"] = false,
-						["[Rogue] CD - Dwarf Racial"] = false,
-						["[Rogue] CD - Human Racial"] = false,
-						["[Rogue] CD - Gnome Racial"] = false,
-						["[Rogue] CD - Scourge Racial"] = false,
-						["[Rogue] CD - Blind"] = false,
-					},
-					["useAnchorPerUnit"] = false,
-					["sharedFrameLevel"] = true,
-					["fullCircle"] = true,
-					["rowSpace"] = -1,
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["names"] = {
-								},
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = -1,
-					["internalVersion"] = 90,
-					["stagger"] = 0,
-					["selfPoint"] = "TOPLEFT",
-					["align"] = "LEFT",
-					["authorOptions"] = {
-					},
-					["arcLength"] = 360,
-					["desc"] = "",
-					["rotation"] = 0,
-					["useLimit"] = true,
-					["version"] = 6,
-					["subRegions"] = {
-					},
-					["config"] = {
-					},
-					["source"] = "import",
-					["load"] = {
-						["size"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["stepAngle"] = 15,
-					["backdropColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.5, -- [4]
-					},
-					["alpha"] = 1,
-					["animate"] = false,
-					["xOffset"] = 0,
-					["scale"] = 1,
-					["centerType"] = "LR",
-					["border"] = false,
-					["anchorFrameFrame"] = "ElvUF_Player",
-					["regionType"] = "dynamicgroup",
-					["borderSize"] = 2,
-					["limit"] = 6,
-					["radius"] = 200,
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
-					["space"] = -1,
-					["anchorFrameParent"] = false,
-					["constantFactor"] = "RADIUS",
-					["anchorPoint"] = "BOTTOMLEFT",
-					["borderOffset"] = 4,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Cooldowns",
-					["sort"] = "none",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SELECTFRAME",
-					["borderEdge"] = "Square Full White",
-					["uid"] = "TFAK06NwEzR",
-					["borderInset"] = 1,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["gridWidth"] = 6,
-					["conditions"] = {
-					},
-					["information"] = {
-						["forceEvents"] = true,
-						["showNilIsFalse"] = true,
-					},
-					["gridType"] = "RD",
-				},
-				["[Rogue] Battle Squawk"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
-					["preferToUpdate"] = false,
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["showClones"] = false,
-								["type"] = "aura2",
-								["auranames"] = {
-									"23060", -- [1]
-								},
-								["event"] = "Health",
-								["unit"] = "player",
-								["names"] = {
-								},
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["useExactSpellId"] = false,
-								["useName"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "AUTO",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 20,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [3]
-					},
-					["height"] = 35,
-					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["single"] = 106,
-							["multi"] = {
-								[106] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Battle Squawk",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "CY8o8q2lOj2",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-				},
-				["[Rogue] Evasion"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "spell",
-								["subeventSuffix"] = "_CAST_START",
-								["debuffType"] = "HELPFUL",
-								["use_genericShowOn"] = true,
-								["genericShowOn"] = "showOnReady",
-								["names"] = {
-								},
-								["use_showgcd"] = true,
-								["use_spellName"] = true,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
-								["realSpellName"] = "Evasión",
-								["unit"] = "player",
-								["spellName"] = 26669,
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "\n",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "none",
-							["easeType"] = "none",
-							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
-							["preset"] = "slidetop",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-					},
-					["height"] = 31,
-					["load"] = {
-						["use_class"] = true,
-						["use_spellknown"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["single"] = 62,
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["spellknown"] = 26669,
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
 					["cooldown"] = true,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
-					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Evasion",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "cKeAY9Hkdg)",
-					["inverse"] = true,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
-					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "spellUsable",
-								["value"] = 0,
-							},
-							["changes"] = {
-								{
-									["value"] = {
-										0.4, -- [1]
-										0.4, -- [2]
-										0.4, -- [3]
-										1, -- [4]
-									},
-									["property"] = "color",
-								}, -- [1]
-							},
-						}, -- [1]
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
 					["iconInset"] = 0,
 				},
-				["[Rogue] CD - Evasion"] = {
+				["[Rogue] CD - Orc Racial"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["xOffset"] = 0,
-					["preferToUpdate"] = false,
+					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
 					["cooldownEdge"] = false,
-					["icon"] = true,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
 					["triggers"] = {
 						{
 							["trigger"] = {
 								["type"] = "aura2",
 								["auranames"] = {
-									"26669", -- [1]
+									"20572", -- [1]
 								},
 								["ownOnly"] = true,
 								["event"] = "Health",
@@ -11264,9 +10050,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -11274,54 +10060,57 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["trigger"] = {
-								["type"] = "spell",
-								["subeventSuffix"] = "_CAST_START",
-								["use_genericShowOn"] = true,
+								["track"] = "auto",
+								["use_matchedRune"] = false,
+								["use_charges"] = false,
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
-								["realSpellName"] = "Evasión",
-								["use_spellName"] = true,
-								["spellIds"] = {
-								},
+								["use_showgcd"] = false,
+								["use_trackcharge"] = false,
 								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
+								["use_remaining"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
 								["names"] = {
 								},
-								["spellName"] = 26669,
+								["realSpellName"] = "Furia sangrienta",
+								["use_spellName"] = true,
+								["spellIds"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["spellName"] = 20572,
+								["type"] = "spell",
+								["use_track"] = true,
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
 						}, -- [2]
 						["disjunctive"] = "custom",
-						["customTriggerLogic"] = "function(t)\nreturn t[2]\nend",
+						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
+					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
+							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
+							["easeType"] = "none",
 						},
 					},
 					["desaturate"] = false,
@@ -11332,7 +10121,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -11341,7 +10130,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -11353,9 +10142,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -11368,21 +10157,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -11391,11 +10180,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -11404,31 +10193,31 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 31,
 					["load"] = {
-						["use_class"] = true,
-						["use_spellknown"] = false,
+						["use_never"] = false,
 						["talent"] = {
-							["single"] = 66,
 							["multi"] = {
-								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
 								["ROGUE"] = true,
 							},
 						},
+						["use_class"] = true,
+						["use_spellknown"] = true,
+						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
 						["use_exact_spellknown"] = false,
+						["spellknown"] = 20572,
 						["size"] = {
 							["multi"] = {
 							},
@@ -11436,36 +10225,44 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "VyttOFCnQLb",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Orc Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "jyiNmcwImDW",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Evasion",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
 					["config"] = {
 					},
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -11500,40 +10297,479 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
+					["cooldown"] = false,
+					["iconInset"] = 0,
+				},
+				["[Rogue] Combo Point #3"] = {
+					["sparkWidth"] = 10,
+					["sparkOffsetX"] = 0,
+					["wagoID"] = "jDIlZXsGS",
+					["xOffset"] = 0,
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["authorOptions"] = {
+					},
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "unit",
+								["power"] = {
+									"3", -- [1]
+								},
+								["power_operator"] = {
+									">=", -- [1]
+								},
+								["use_power"] = true,
+								["event"] = "Power",
+								["use_unit"] = true,
+								["names"] = {
+								},
+								["powertype"] = 4,
+								["spellIds"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["use_powertype"] = true,
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						{
+							["trigger"] = {
+								["type"] = "unit",
+								["use_alwaystrue"] = true,
+								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
+								["event"] = "Conditions",
+								["use_unit"] = true,
+							},
+							["untrigger"] = {
+							},
+						}, -- [2]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["icon_color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["internalVersion"] = 90,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["enableGradient"] = false,
+					["barColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0, -- [4]
+					},
+					["desaturate"] = false,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.70000001788139, -- [4]
+					},
+					["uid"] = "YvhL4)16elt",
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subforeground",
+						}, -- [2]
+						{
+							["border_size"] = 1,
+							["border_offset"] = 0,
+							["border_visible"] = true,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["anchor_area"] = "bar",
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [3]
+					},
+					["gradientOrientation"] = "HORIZONTAL",
+					["textureSource"] = "LSM",
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["single"] = 70,
+							["multi"] = {
+								[70] = true,
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["sparkBlendMode"] = "ADD",
+					["useAdjustededMax"] = false,
+					["height"] = 12,
+					["source"] = "import",
+					["toolTipArea"] = "ICON",
+					["config"] = {
+					},
+					["icon"] = false,
+					["width"] = 59,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["alpha"] = 1,
+					["parent"] = "[Rogue] Combo Points",
+					["icon_side"] = "RIGHT",
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["sparkHeight"] = 30,
+					["texture"] = "OhanaDegraded",
+					["spark"] = false,
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Combo Point #3",
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["preferToUpdate"] = false,
+					["sparkColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["inverse"] = false,
+					["sparkOffsetY"] = 0,
+					["orientation"] = "HORIZONTAL",
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["op"] = ">=",
+								["variable"] = "power",
+								["value"] = "3",
+							},
+							["changes"] = {
+								{
+									["value"] = {
+										1, -- [1]
+										0.86274509803922, -- [2]
+										0, -- [3]
+										1, -- [4]
+									},
+									["property"] = "backgroundColor",
+								}, -- [1]
+							},
+						}, -- [1]
+					},
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["iconSource"] = -1,
+				},
+				["[Rogue] Hand of Freedom"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[Rogue] PowerUps",
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
 						},
+						["finish"] = {
+						},
 					},
-				},
-				["[Rogue] Specs"] = {
-					["arcLength"] = 360,
-					["controlledChildren"] = {
-						"[Rogue] Trickz of the Trade", -- [1]
-						"[Rogue] Blade Fiurry", -- [2]
-						"[Rogue] Hunger For Blood", -- [3]
-						"[Rogue] Adrenaline Rush", -- [4]
-						"[Rogue] Cold Blood", -- [5]
-						"[Rogue] Envenom", -- [6]
-						"[Rogue] Killing Spree", -- [7]
-						"[Rogue] Sprint", -- [8]
-						"[Rogue] Cloak of Shadows", -- [9]
-						"[Rogue] Vanish", -- [10]
-						"[Rogue] Potion of Speed", -- [11]
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["showClones"] = false,
+								["type"] = "aura2",
+								["auranames"] = {
+									"1044", -- [1]
+								},
+								["ownOnly"] = false,
+								["event"] = "Health",
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["spellIds"] = {
+								},
+								["useExactSpellId"] = false,
+								["useName"] = true,
+								["names"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = false,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "AUTO",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 20,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+					},
+					["height"] = 35,
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
 					},
 					["authorOptions"] = {
 					},
+					["customText"] = "",
+					["uid"] = "gfv57p5A4vo",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Hand of Freedom",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+				},
+				["[Rogue] Cooldowns"] = {
+					["grow"] = "GRID",
+					["controlledChildren"] = {
+						"[Rogue] CD - Evasion", -- [1]
+						"[Rogue] CD - Stealth", -- [2]
+						"[Rogue] CD - Dwarf Racial", -- [3]
+						"[Rogue] CD - NightElf Racial", -- [4]
+						"[Rogue] CD - Orc Racial", -- [5]
+						"[Rogue] CD - Troll Racial", -- [6]
+						"[Rogue] CD - Blind", -- [7]
+						"[Rogue] CD - Deadly Throw", -- [8]
+						"[Rogue] CD - Dismantle", -- [9]
+						"[Rogue] CD - Distract", -- [10]
+						"[Rogue] CD - Feint", -- [11]
+						"[Rogue] CD - Gouge", -- [12]
+						"[Rogue] CD - Kick", -- [13]
+						"[Rogue] CD - Kidney Shot", -- [14]
+						"[Rogue] CD - Human Racial", -- [15]
+						"[Rogue] CD - Gnome Racial", -- [16]
+						"[Rogue] CD - Scourge Racial", -- [17]
+						"[Rogue] CD - BloodElf Racial", -- [18]
+					},
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[OhanaUI] - C - RogueUI",
 					["preferToUpdate"] = false,
-					["yOffset"] = 1,
-					["anchorPoint"] = "BOTTOM",
+					["gridType"] = "RD",
+					["yOffset"] = -32,
+					["sortHybridTable"] = {
+						["[Rogue] CD - Stealth"] = false,
+						["[Rogue] CD - Deadly Throw"] = false,
+						["[Rogue] CD - Dismantle"] = false,
+						["[Rogue] CD - Gouge"] = false,
+						["[Rogue] CD - Blind"] = false,
+						["[Rogue] CD - Troll Racial"] = false,
+						["[Rogue] CD - BloodElf Racial"] = false,
+						["[Rogue] CD - Kick"] = false,
+						["[Rogue] CD - Scourge Racial"] = false,
+						["[Rogue] CD - Evasion"] = false,
+						["[Rogue] CD - NightElf Racial"] = false,
+						["[Rogue] CD - Kidney Shot"] = false,
+						["[Rogue] CD - Gnome Racial"] = false,
+						["[Rogue] CD - Distract"] = false,
+						["[Rogue] CD - Human Racial"] = false,
+						["[Rogue] CD - Dwarf Racial"] = false,
+						["[Rogue] CD - Feint"] = false,
+						["[Rogue] CD - Orc Racial"] = false,
+					},
+					["rowSpace"] = -1,
 					["sharedFrameLevel"] = true,
 					["borderColor"] = {
 						0, -- [1]
@@ -11541,21 +10777,71 @@ CrokUI:LoadData({
 						0, -- [3]
 						1, -- [4]
 					},
-					["space"] = -1,
+					["useAnchorPerUnit"] = false,
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
 						},
+						["finish"] = {
+						},
 					},
-					["selfPoint"] = "TOP",
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["unit"] = "player",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+								["event"] = "Health",
+								["names"] = {
+								},
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = -1,
+					["internalVersion"] = 90,
+					["authorOptions"] = {
+					},
+					["selfPoint"] = "TOPLEFT",
+					["align"] = "LEFT",
+					["gridWidth"] = 6,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
 					["desc"] = "",
 					["stagger"] = 0,
+					["borderInset"] = 1,
+					["version"] = 6,
+					["subRegions"] = {
+					},
+					["uid"] = "TFAK06NwEzR",
+					["borderEdge"] = "Square Full White",
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -11567,120 +10853,653 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["animate"] = false,
-					["customGrow"] = "function(newPositions, activeRegions)\n    local a = 0\n    local Xoffset = 0\n    local TopMin = #activeRegions\n    for i = 1, #activeRegions do\n        if i <= 8 and #activeRegions <= 8 then\n            newPositions[i] = {\n                -162 + (36 * i) + (18 * (8 - #activeRegions)), 0\n            }\n        elseif i <= 8 then\n            newPositions[i] = {\n                -162 + (36 * i) , 0\n            }\n        elseif i <= 16 and #activeRegions <= 16 then\n            local LastRegions = #activeRegions - 8\n            a = a + 1\n            newPositions[i] = {\n                -162 + (a * 36) + (18 * (8 - LastRegions)), -36\n            }\n        elseif i <= 16 then\n            local LastRegions = #activeRegions - 8\n            a = a + 1\n            newPositions[i] = {\n                -162 + (a * 36) , -36\n            }\n        end\n    end\nend",
-					["scale"] = 1,
-					["regionType"] = "dynamicgroup",
-					["constantFactor"] = "RADIUS",
-					["borderOffset"] = 0,
-					["tocversion"] = 30300,
-					["alpha"] = 1,
-					["uid"] = "c2CnQDeAOuJ",
-					["grow"] = "CUSTOM",
-					["borderBackdrop"] = "Blizzard Tooltip",
-					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[OhanaUI] - C - RogueUI",
-					["sortHybridTable"] = {
-						["[Rogue] Trickz of the Trade"] = false,
-						["[Rogue] Hunger For Blood"] = false,
-						["[Rogue] Adrenaline Rush"] = false,
-						["[Rogue] Blade Fiurry"] = false,
-						["[Rogue] Envenom"] = false,
-						["[Rogue] Cold Blood"] = false,
-						["[Rogue] Sprint"] = false,
-						["[Rogue] Killing Spree"] = false,
-						["[Rogue] Cloak of Shadows"] = false,
-						["[Rogue] Vanish"] = false,
-						["[Rogue] Potion of Speed"] = false,
-					},
-					["fullCircle"] = true,
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["names"] = {
-								},
-								["type"] = "aura2",
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Health",
-								["unit"] = "player",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-					},
-					["columnSpace"] = 1,
-					["radius"] = 200,
-					["useLimit"] = true,
-					["align"] = "LEFT",
-					["growOn"] = "changed",
-					["version"] = 6,
-					["subRegions"] = {
-					},
+					["xOffset"] = 0,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
+					["frameStrata"] = 2,
 					["source"] = "import",
+					["sort"] = "none",
+					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
-					["borderEdge"] = "Square Full White",
-					["borderSize"] = 1,
-					["limit"] = 8,
+					["anchorFrameFrame"] = "ElvUF_Player",
+					["stepAngle"] = 15,
+					["borderSize"] = 2,
+					["limit"] = 6,
+					["radius"] = 200,
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
+					["space"] = -1,
+					["anchorFrameParent"] = false,
+					["constantFactor"] = "RADIUS",
+					["anchorPoint"] = "BOTTOMLEFT",
+					["borderOffset"] = 4,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Cooldowns",
+					["regionType"] = "dynamicgroup",
+					["alpha"] = 1,
+					["anchorFrameType"] = "SELECTFRAME",
+					["animate"] = false,
+					["config"] = {
+					},
+					["useLimit"] = true,
+					["rotation"] = 0,
+					["arcLength"] = 360,
+					["conditions"] = {
+					},
+					["information"] = {
+						["forceEvents"] = true,
+						["showNilIsFalse"] = true,
+					},
+					["fullCircle"] = true,
+				},
+				["[Rogue] Battle Squawk"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[Rogue] PowerUps",
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["showClones"] = false,
+								["type"] = "aura2",
+								["auranames"] = {
+									"23060", -- [1]
+								},
+								["event"] = "Health",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["spellIds"] = {
+								},
+								["useName"] = true,
+								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 					},
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
-					["anchorFrameParent"] = false,
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "AUTO",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 20,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+					},
+					["height"] = 35,
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["single"] = 106,
+							["multi"] = {
+								[106] = true,
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
 					["xOffset"] = 0,
-					["gridType"] = "RD",
-					["stepAngle"] = 15,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "CY8o8q2lOj2",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
 					["semver"] = "1.5.4",
-					["anchorFrameFrame"] = "WeakAuras:[PC] Bar - Power",
-					["id"] = "[Rogue] Specs",
-					["borderInset"] = 1,
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Battle Squawk",
 					["frameStrata"] = 2,
-					["anchorFrameType"] = "SELECTFRAME",
-					["gridWidth"] = 5,
-					["sort"] = "none",
-					["rotation"] = 0,
-					["internalVersion"] = 90,
-					["rowSpace"] = 1,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
 					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+				},
+				["[Rogue] Evasion"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["xOffset"] = 0,
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "spell",
+								["subeventSuffix"] = "_CAST_START",
+								["spellName"] = 26669,
+								["use_genericShowOn"] = true,
+								["genericShowOn"] = "showOnReady",
+								["names"] = {
+								},
+								["use_showgcd"] = true,
+								["use_spellName"] = true,
+								["spellIds"] = {
+								},
+								["unit"] = "player",
+								["realSpellName"] = "Evasión",
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "\n",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "slidetop",
+							["duration_type"] = "seconds",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+					},
+					["height"] = 31,
+					["load"] = {
+						["use_class"] = true,
+						["use_spellknown"] = true,
+						["talent"] = {
+							["single"] = 62,
+							["multi"] = {
+							},
+						},
+						["use_vehicleUi"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
+							},
+						},
+						["spellknown"] = 26669,
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "cKeAY9Hkdg)",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Evasion",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
 					["config"] = {
 					},
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "spellUsable",
+								["value"] = 0,
+							},
+							["changes"] = {
+								{
+									["value"] = {
+										0.4, -- [1]
+										0.4, -- [2]
+										0.4, -- [3]
+										1, -- [4]
+									},
+									["property"] = "color",
+								}, -- [1]
+							},
+						}, -- [1]
+					},
+					["cooldown"] = true,
+					["iconInset"] = 0,
+				},
+				["[Rogue] Combo Point #2"] = {
+					["sparkWidth"] = 10,
+					["sparkOffsetX"] = 0,
+					["wagoID"] = "jDIlZXsGS",
+					["xOffset"] = 0,
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["authorOptions"] = {
+					},
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "unit",
+								["power"] = {
+									"2", -- [1]
+								},
+								["power_operator"] = {
+									">=", -- [1]
+								},
+								["use_power"] = true,
+								["event"] = "Power",
+								["use_unit"] = true,
+								["names"] = {
+								},
+								["powertype"] = 4,
+								["spellIds"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["use_powertype"] = true,
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						{
+							["trigger"] = {
+								["type"] = "unit",
+								["use_alwaystrue"] = true,
+								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
+								["event"] = "Conditions",
+								["use_unit"] = true,
+							},
+							["untrigger"] = {
+							},
+						}, -- [2]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["icon_color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["internalVersion"] = 90,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["enableGradient"] = false,
+					["barColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0, -- [4]
+					},
+					["desaturate"] = false,
+					["backgroundColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						0.70000001788139, -- [4]
+					},
+					["uid"] = "CZgditArGIt",
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subforeground",
+						}, -- [2]
+						{
+							["border_size"] = 1,
+							["border_offset"] = 0,
+							["border_visible"] = true,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["anchor_area"] = "bar",
+							["border_edge"] = "Square Full White",
+							["type"] = "subborder",
+						}, -- [3]
+					},
+					["gradientOrientation"] = "HORIZONTAL",
+					["textureSource"] = "LSM",
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["single"] = 70,
+							["multi"] = {
+								[70] = true,
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["sparkBlendMode"] = "ADD",
+					["useAdjustededMax"] = false,
+					["height"] = 12,
+					["source"] = "import",
+					["toolTipArea"] = "ICON",
+					["config"] = {
+					},
+					["icon"] = false,
+					["width"] = 59,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["alpha"] = 1,
+					["parent"] = "[Rogue] Combo Points",
+					["icon_side"] = "RIGHT",
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["sparkHeight"] = 30,
+					["texture"] = "OhanaDegraded",
+					["spark"] = false,
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Combo Point #2",
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["preferToUpdate"] = false,
+					["sparkColor"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["inverse"] = false,
+					["sparkOffsetY"] = 0,
+					["orientation"] = "HORIZONTAL",
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["op"] = ">=",
+								["variable"] = "power",
+								["value"] = "2",
+							},
+							["changes"] = {
+								{
+									["value"] = {
+										1, -- [1]
+										0.9843137254902, -- [2]
+										0.45098039215686, -- [3]
+										1, -- [4]
+									},
+									["property"] = "backgroundColor",
+								}, -- [1]
+							},
+						}, -- [1]
+					},
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["iconSource"] = -1,
 				},
 				["[Rogue] Combo Points"] = {
 					["arcLength"] = 360,
@@ -11710,16 +11529,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["names"] = {
-								},
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -11727,7 +11545,8 @@ CrokUI:LoadData({
 								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Health",
-								["unit"] = "player",
+								["names"] = {
+								},
 							},
 							["untrigger"] = {
 							},
@@ -11737,23 +11556,18 @@ CrokUI:LoadData({
 					["radius"] = 200,
 					["selfPoint"] = "BOTTOM",
 					["align"] = "RIGHT",
-					["useLimit"] = false,
+					["grow"] = "HORIZONTAL",
 					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
 					["internalVersion"] = 90,
 					["rotation"] = 0,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
+					["gridType"] = "RD",
 					["version"] = 6,
 					["subRegions"] = {
 					},
-					["anchorPoint"] = "TOP",
-					["stagger"] = 0,
+					["xOffset"] = 0,
+					["rowSpace"] = 1,
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -11765,22 +11579,22 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["borderInset"] = 1,
+					["uid"] = "l)q4Pg6lprK",
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["authorOptions"] = {
+					["config"] = {
 					},
 					["source"] = "import",
-					["frameStrata"] = 2,
+					["gridWidth"] = 5,
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
@@ -11788,24 +11602,24 @@ CrokUI:LoadData({
 					["stepAngle"] = 15,
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["gridWidth"] = 5,
-					["animate"] = false,
+					["alpha"] = 1,
+					["borderEdge"] = "Square Full White",
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -11817,22 +11631,223 @@ CrokUI:LoadData({
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Combo Points",
-					["borderEdge"] = "Square Full White",
-					["alpha"] = 1,
+					["animate"] = false,
+					["frameStrata"] = 2,
 					["anchorFrameType"] = "SELECTFRAME",
-					["config"] = {
+					["authorOptions"] = {
 					},
-					["uid"] = "l)q4Pg6lprK",
-					["rowSpace"] = 1,
-					["xOffset"] = 0,
-					["gridType"] = "RD",
+					["borderInset"] = 1,
+					["stagger"] = 0,
+					["anchorPoint"] = "TOP",
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
 					["conditions"] = {
 					},
 					["information"] = {
 						["forceEvents"] = true,
 						["showNilIsFalse"] = true,
 					},
-					["grow"] = "HORIZONTAL",
+					["useLimit"] = false,
+				},
+				["[Rogue] Tricks of the Trade"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[Rogue] PowerUps",
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["showClones"] = false,
+								["type"] = "aura2",
+								["useExactSpellId"] = true,
+								["ownOnly"] = false,
+								["event"] = "Health",
+								["unit"] = "player",
+								["auraspellids"] = {
+									"57933", -- [1]
+								},
+								["useName"] = false,
+								["spellIds"] = {
+								},
+								["auranames"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = false,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "AUTO",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 20,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+					},
+					["height"] = 35,
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["single"] = 106,
+							["multi"] = {
+								[106] = true,
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "jNbfJh(PUyU",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Tricks of the Trade",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 				},
 				["[Rogue] PowerUps"] = {
 					["grow"] = "HORIZONTAL",
@@ -11866,12 +11881,7 @@ CrokUI:LoadData({
 					["wagoID"] = "jDIlZXsGS",
 					["parent"] = "[OhanaUI] - C - RogueUI",
 					["preferToUpdate"] = false,
-					["borderColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
+					["anchorPoint"] = "TOP",
 					["yOffset"] = 15,
 					["sortHybridTable"] = {
 						["[Rogue] Rupture"] = false,
@@ -11879,44 +11889,48 @@ CrokUI:LoadData({
 						["[Rogue] Sacred Shield"] = false,
 						["[Rogue] Intervene"] = false,
 						["[Rogue] Hand of Salvation"] = false,
-						["[Rogue] Hysteria"] = false,
-						["[Rogue] Black Magic"] = false,
+						["[Rogue] Levitate"] = false,
+						["[Rogue] Fear Ward"] = false,
 						["[Rogue] Vigilance"] = false,
-						["[Rogue] Hand of Sacrifice"] = false,
-						["[Rogue] Power Word: Shield"] = false,
-						["[Rogue] Soulstone Resurrection"] = false,
+						["[Rogue] Berserk"] = false,
 						["[Rogue] Master's Call"] = false,
+						["[Rogue] Power Word: Shield"] = false,
+						["[Rogue] Hand of Sacrifice"] = false,
 						["[Rogue] Hand of Protection"] = false,
-						["[Rogue] Garrote"] = false,
-						["[Rogue] Overkill"] = false,
 						["[Rogue] Slow Fall"] = false,
 						["[Rogue] Tricks of the Trade"] = false,
+						["[Rogue] Garrote"] = false,
+						["[Rogue] Overkill"] = false,
 						["[Rogue] Hand of Freedom"] = false,
 						["[Rogue] Deadly Poison IX"] = false,
 						["[Rogue] Battle Squawk"] = false,
 						["[Rogue] Heroism"] = false,
-						["[Rogue] Berserk"] = false,
-						["[Rogue] Fear Ward"] = false,
-						["[Rogue] Levitate"] = false,
+						["[Rogue] Soulstone Resurrection"] = false,
+						["[Rogue] Black Magic"] = false,
+						["[Rogue] Hysteria"] = false,
 					},
-					["xOffset"] = 0,
-					["sharedFrameLevel"] = true,
 					["fullCircle"] = true,
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
 					["space"] = -1,
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["names"] = {
-								},
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -11924,7 +11938,8 @@ CrokUI:LoadData({
 								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Health",
-								["unit"] = "player",
+								["names"] = {
+								},
 							},
 							["untrigger"] = {
 							},
@@ -11932,41 +11947,22 @@ CrokUI:LoadData({
 					},
 					["columnSpace"] = 1,
 					["internalVersion"] = 90,
-					["stagger"] = 0,
+					["arcLength"] = 360,
 					["selfPoint"] = "BOTTOM",
 					["align"] = "RIGHT",
-					["arcLength"] = 360,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
+					["authorOptions"] = {
 					},
-					["source"] = "import",
-					["rotation"] = 0,
-					["config"] = {
-					},
+					["frameStrata"] = 2,
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
+					["stagger"] = 0,
+					["borderInset"] = 1,
 					["version"] = 6,
 					["subRegions"] = {
 					},
-					["uid"] = "emtUetgdsvi",
-					["hybridPosition"] = "hybridFirst",
+					["stepAngle"] = 15,
+					["animate"] = true,
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -11978,27 +11974,27 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["alpha"] = 1,
+					["gridWidth"] = 5,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["useLimit"] = true,
-					["animate"] = true,
+					["sort"] = "none",
+					["source"] = "import",
 					["customGrow"] = "",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
 					["anchorFrameFrame"] = "WeakAuras:[PC] Bar - Power",
 					["regionType"] = "dynamicgroup",
-					["borderSize"] = 2,
+					["hybridPosition"] = "hybridFirst",
 					["limit"] = 8,
 					["borderEdge"] = "Square Full White",
 					["gridType"] = "RD",
@@ -12010,14 +12006,33 @@ CrokUI:LoadData({
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] PowerUps",
-					["sort"] = "none",
-					["gridWidth"] = 5,
+					["borderSize"] = 2,
+					["alpha"] = 1,
 					["anchorFrameType"] = "SELECTFRAME",
-					["stepAngle"] = 15,
-					["borderInset"] = 1,
-					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
-					["frameStrata"] = 2,
-					["authorOptions"] = {
+					["useLimit"] = true,
+					["config"] = {
+					},
+					["uid"] = "emtUetgdsvi",
+					["rotation"] = 0,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
 					},
 					["conditions"] = {
 					},
@@ -12025,7 +12040,7 @@ CrokUI:LoadData({
 						["forceEvents"] = true,
 						["showNilIsFalse"] = true,
 					},
-					["anchorPoint"] = "TOP",
+					["xOffset"] = 0,
 				},
 				["[Rogue] Weapon Enchant Missing(OH)"] = {
 					["iconSource"] = 0,
@@ -12041,9 +12056,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -12061,15 +12076,15 @@ CrokUI:LoadData({
 								["use_showOn"] = true,
 								["use_itemName"] = true,
 								["type"] = "item",
-								["event"] = "Weapon Enchant",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["use_unit"] = true,
 								["spellIds"] = {
 								},
 								["remaining_operator"] = "<",
 								["showOn"] = "showOnActive",
-								["use_unit"] = true,
-								["names"] = {
-								},
+								["subeventPrefix"] = "SPELL",
+								["event"] = "Weapon Enchant",
 								["weapon"] = "off",
 							},
 							["untrigger"] = {
@@ -12079,10 +12094,10 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "unit",
 								["use_alwaystrue"] = true,
-								["use_unit"] = true,
+								["unit"] = "player",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Conditions",
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -12101,8 +12116,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
 							["colorR"] = 0.4,
@@ -12110,27 +12125,27 @@ CrokUI:LoadData({
 							["colorA"] = 1,
 							["colorG"] = 0.4,
 							["type"] = "custom",
-							["scalex"] = 1,
+							["colorB"] = 0.4,
 							["easeType"] = "none",
-							["duration_type"] = "seconds",
+							["x"] = 0,
 							["scaley"] = 1,
 							["alpha"] = 0,
-							["rotate"] = 0,
+							["easeStrength"] = 1,
 							["y"] = 0,
 							["colorType"] = "pulseHSV",
 							["use_color"] = true,
 							["preset"] = "alphaPulse",
 							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return WeakAuras.GetHSVTransition(newProgress, r1, g1, b1, a1, r2, g2, b2, a2)\nend\n",
-							["easeStrength"] = 1,
-							["x"] = 0,
-							["colorB"] = 0.4,
+							["rotate"] = 0,
+							["duration_type"] = "seconds",
+							["scalex"] = 1,
 						},
 						["finish"] = {
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "shrink",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -12141,7 +12156,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -12150,7 +12165,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -12163,7 +12178,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_format"] = 0,
+							["text_anchorYOffset"] = 2,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -12171,7 +12186,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["text_wordWrap"] = "WordWrap",
@@ -12185,8 +12200,8 @@ CrokUI:LoadData({
 							},
 							["anchor_point"] = "OUTER_TOP",
 							["text_fontSize"] = 10,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 2,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -12199,7 +12214,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_time_format"] = 0,
+							["text_anchorYOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -12207,7 +12222,7 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_shadowYOffset"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["text_wordWrap"] = "WordWrap",
@@ -12221,17 +12236,13 @@ CrokUI:LoadData({
 							},
 							["anchor_point"] = "OUTER_BOTTOM",
 							["text_fontSize"] = 10,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [4]
 					},
 					["height"] = 30,
 					["load"] = {
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
+						["ingroup"] = {
 						},
 						["use_size"] = false,
 						["use_level"] = true,
@@ -12240,311 +12251,84 @@ CrokUI:LoadData({
 								[60] = true,
 							},
 						},
-						["ingroup"] = {
+						["level"] = {
+							"80", -- [1]
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
+							},
 						},
-						["use_exact_spellknown"] = false,
+						["use_alive"] = true,
 						["use_talent"] = false,
 						["use_class"] = true,
 						["use_spellknown"] = false,
-						["use_zoneIds"] = false,
-						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_alive"] = true,
-						["level"] = {
-							"80", -- [1]
+						["use_vehicleUi"] = false,
+						["use_zoneIds"] = false,
+						["use_exact_spellknown"] = false,
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
 								["party"] = true,
-								["fortyman"] = true,
+								["twenty"] = true,
 								["ten"] = true,
 								["twentyfive"] = true,
-								["twenty"] = true,
+								["fortyman"] = true,
 								["pvp"] = true,
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["keepAspectRatio"] = false,
-					["cooldown"] = false,
-					["conditions"] = {
+					["preferToUpdate"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
+					["displayIcon"] = "Interface\\Icons\\Ability_Rogue_DualWeild",
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["icon"] = true,
-					["cooldownEdge"] = false,
+					["customText"] = "",
+					["xOffset"] = 0,
 					["authorOptions"] = {
 					},
-					["config"] = {
-					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["selfPoint"] = "CENTER",
+					["uid"] = "KbZavEvJ(r2",
+					["frameStrata"] = 2,
+					["width"] = 30,
+					["useCooldownModRate"] = true,
+					["zoom"] = 0.3,
 					["cooldownTextDisabled"] = false,
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Weapon Enchant Missing(OH)",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 30,
-					["frameStrata"] = 2,
-					["uid"] = "KbZavEvJ(r2",
-					["inverse"] = false,
-					["xOffset"] = 0,
-					["customText"] = "",
-					["displayIcon"] = "Interface\\Icons\\Ability_Rogue_DualWeild",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["preferToUpdate"] = false,
-				},
-				["[Rogue] Deadly Poison IX"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
-					["preferToUpdate"] = false,
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"57970", -- [1]
-								},
-								["matchesShowOn"] = "showOnActive",
-								["event"] = "Health",
-								["unit"] = "target",
-								["unitExists"] = false,
-								["ownOnly"] = true,
-								["spellIds"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["useName"] = true,
-								["names"] = {
-								},
-								["debuffType"] = "HARMFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-						{
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_s_format"] = "none",
-							["text_text"] = "%c",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "BOTTOMRIGHT",
-							["text_automaticWidth"] = "Fixed",
-							["text_fixedWidth"] = 64,
-							["text_text_format_c_format"] = "none",
-							["text_justify"] = "RIGHT",
-							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 2,
-							["text_color"] = {
-								1, -- [1]
-								0.7843137254902, -- [2]
-								0.23529411764706, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_anchorYOffset"] = -1,
-							["text_shadowYOffset"] = 0,
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_wordWrap"] = "WordWrap",
-							["text_fontType"] = "OUTLINE",
-							["text_visible"] = true,
-							["text_text_format_p_time_format"] = 0,
-							["anchor_point"] = "INNER_BOTTOMRIGHT",
-							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["anchorYOffset"] = 0,
-						}, -- [3]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "AUTO",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 20,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [4]
-					},
-					["height"] = 35,
-					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
+					["selfPoint"] = "CENTER",
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "function()\n    if not aura_env.state.totalStacks then return end\n    if aura_env.state.totalStacks > 1 then\n        return aura_env.state.stacks\n    else\n        return \"\"\n    end\nend",
 					["config"] = {
 					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Deadly Poison IX",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "H1QOU0ILW)O",
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
+					["cooldownEdge"] = false,
+					["icon"] = true,
 					["conditions"] = {
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["cooldown"] = false,
+					["keepAspectRatio"] = false,
 				},
-				["[Rogue] CD - Dwarf Racial"] = {
+				["[Rogue] CD - BloodElf Racial"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["xOffset"] = 0,
@@ -12557,33 +12341,12 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"20594", -- [1]
-								},
-								["ownOnly"] = true,
-								["event"] = "Health",
-								["unit"] = "player",
-								["spellIds"] = {
-								},
-								["names"] = {
-								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
-								["useName"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
 						{
 							["trigger"] = {
 								["track"] = "auto",
@@ -12598,43 +12361,41 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
-								["realSpellName"] = "Forma de piedra",
+								["names"] = {
+								},
+								["realSpellName"] = "Torrente Arcano",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
+								["spellName"] = 28730,
 								["type"] = "spell",
-								["spellName"] = 20594,
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
-						}, -- [2]
-						["disjunctive"] = "custom",
-						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
+						}, -- [1]
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -12647,7 +12408,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -12656,7 +12417,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -12668,9 +12429,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -12683,44 +12444,18 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								1, -- [1]
-								0.7843137254902, -- [2]
-								0.23529411764706, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = false,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
-						}, -- [4]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = false,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
-						}, -- [5]
 					},
 					["height"] = 31,
 					["load"] = {
@@ -12743,7 +12478,7 @@ CrokUI:LoadData({
 							},
 						},
 						["use_exact_spellknown"] = false,
-						["spellknown"] = 20594,
+						["spellknown"] = 28730,
 						["size"] = {
 							["multi"] = {
 							},
@@ -12755,76 +12490,238 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "UfMt77W31ha",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - BloodElf Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Dwarf Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "Kj0eKDX9g3Z",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["iconInset"] = 0,
+				},
+				["[Rogue] CD - Kidney Shot"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["xOffset"] = 0,
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["icon"] = true,
+					["triggers"] = {
 						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "show",
-								["value"] = 1,
+							["trigger"] = {
+								["type"] = "spell",
+								["subeventSuffix"] = "_CAST_START",
+								["use_genericShowOn"] = true,
+								["genericShowOn"] = "showOnCooldown",
+								["unit"] = "player",
+								["realSpellName"] = "Golpe en los riñones",
+								["use_spellName"] = true,
+								["spellIds"] = {
+								},
+								["spellName"] = 8643,
+								["names"] = {
+								},
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
-							["changes"] = {
-								{
-									["property"] = "color",
-								}, -- [1]
-								{
-									["property"] = "inverse",
-								}, -- [2]
-								{
-									["value"] = {
-										0, -- [1]
-										0, -- [2]
-										0, -- [3]
-										1, -- [4]
-									},
-									["property"] = "sub.2.border_color",
-								}, -- [3]
-								{
-									["value"] = true,
-									["property"] = "sub.4.border_visible",
-								}, -- [4]
-								{
-									["value"] = true,
-									["property"] = "sub.5.border_visible",
-								}, -- [5]
+							["untrigger"] = {
 							},
 						}, -- [1]
+						["activeTriggerMode"] = -10,
 					},
+					["internalVersion"] = 90,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["animation"] = {
+						["start"] = {
+							["type"] = "preset",
+							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "preset",
+							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								0.60000002384186, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "CENTER",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+					},
+					["height"] = 31,
+					["load"] = {
+						["use_class"] = true,
+						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["single"] = 66,
+							["multi"] = {
+								[66] = true,
+							},
+						},
+						["use_exact_spellknown"] = false,
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["iconInset"] = 0,
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Kidney Shot",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "hPmbXy0XkYI",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
+					},
 				},
 				["[Rogue] CD - Stealth"] = {
 					["iconSource"] = -1,
@@ -12851,9 +12748,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -12870,12 +12767,12 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
+								["spellName"] = 1784,
 								["names"] = {
 								},
-								["spellName"] = 1784,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -12894,12 +12791,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -12907,8 +12804,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -12919,7 +12816,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -12928,7 +12825,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -12940,9 +12837,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -12955,21 +12852,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -12978,11 +12875,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -12991,20 +12888,21 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
@@ -13015,7 +12913,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -13023,36 +12920,42 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
 					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "Pdm4DmZC1gm",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
 					["cooldownTextDisabled"] = false,
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] CD - Stealth",
-					["alpha"] = 1,
 					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "Pdm4DmZC1gm",
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -13087,18 +12990,12 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
 				},
 				["[Rogue] Combo Point #1"] = {
@@ -13110,16 +13007,17 @@ CrokUI:LoadData({
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
-					["version"] = 6,
+					["authorOptions"] = {
+					},
 					["sparkRotation"] = 0,
 					["sparkRotationMode"] = "AUTO",
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -13141,8 +13039,8 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
 								["use_powertype"] = true,
 								["debuffType"] = "HELPFUL",
 							},
@@ -13153,10 +13051,10 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "unit",
 								["use_alwaystrue"] = true,
-								["use_unit"] = true,
+								["unit"] = "player",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Conditions",
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -13177,13 +13075,12 @@ CrokUI:LoadData({
 						"", -- [2]
 					},
 					["selfPoint"] = "CENTER",
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
-					["iconSource"] = -1,
+					["enableGradient"] = false,
 					["barColor"] = {
 						0, -- [1]
 						0, -- [2]
@@ -13191,14 +13088,14 @@ CrokUI:LoadData({
 						0, -- [4]
 					},
 					["desaturate"] = false,
-					["enableGradient"] = false,
 					["backgroundColor"] = {
 						0, -- [1]
 						0, -- [2]
 						0, -- [3]
 						0.70000001788139, -- [4]
 					},
-					["sparkOffsetY"] = 0,
+					["uid"] = "VWDObM2fZAX",
+					["version"] = 6,
 					["subRegions"] = {
 						{
 							["type"] = "subbackground",
@@ -13208,17 +13105,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_size"] = 1,
-							["type"] = "subborder",
-							["anchor_area"] = "bar",
+							["border_offset"] = 0,
+							["border_visible"] = true,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["border_visible"] = true,
+							["anchor_area"] = "bar",
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["type"] = "subborder",
 						}, -- [3]
 					},
 					["gradientOrientation"] = "HORIZONTAL",
@@ -13251,63 +13148,63 @@ CrokUI:LoadData({
 					["height"] = 12,
 					["source"] = "import",
 					["toolTipArea"] = "ICON",
+					["config"] = {
+					},
+					["icon"] = false,
+					["width"] = 58,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["alpha"] = 1,
+					["parent"] = "[Rogue] Combo Points",
+					["icon_side"] = "RIGHT",
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["sparkHeight"] = 30,
+					["texture"] = "OhanaDegraded",
+					["spark"] = false,
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Combo Point #1",
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["preferToUpdate"] = false,
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["preferToUpdate"] = false,
-					["anchorFrameType"] = "SCREEN",
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["frameStrata"] = 2,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["icon_side"] = "RIGHT",
-					["id"] = "[Rogue] Combo Point #1",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "OhanaDegraded",
-					["semver"] = "1.5.4",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["sparkHidden"] = "NEVER",
-					["parent"] = "[Rogue] Combo Points",
-					["alpha"] = 1,
-					["width"] = 58,
-					["icon"] = false,
-					["config"] = {
-					},
 					["inverse"] = false,
-					["uid"] = "VWDObM2fZAX",
+					["sparkOffsetY"] = 0,
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = ">=",
-								["value"] = "1",
 								["variable"] = "power",
+								["value"] = "1",
 							},
 							["changes"] = {
 								{
@@ -13322,13 +13219,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
-					["authorOptions"] = {
-					},
+					["iconSource"] = -1,
 				},
 				["[Rogue] Sacred Shield"] = {
 					["iconSource"] = -1,
@@ -13343,9 +13240,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -13360,15 +13257,15 @@ CrokUI:LoadData({
 								["auraspellids"] = {
 									"53601", -- [1]
 								},
-								["subeventSuffix"] = "_CAST_START",
+								["useName"] = false,
 								["spellIds"] = {
 								},
-								["names"] = {
-								},
-								["subeventPrefix"] = "SPELL",
 								["auranames"] = {
 								},
-								["useName"] = false,
+								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -13382,20 +13279,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -13408,7 +13305,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -13417,7 +13314,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -13429,9 +13326,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -13444,17 +13341,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -13491,19 +13388,19 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_1.casterName_pad_max"] = 8,
 							["text_font"] = "Expressway",
 							["text_text_format_1.unitName_format"] = "Unit",
 							["text_anchorYOffset"] = 20,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_1.casterName_pad_mode"] = "left",
 							["text_shadowXOffset"] = 0,
 							["text_visible"] = true,
-							["text_fixedWidth"] = 64,
 							["text_text_format_1.unitName_abbreviate_max"] = 5,
+							["text_fixedWidth"] = 64,
 							["anchor_point"] = "OUTER_TOP",
 							["text_text_format_1.casterName_abbreviate_max"] = 4,
-							["text_text_format_1.casterName_pad_mode"] = "left",
-							["text_text_format_1.casterName_pad_max"] = 8,
+							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
 						}, -- [4]
 					},
 					["height"] = 35,
@@ -13530,50 +13427,50 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "PxlZcV)7fj3",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Sacred Shield",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Sacred Shield",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "PxlZcV)7fj3",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
-				["[Rogue] Garrote"] = {
+				["[Rogue] Black Magic"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["parent"] = "[Rogue] PowerUps",
@@ -13586,31 +13483,33 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
+								["showClones"] = false,
 								["type"] = "aura2",
-								["auranames"] = {
-									"703", -- [1]
-								},
-								["matchesShowOn"] = "showOnActive",
-								["event"] = "Health",
-								["unit"] = "target",
-								["unitExists"] = false,
+								["useExactSpellId"] = false,
 								["ownOnly"] = true,
+								["event"] = "Health",
+								["unit"] = "player",
+								["auraspellids"] = {
+								},
+								["useName"] = true,
 								["spellIds"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
+								["auranames"] = {
+									"59626", -- [1]
+								},
 								["subeventPrefix"] = "SPELL",
-								["useName"] = true,
 								["names"] = {
 								},
-								["debuffType"] = "HARMFUL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -13623,20 +13522,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -13649,7 +13548,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -13658,7 +13557,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -13670,9 +13569,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -13685,25 +13584,30 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
 					["load"] = {
 						["use_class"] = true,
-						["use_spellknown"] = true,
 						["use_vehicleUi"] = false,
 						["talent"] = {
+							["single"] = 106,
+							["multi"] = {
+								[106] = true,
+							},
+						},
+						["spec"] = {
 							["multi"] = {
 							},
 						},
@@ -13712,11 +13616,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["spellknown"] = 48676,
 						["size"] = {
 							["multi"] = {
 							},
@@ -13724,73 +13623,66 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "SJaJHkaQp5v",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Black Magic",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Garrote",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "IlSgJ)MYr0c",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
-				["[Rogue] CD - NightElf Racial"] = {
+				["[Rogue] CD - Feint"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["xOffset"] = 0,
-					["adjustedMax"] = "",
+					["preferToUpdate"] = false,
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
 					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
+					["icon"] = true,
 					["triggers"] = {
 						{
 							["trigger"] = {
 								["type"] = "aura2",
 								["auranames"] = {
-									"58984", -- [1]
+									"48659", -- [1]
 								},
 								["ownOnly"] = true,
 								["event"] = "Health",
@@ -13799,9 +13691,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -13809,57 +13701,54 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["trigger"] = {
-								["track"] = "auto",
-								["use_matchedRune"] = false,
-								["use_charges"] = false,
+								["type"] = "spell",
+								["subeventSuffix"] = "_CAST_START",
+								["use_genericShowOn"] = true,
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
-								["use_showgcd"] = false,
-								["use_trackcharge"] = false,
-								["debuffType"] = "HELPFUL",
-								["use_remaining"] = false,
-								["subeventSuffix"] = "_CAST_START",
-								["use_spellCount"] = false,
-								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
-								["realSpellName"] = "Fusión de las Sombras",
+								["realSpellName"] = "Amago",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
-								["spellName"] = 58984,
-								["use_track"] = true,
+								["spellName"] = 48659,
 								["names"] = {
 								},
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [2]
 						["disjunctive"] = "custom",
-						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
+						["customTriggerLogic"] = "function(t)\nreturn t[2]\nend",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
+							["type"] = "preset",
 							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
+							["type"] = "preset",
 							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -13870,7 +13759,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -13879,7 +13768,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -13891,9 +13780,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -13906,21 +13795,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -13929,11 +13818,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -13942,31 +13831,31 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 31,
 					["load"] = {
-						["use_never"] = false,
+						["use_class"] = true,
+						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
+							["single"] = 66,
 							["multi"] = {
+								[66] = true,
 							},
 						},
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
 								["ROGUE"] = true,
 							},
 						},
-						["use_class"] = true,
-						["use_spellknown"] = true,
-						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
-						["spellknown"] = 58984,
 						["size"] = {
 							["multi"] = {
 							},
@@ -13974,40 +13863,42 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["config"] = {
 					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
-					},
+					["zoom"] = 0.3,
 					["width"] = 31,
-					["frameStrata"] = 2,
 					["cooldownTextDisabled"] = false,
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - NightElf Racial",
-					["alpha"] = 1,
+					["id"] = "[Rogue] CD - Feint",
 					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
 					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "GT(3Vc5VBal",
+					["alpha"] = 1,
+					["uid"] = "BNZe(28YFuU",
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -14042,12 +13933,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
-					["iconInset"] = 0,
 				},
 				["[Rogue] CD - Distract"] = {
 					["iconSource"] = -1,
@@ -14072,12 +13964,12 @@ CrokUI:LoadData({
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
+								["spellName"] = 1725,
 								["names"] = {
 								},
-								["spellName"] = 1725,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -14094,12 +13986,12 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -14107,8 +13999,8 @@ CrokUI:LoadData({
 							["type"] = "preset",
 							["easeType"] = "none",
 							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
 							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -14119,7 +14011,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -14128,7 +14020,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -14140,9 +14032,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -14155,30 +14047,31 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
 						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
+						["use_exact_spellknown"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
@@ -14189,7 +14082,6 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -14197,118 +14089,112 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Distract",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "qjJHLM(Zjkb",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "qjJHLM(Zjkb",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Distract",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
 				},
-				["[Rogue] Hand of Protection"] = {
+				["[Rogue] CD - Deadly Throw"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
+					["xOffset"] = 0,
 					["preferToUpdate"] = false,
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
 					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
+					["icon"] = true,
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["showClones"] = false,
-								["type"] = "aura2",
-								["auranames"] = {
-									"10278", -- [1]
-								},
-								["ownOnly"] = false,
-								["event"] = "Health",
-								["unit"] = "player",
+								["type"] = "spell",
 								["subeventSuffix"] = "_CAST_START",
+								["use_genericShowOn"] = true,
+								["genericShowOn"] = "showOnCooldown",
+								["unit"] = "player",
+								["realSpellName"] = "Lanzamiento mortal",
+								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["spellName"] = 48674,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
+							["type"] = "preset",
 							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
+							["type"] = "preset",
 							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
 						},
 					},
 					["desaturate"] = false,
@@ -14319,30 +14205,30 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
-								1, -- [4]
+								0.60000002384186, -- [4]
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
 							["text_text"] = "%p",
 							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "AUTO",
+							["text_selfPoint"] = "CENTER",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -14352,36 +14238,41 @@ CrokUI:LoadData({
 							["text_font"] = "Expressway",
 							["text_text_format_p_time_precision"] = 1,
 							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 20,
+							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
-					["height"] = 35,
+					["height"] = 31,
 					["load"] = {
 						["use_class"] = true,
+						["use_spellknown"] = false,
 						["use_vehicleUi"] = false,
 						["talent"] = {
+							["single"] = 66,
 							["multi"] = {
+								[66] = true,
+							},
+						},
+						["use_exact_spellknown"] = false,
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
 							},
 						},
 						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
 							["multi"] = {
 							},
 						},
@@ -14392,48 +14283,51 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Hand of Protection",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "0MjQYxxTti9",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
 					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["config"] = {
+					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Deadly Throw",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "qA0yVm)tc9(",
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
+					},
 				},
 				["[Rogue] BloodElf Racial"] = {
 					["iconSource"] = -1,
@@ -14448,9 +14342,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -14468,17 +14362,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Torrente Arcano",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 28730,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -14489,20 +14383,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -14515,7 +14409,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -14524,7 +14418,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
@@ -14560,36 +14454,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "RrS2BfX63HR",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] BloodElf Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] BloodElf Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "RrS2BfX63HR",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -14624,18 +14522,14 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
-				["[Rogue] Hand of Sacrifice"] = {
+				["[Rogue] Gnome Racial"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
-					["preferToUpdate"] = false,
+					["xOffset"] = 0,
+					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
@@ -14644,57 +14538,61 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["showClones"] = false,
-								["type"] = "aura2",
-								["auranames"] = {
-									"6940", -- [1]
-								},
-								["ownOnly"] = false,
-								["event"] = "Health",
+								["track"] = "auto",
+								["use_matchedRune"] = false,
+								["use_charges"] = false,
+								["genericShowOn"] = "showOnReady",
 								["unit"] = "player",
+								["use_showgcd"] = false,
+								["use_trackcharge"] = false,
+								["debuffType"] = "HELPFUL",
+								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
+								["use_spellCount"] = false,
+								["event"] = "Cooldown Progress (Spell)",
+								["names"] = {
+								},
+								["realSpellName"] = "Artista del escape",
+								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["names"] = {
-								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
-								["debuffType"] = "HELPFUL",
+								["spellName"] = 20589,
+								["type"] = "spell",
+								["use_track"] = true,
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
+					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -14707,7 +14605,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -14716,65 +14614,31 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "AUTO",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 20,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [3]
 					},
-					["height"] = 35,
+					["height"] = 31,
 					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
+						["use_never"] = false,
 						["talent"] = {
-							["single"] = 66,
-							["multi"] = {
-								[66] = true,
-							},
-						},
-						["spec"] = {
 							["multi"] = {
 							},
 						},
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
+								["ROGUE"] = true,
 							},
 						},
+						["use_class"] = true,
+						["use_spellknown"] = true,
+						["use_vehicleUi"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["use_exact_spellknown"] = false,
+						["spellknown"] = 20589,
 						["size"] = {
 							["multi"] = {
 							},
@@ -14782,48 +14646,80 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Hand of Sacrifice",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "T8QP0ZfX2lf",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
-					},
-					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
+					},
 					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "KomCOEVs8wM",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Gnome Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["config"] = {
+					},
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "spellUsable",
+								["value"] = 0,
+							},
+							["changes"] = {
+								{
+									["value"] = {
+										0.4, -- [1]
+										0.4, -- [2]
+										0.4, -- [3]
+										1, -- [4]
+									},
+									["property"] = "color",
+								}, -- [1]
+							},
+						}, -- [1]
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "onCooldown",
+								["value"] = 1,
+							},
+							["linked"] = true,
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+							},
+						}, -- [2]
+					},
+					["cooldown"] = false,
+					["iconInset"] = 0,
 				},
 				["[Rogue] CD - Human Racial"] = {
 					["iconSource"] = -1,
@@ -14838,9 +14734,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -14858,17 +14754,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Sálvese quien pueda",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 59752,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -14879,20 +14775,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -14905,7 +14801,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -14914,7 +14810,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -14926,9 +14822,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -14941,17 +14837,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 31,
@@ -14987,43 +14883,43 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "pSjVfhcfMN)",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Human Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Human Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "pSjVfhcfMN)",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Sprint"] = {
@@ -15039,9 +14935,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -15058,9 +14954,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -15078,20 +14974,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Sprint",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 11305,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -15104,20 +15000,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -15130,7 +15026,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -15139,7 +15035,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -15151,9 +15047,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -15166,21 +15062,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -15189,11 +15085,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -15202,7 +15098,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -15240,36 +15136,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "6sf4FH9zoSU",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Sprint",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Sprint",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "6sf4FH9zoSU",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -15348,11 +15248,7 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Vigilance"] = {
@@ -15368,9 +15264,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -15387,11 +15283,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -15405,20 +15301,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -15431,7 +15327,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -15440,7 +15336,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 35,
@@ -15467,54 +15363,54 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "rbatuqWe6VJ",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Vigilance",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Vigilance",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "rbatuqWe6VJ",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
-				["[Rogue] Gnome Racial"] = {
+				["[Rogue] Hand of Sacrifice"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
+					["parent"] = "[Rogue] PowerUps",
+					["preferToUpdate"] = false,
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
@@ -15523,61 +15419,57 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["track"] = "auto",
-								["use_matchedRune"] = false,
-								["use_charges"] = false,
-								["genericShowOn"] = "showOnReady",
+								["showClones"] = false,
+								["type"] = "aura2",
+								["auranames"] = {
+									"6940", -- [1]
+								},
+								["ownOnly"] = false,
+								["event"] = "Health",
 								["unit"] = "player",
-								["use_showgcd"] = false,
-								["use_trackcharge"] = false,
-								["debuffType"] = "HELPFUL",
-								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_spellCount"] = false,
-								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
-								["realSpellName"] = "Artista del escape",
-								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
-								["spellName"] = 20589,
-								["use_track"] = true,
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
+					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -15590,7 +15482,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -15599,207 +15491,21 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-					},
-					["height"] = 31,
-					["load"] = {
-						["use_never"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
-						},
-						["use_class"] = true,
-						["use_spellknown"] = true,
-						["use_vehicleUi"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["use_exact_spellknown"] = false,
-						["spellknown"] = 20589,
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
-					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Gnome Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "KomCOEVs8wM",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
-					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "spellUsable",
-								["value"] = 0,
-							},
-							["changes"] = {
-								{
-									["value"] = {
-										0.4, -- [1]
-										0.4, -- [2]
-										0.4, -- [3]
-										1, -- [4]
-									},
-									["property"] = "color",
-								}, -- [1]
-							},
-						}, -- [1]
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "onCooldown",
-								["value"] = 1,
-							},
-							["linked"] = true,
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-							},
-						}, -- [2]
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["iconInset"] = 0,
-				},
-				["[Rogue] CD - Deadly Throw"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["preferToUpdate"] = false,
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["icon"] = true,
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "spell",
-								["subeventSuffix"] = "_CAST_START",
-								["use_genericShowOn"] = true,
-								["genericShowOn"] = "showOnCooldown",
-								["unit"] = "player",
-								["realSpellName"] = "Lanzamiento mortal",
-								["use_spellName"] = true,
-								["spellIds"] = {
-								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
-								["names"] = {
-								},
-								["spellName"] = 48674,
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["animation"] = {
-						["start"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
-							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
-							["preset"] = "fade",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
-							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
-							["preset"] = "fade",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
 							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								0.60000002384186, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
 							["text_text"] = "%p",
 							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "CENTER",
+							["text_selfPoint"] = "AUTO",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -15809,44 +15515,41 @@ CrokUI:LoadData({
 							["text_font"] = "Expressway",
 							["text_text_format_p_time_precision"] = 1,
 							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 1,
+							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
-					["height"] = 31,
+					["height"] = 35,
 					["load"] = {
 						["use_class"] = true,
-						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["single"] = 66,
 							["multi"] = {
 								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
-						},
 						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_exact_spellknown"] = false,
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -15854,50 +15557,239 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
 					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "qA0yVm)tc9(",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Deadly Throw",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "T8QP0ZfX2lf",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Hand of Sacrifice",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+				},
+				["[Rogue] Hand of Protection"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[Rogue] PowerUps",
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
 						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["showClones"] = false,
+								["type"] = "aura2",
+								["auranames"] = {
+									"10278", -- [1]
+								},
+								["ownOnly"] = false,
+								["event"] = "Health",
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["spellIds"] = {
+								},
+								["useExactSpellId"] = false,
+								["useName"] = true,
+								["names"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = false,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "AUTO",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 20,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+					},
+					["height"] = 35,
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "0MjQYxxTti9",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Hand of Protection",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
 				},
 				["[Rogue] Berserk"] = {
@@ -15913,9 +15805,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -15932,11 +15824,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -15950,20 +15842,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -15976,7 +15868,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -15985,7 +15877,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -15997,9 +15889,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -16012,17 +15904,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -16051,66 +15943,73 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "EBKsaL5UNg(",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Berserk",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Berserk",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "EBKsaL5UNg(",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
-				["[Rogue] CD - Feint"] = {
+				["[Rogue] CD - NightElf Racial"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["xOffset"] = 0,
-					["preferToUpdate"] = false,
+					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
 					["cooldownEdge"] = false,
-					["icon"] = true,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
 					["triggers"] = {
 						{
 							["trigger"] = {
 								["type"] = "aura2",
 								["auranames"] = {
-									"48659", -- [1]
+									"58984", -- [1]
 								},
 								["ownOnly"] = true,
 								["event"] = "Health",
@@ -16119,9 +16018,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -16129,54 +16028,57 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["trigger"] = {
-								["type"] = "spell",
-								["subeventSuffix"] = "_CAST_START",
-								["use_genericShowOn"] = true,
+								["track"] = "auto",
+								["use_matchedRune"] = false,
+								["use_charges"] = false,
 								["genericShowOn"] = "showOnCooldown",
 								["unit"] = "player",
-								["realSpellName"] = "Amago",
-								["use_spellName"] = true,
-								["spellIds"] = {
-								},
+								["use_showgcd"] = false,
+								["use_trackcharge"] = false,
 								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
+								["use_remaining"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
 								["names"] = {
 								},
-								["spellName"] = 48659,
+								["realSpellName"] = "Fusión de las Sombras",
+								["use_spellName"] = true,
+								["spellIds"] = {
+								},
+								["subeventPrefix"] = "SPELL",
+								["spellName"] = 58984,
+								["type"] = "spell",
+								["use_track"] = true,
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
 						}, -- [2]
 						["disjunctive"] = "custom",
-						["customTriggerLogic"] = "function(t)\nreturn t[2]\nend",
+						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
+					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
+							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["preset"] = "fade",
+							["easeType"] = "none",
 						},
 					},
 					["desaturate"] = false,
@@ -16187,7 +16089,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -16196,7 +16098,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -16208,9 +16110,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -16223,21 +16125,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -16246,11 +16148,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -16259,31 +16161,31 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 31,
 					["load"] = {
-						["use_class"] = true,
-						["use_spellknown"] = false,
+						["use_never"] = false,
 						["talent"] = {
-							["single"] = 66,
 							["multi"] = {
-								[66] = true,
 							},
 						},
-						["use_vehicleUi"] = false,
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
 								["ROGUE"] = true,
 							},
 						},
+						["use_class"] = true,
+						["use_spellknown"] = true,
+						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
 						["use_exact_spellknown"] = false,
+						["spellknown"] = 58984,
 						["size"] = {
 							["multi"] = {
 							},
@@ -16291,36 +16193,44 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "GT(3Vc5VBal",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - NightElf Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "BNZe(28YFuU",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Feint",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
 					["config"] = {
 					},
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -16355,21 +16265,10 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
+					["cooldown"] = false,
+					["iconInset"] = 0,
 				},
-				["[Rogue] Black Magic"] = {
+				["[Rogue] Garrote"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["parent"] = "[Rogue] PowerUps",
@@ -16382,33 +16281,31 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["showClones"] = false,
 								["type"] = "aura2",
-								["useExactSpellId"] = false,
-								["ownOnly"] = true,
-								["event"] = "Health",
-								["unit"] = "player",
-								["auraspellids"] = {
+								["auranames"] = {
+									"703", -- [1]
 								},
-								["subeventSuffix"] = "_CAST_START",
+								["matchesShowOn"] = "showOnActive",
+								["event"] = "Health",
+								["unit"] = "target",
+								["unitExists"] = false,
+								["ownOnly"] = true,
 								["spellIds"] = {
 								},
 								["names"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["auranames"] = {
-									"59626", -- [1]
-								},
 								["useName"] = true,
-								["debuffType"] = "HELPFUL",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
 							},
@@ -16421,20 +16318,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -16447,7 +16344,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -16456,7 +16353,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -16468,9 +16365,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -16483,29 +16380,28 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
 					["load"] = {
 						["use_class"] = true,
-						["use_vehicleUi"] = false,
+						["use_spellknown"] = true,
 						["talent"] = {
-							["single"] = 106,
 							["multi"] = {
-								[106] = true,
 							},
 						},
+						["use_vehicleUi"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
@@ -16515,6 +16411,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
+						["spellknown"] = 48676,
 						["size"] = {
 							["multi"] = {
 							},
@@ -16522,262 +16419,89 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "IlSgJ)MYr0c",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Garrote",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Black Magic",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "SJaJHkaQp5v",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
 				},
-				["[Rogue] CD - Kidney Shot"] = {
+				["[Rogue] CD - Dwarf Racial"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
 					["xOffset"] = 0,
-					["preferToUpdate"] = false,
+					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
 					["cooldownEdge"] = false,
-					["icon"] = true,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["type"] = "spell",
-								["subeventSuffix"] = "_CAST_START",
-								["use_genericShowOn"] = true,
-								["genericShowOn"] = "showOnCooldown",
+								["type"] = "aura2",
+								["auranames"] = {
+									"20594", -- [1]
+								},
+								["ownOnly"] = true,
+								["event"] = "Health",
 								["unit"] = "player",
-								["realSpellName"] = "Golpe en los riñones",
-								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["debuffType"] = "HELPFUL",
-								["subeventPrefix"] = "SPELL",
-								["event"] = "Cooldown Progress (Spell)",
 								["names"] = {
 								},
-								["spellName"] = 8643,
+								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["animation"] = {
-						["start"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
-							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
-							["preset"] = "fade",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
-							["easeStrength"] = 3,
-							["duration_type"] = "seconds",
-							["preset"] = "fade",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 6,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subborder",
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								0.60000002384186, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "CENTER",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 1,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [3]
-					},
-					["height"] = 31,
-					["load"] = {
-						["use_class"] = true,
-						["use_spellknown"] = false,
-						["talent"] = {
-							["single"] = 66,
-							["multi"] = {
-								[66] = true,
-							},
-						},
-						["use_vehicleUi"] = false,
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["ROGUE"] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["use_exact_spellknown"] = false,
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						0.60000002384186, -- [4]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["cooldown"] = false,
-					["selfPoint"] = "CENTER",
-					["parent"] = "[Rogue] Cooldowns",
-					["adjustedMax"] = "",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["uid"] = "hPmbXy0XkYI",
-					["frameStrata"] = 2,
-					["anchorFrameType"] = "SCREEN",
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - Kidney Shot",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 31,
-					["zoom"] = 0.3,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["keepAspectRatio"] = false,
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-				},
-				["[Rogue] CD - BloodElf Racial"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
 						{
 							["trigger"] = {
 								["track"] = "auto",
@@ -16792,41 +16516,43 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
-								["realSpellName"] = "Torrente Arcano",
+								["names"] = {
+								},
+								["realSpellName"] = "Forma de piedra",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
+								["spellName"] = 20594,
 								["type"] = "spell",
-								["spellName"] = 28730,
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
-						}, -- [1]
+						}, -- [2]
+						["disjunctive"] = "custom",
+						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -16839,7 +16565,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -16848,7 +16574,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -16860,9 +16586,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -16875,18 +16601,44 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
+						{
+							["type"] = "subborder",
+							["border_offset"] = -1,
+							["border_color"] = {
+								1, -- [1]
+								0.7843137254902, -- [2]
+								0.23529411764706, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = false,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [4]
+						{
+							["type"] = "subborder",
+							["border_offset"] = -2,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = false,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [5]
 					},
 					["height"] = 31,
 					["load"] = {
@@ -16909,7 +16661,7 @@ CrokUI:LoadData({
 							},
 						},
 						["use_exact_spellknown"] = false,
-						["spellknown"] = 28730,
+						["spellknown"] = 20594,
 						["size"] = {
 							["multi"] = {
 							},
@@ -16921,44 +16673,307 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Cooldowns",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "Kj0eKDX9g3Z",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Dwarf Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.60000002384186, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] CD - BloodElf Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "UfMt77W31ha",
+					["config"] = {
+					},
 					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "show",
+								["value"] = 1,
+							},
+							["changes"] = {
+								{
+									["property"] = "color",
+								}, -- [1]
+								{
+									["property"] = "inverse",
+								}, -- [2]
+								{
+									["value"] = {
+										0, -- [1]
+										0, -- [2]
+										0, -- [3]
+										1, -- [4]
+									},
+									["property"] = "sub.2.border_color",
+								}, -- [3]
+								{
+									["value"] = true,
+									["property"] = "sub.4.border_visible",
+								}, -- [4]
+								{
+									["value"] = true,
+									["property"] = "sub.5.border_visible",
+								}, -- [5]
+							},
+						}, -- [1]
 					},
+					["cooldown"] = false,
+					["iconInset"] = 0,
+				},
+				["[Rogue] Deadly Poison IX"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[Rogue] PowerUps",
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"57970", -- [1]
+								},
+								["matchesShowOn"] = "showOnActive",
+								["event"] = "Health",
+								["unit"] = "target",
+								["unitExists"] = false,
+								["ownOnly"] = true,
+								["spellIds"] = {
+								},
+								["names"] = {
+								},
+								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HARMFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = false,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_s_format"] = "none",
+							["text_text"] = "%c",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "BOTTOMRIGHT",
+							["text_automaticWidth"] = "Fixed",
+							["text_fixedWidth"] = 64,
+							["text_text_format_c_format"] = "none",
+							["text_justify"] = "RIGHT",
+							["rotateText"] = "NONE",
+							["anchorYOffset"] = 0,
+							["anchorXOffset"] = 0,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 2,
+							["text_color"] = {
+								1, -- [1]
+								0.7843137254902, -- [2]
+								0.23529411764706, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = -1,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 0,
+							["text_visible"] = true,
+							["anchor_point"] = "INNER_BOTTOMRIGHT",
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_shadowXOffset"] = 0,
+						}, -- [3]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "AUTO",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 20,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [4]
+					},
+					["height"] = 35,
+					["load"] = {
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["iconInset"] = 0,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "function()\n    if not aura_env.state.totalStacks then return end\n    if aura_env.state.totalStacks > 1 then\n        return aura_env.state.stacks\n    else\n        return \"\"\n    end\nend",
+					["uid"] = "H1QOU0ILW)O",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Deadly Poison IX",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 				},
 				["[Rogue] Scourge Racial"] = {
 					["iconSource"] = -1,
@@ -16973,9 +16988,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -16993,17 +17008,17 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["use_spellCount"] = false,
 								["event"] = "Cooldown Progress (Spell)",
-								["use_genericShowOn"] = true,
+								["names"] = {
+								},
 								["realSpellName"] = "Voluntad de los Renegados",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["type"] = "spell",
 								["spellName"] = 7744,
+								["type"] = "spell",
 								["use_track"] = true,
-								["names"] = {
-								},
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -17014,20 +17029,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -17040,7 +17055,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -17049,7 +17064,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 31,
@@ -17085,36 +17100,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Utility",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "8rGU(iLhMhu",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Scourge Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 31,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Scourge Racial",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "8rGU(iLhMhu",
-					["inverse"] = false,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -17149,18 +17168,14 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = false,
 					["iconInset"] = 0,
 				},
-				["[Rogue] Tricks of the Trade"] = {
+				["[Rogue] Dwarf Racial"] = {
 					["iconSource"] = -1,
 					["wagoID"] = "jDIlZXsGS",
-					["parent"] = "[Rogue] PowerUps",
-					["preferToUpdate"] = false,
+					["xOffset"] = 0,
+					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
@@ -17169,59 +17184,61 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["showClones"] = false,
-								["type"] = "aura2",
-								["useExactSpellId"] = true,
-								["ownOnly"] = false,
-								["event"] = "Health",
+								["track"] = "auto",
+								["use_matchedRune"] = false,
+								["use_charges"] = false,
+								["genericShowOn"] = "showOnReady",
 								["unit"] = "player",
-								["auraspellids"] = {
-									"57933", -- [1]
-								},
+								["use_showgcd"] = false,
+								["use_trackcharge"] = false,
+								["debuffType"] = "HELPFUL",
+								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["spellIds"] = {
-								},
+								["use_spellCount"] = false,
+								["event"] = "Cooldown Progress (Spell)",
 								["names"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["auranames"] = {
+								["realSpellName"] = "Forma de piedra",
+								["use_spellName"] = true,
+								["spellIds"] = {
 								},
-								["useName"] = false,
-								["debuffType"] = "HELPFUL",
+								["subeventPrefix"] = "SPELL",
+								["spellName"] = 20594,
+								["type"] = "spell",
+								["use_track"] = true,
+								["use_genericShowOn"] = true,
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
+					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -17234,7 +17251,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -17243,65 +17260,31 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text"] = "%p",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "AUTO",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
-							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_precision"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 20,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
-						}, -- [3]
 					},
-					["height"] = 35,
+					["height"] = 31,
 					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
+						["use_never"] = false,
 						["talent"] = {
-							["single"] = 106,
-							["multi"] = {
-								[106] = true,
-							},
-						},
-						["spec"] = {
 							["multi"] = {
 							},
 						},
 						["class"] = {
 							["single"] = "ROGUE",
 							["multi"] = {
+								["ROGUE"] = true,
 							},
 						},
+						["use_class"] = true,
+						["use_spellknown"] = true,
+						["use_vehicleUi"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["use_exact_spellknown"] = false,
+						["spellknown"] = 20594,
 						["size"] = {
 							["multi"] = {
 							},
@@ -17309,48 +17292,80 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
-					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Tricks of the Trade",
-					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "jNbfJh(PUyU",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
-					},
-					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
+					},
 					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "pe)tNnJzhqv",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Dwarf Racial",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 31,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["config"] = {
+					},
+					["inverse"] = false,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Utility",
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "spellUsable",
+								["value"] = 0,
+							},
+							["changes"] = {
+								{
+									["value"] = {
+										0.4, -- [1]
+										0.4, -- [2]
+										0.4, -- [3]
+										1, -- [4]
+									},
+									["property"] = "color",
+								}, -- [1]
+							},
+						}, -- [1]
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "onCooldown",
+								["value"] = 1,
+							},
+							["linked"] = true,
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+							},
+						}, -- [2]
+					},
+					["cooldown"] = false,
+					["iconInset"] = 0,
 				},
 				["[Rogue] Blade Fiurry"] = {
 					["iconSource"] = -1,
@@ -17365,9 +17380,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -17384,9 +17399,9 @@ CrokUI:LoadData({
 								},
 								["names"] = {
 								},
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
 								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -17404,20 +17419,20 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["use_remaining"] = false,
 								["subeventSuffix"] = "_CAST_START",
-								["use_unit"] = true,
+								["unit"] = "player",
 								["names"] = {
 								},
 								["event"] = "Cooldown Progress (Spell)",
-								["type"] = "spell",
+								["use_genericShowOn"] = true,
 								["realSpellName"] = "Aluvión de acero",
 								["use_spellName"] = true,
 								["spellIds"] = {
 								},
-								["remaining_operator"] = "==",
 								["spellName"] = 13877,
-								["use_genericShowOn"] = true,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
 								["use_track"] = true,
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -17430,20 +17445,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -17456,7 +17471,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -17465,7 +17480,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -17477,9 +17492,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -17492,21 +17507,21 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 1,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -1,
 							["border_color"] = {
 								1, -- [1]
 								0.7843137254902, -- [2]
@@ -17515,11 +17530,11 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -1,
+							["border_size"] = 1,
 						}, -- [4]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = -2,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -17528,7 +17543,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = false,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = -2,
+							["border_size"] = 1,
 						}, -- [5]
 					},
 					["height"] = 37,
@@ -17566,36 +17581,40 @@ CrokUI:LoadData({
 						-1, -- [1]
 						"", -- [2]
 					},
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["icon"] = true,
-					["parent"] = "[Rogue] Specs",
-					["selfPoint"] = "CENTER",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["config"] = {
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
 					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "PRMnzIdk(lh",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Blade Fiurry",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["width"] = 37,
-					["frameStrata"] = 2,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Blade Fiurry",
-					["alpha"] = 1,
-					["useCooldownModRate"] = true,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["uid"] = "PRMnzIdk(lh",
-					["inverse"] = true,
-					["authorOptions"] = {
+					["config"] = {
 					},
-					["preferToUpdate"] = false,
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
 					["conditions"] = {
 						{
 							["check"] = {
@@ -17674,371 +17693,52 @@ CrokUI:LoadData({
 							},
 						}, -- [4]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
-				["[Rogue] Combo Point #2"] = {
-					["sparkWidth"] = 10,
-					["sparkOffsetX"] = 0,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["version"] = 6,
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["power"] = {
-									"2", -- [1]
-								},
-								["power_operator"] = {
-									">=", -- [1]
-								},
-								["use_power"] = true,
-								["event"] = "Power",
-								["use_unit"] = true,
-								["names"] = {
-								},
-								["powertype"] = 4,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "player",
-								["use_powertype"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["use_alwaystrue"] = true,
-								["use_unit"] = true,
-								["debuffType"] = "HELPFUL",
-								["event"] = "Conditions",
-								["unit"] = "player",
-							},
-							["untrigger"] = {
-							},
-						}, -- [2]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["icon_color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["iconSource"] = -1,
-					["barColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0, -- [4]
-					},
-					["desaturate"] = false,
-					["enableGradient"] = false,
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.70000001788139, -- [4]
-					},
-					["sparkOffsetY"] = 0,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subforeground",
-						}, -- [2]
-						{
-							["border_size"] = 1,
-							["type"] = "subborder",
-							["anchor_area"] = "bar",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [3]
-					},
-					["gradientOrientation"] = "HORIZONTAL",
-					["textureSource"] = "LSM",
-					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["single"] = 70,
-							["multi"] = {
-								[70] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["sparkBlendMode"] = "ADD",
-					["useAdjustededMax"] = false,
-					["height"] = 12,
-					["source"] = "import",
-					["toolTipArea"] = "ICON",
-					["sparkColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["preferToUpdate"] = false,
-					["anchorFrameType"] = "SCREEN",
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["frameStrata"] = 2,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["icon_side"] = "RIGHT",
-					["id"] = "[Rogue] Combo Point #2",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "OhanaDegraded",
-					["semver"] = "1.5.4",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["sparkHidden"] = "NEVER",
-					["parent"] = "[Rogue] Combo Points",
-					["alpha"] = 1,
-					["width"] = 59,
-					["icon"] = false,
-					["config"] = {
-					},
-					["inverse"] = false,
-					["uid"] = "CZgditArGIt",
-					["orientation"] = "HORIZONTAL",
-					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["op"] = ">=",
-								["value"] = "2",
-								["variable"] = "power",
-							},
-							["changes"] = {
-								{
-									["value"] = {
-										1, -- [1]
-										0.9843137254902, -- [2]
-										0.45098039215686, -- [3]
-										1, -- [4]
-									},
-									["property"] = "backgroundColor",
-								}, -- [1]
-							},
-						}, -- [1]
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+				["[Rogue] Specs"] = {
+					["arcLength"] = 360,
+					["controlledChildren"] = {
+						"[Rogue] Trickz of the Trade", -- [1]
+						"[Rogue] Blade Fiurry", -- [2]
+						"[Rogue] Hunger For Blood", -- [3]
+						"[Rogue] Adrenaline Rush", -- [4]
+						"[Rogue] Cold Blood", -- [5]
+						"[Rogue] Envenom", -- [6]
+						"[Rogue] Killing Spree", -- [7]
+						"[Rogue] Sprint", -- [8]
+						"[Rogue] Cloak of Shadows", -- [9]
+						"[Rogue] Vanish", -- [10]
+						"[Rogue] Potion of Speed", -- [11]
 					},
 					["authorOptions"] = {
 					},
-				},
-				["[Rogue] Combo Point #3"] = {
-					["sparkWidth"] = 10,
-					["sparkOffsetX"] = 0,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["version"] = 6,
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
+					["preferToUpdate"] = false,
+					["yOffset"] = 1,
+					["anchorPoint"] = "BOTTOM",
+					["sharedFrameLevel"] = true,
+					["borderColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["space"] = -1,
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
 						},
+						["finish"] = {
+						},
 					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["power"] = {
-									"3", -- [1]
-								},
-								["power_operator"] = {
-									">=", -- [1]
-								},
-								["use_power"] = true,
-								["event"] = "Power",
-								["use_unit"] = true,
-								["names"] = {
-								},
-								["powertype"] = 4,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "player",
-								["use_powertype"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["use_alwaystrue"] = true,
-								["use_unit"] = true,
-								["debuffType"] = "HELPFUL",
-								["event"] = "Conditions",
-								["unit"] = "player",
-							},
-							["untrigger"] = {
-							},
-						}, -- [2]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["icon_color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["iconSource"] = -1,
-					["barColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0, -- [4]
-					},
-					["desaturate"] = false,
-					["enableGradient"] = false,
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.70000001788139, -- [4]
-					},
-					["sparkOffsetY"] = 0,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subforeground",
-						}, -- [2]
-						{
-							["border_size"] = 1,
-							["type"] = "subborder",
-							["anchor_area"] = "bar",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [3]
-					},
-					["gradientOrientation"] = "HORIZONTAL",
-					["textureSource"] = "LSM",
+					["selfPoint"] = "TOP",
+					["desc"] = "",
+					["stagger"] = 0,
 					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
 						["talent"] = {
-							["single"] = 70,
 							["multi"] = {
-								[70] = true,
 							},
 						},
 						["spec"] = {
@@ -18046,7 +17746,6 @@ CrokUI:LoadData({
 							},
 						},
 						["class"] = {
-							["single"] = "ROGUE",
 							["multi"] = {
 							},
 						},
@@ -18055,88 +17754,389 @@ CrokUI:LoadData({
 							},
 						},
 					},
-					["sparkBlendMode"] = "ADD",
-					["useAdjustededMax"] = false,
-					["height"] = 12,
-					["source"] = "import",
-					["toolTipArea"] = "ICON",
-					["sparkColor"] = {
+					["animate"] = false,
+					["customGrow"] = "function(newPositions, activeRegions)\n    local a = 0\n    local Xoffset = 0\n    local TopMin = #activeRegions\n    for i = 1, #activeRegions do\n        if i <= 8 and #activeRegions <= 8 then\n            newPositions[i] = {\n                -162 + (36 * i) + (18 * (8 - #activeRegions)), 0\n            }\n        elseif i <= 8 then\n            newPositions[i] = {\n                -162 + (36 * i) , 0\n            }\n        elseif i <= 16 and #activeRegions <= 16 then\n            local LastRegions = #activeRegions - 8\n            a = a + 1\n            newPositions[i] = {\n                -162 + (a * 36) + (18 * (8 - LastRegions)), -36\n            }\n        elseif i <= 16 then\n            local LastRegions = #activeRegions - 8\n            a = a + 1\n            newPositions[i] = {\n                -162 + (a * 36) , -36\n            }\n        end\n    end\nend",
+					["scale"] = 1,
+					["regionType"] = "dynamicgroup",
+					["constantFactor"] = "RADIUS",
+					["borderOffset"] = 0,
+					["tocversion"] = 30300,
+					["alpha"] = 1,
+					["uid"] = "c2CnQDeAOuJ",
+					["grow"] = "CUSTOM",
+					["borderBackdrop"] = "Blizzard Tooltip",
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[OhanaUI] - C - RogueUI",
+					["sortHybridTable"] = {
+						["[Rogue] Trickz of the Trade"] = false,
+						["[Rogue] Hunger For Blood"] = false,
+						["[Rogue] Adrenaline Rush"] = false,
+						["[Rogue] Envenom"] = false,
+						["[Rogue] Blade Fiurry"] = false,
+						["[Rogue] Vanish"] = false,
+						["[Rogue] Sprint"] = false,
+						["[Rogue] Killing Spree"] = false,
+						["[Rogue] Cloak of Shadows"] = false,
+						["[Rogue] Cold Blood"] = false,
+						["[Rogue] Potion of Speed"] = false,
+					},
+					["fullCircle"] = true,
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["unit"] = "player",
+								["type"] = "aura2",
+								["spellIds"] = {
+								},
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+								["event"] = "Health",
+								["names"] = {
+								},
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+					},
+					["columnSpace"] = 1,
+					["radius"] = 200,
+					["useLimit"] = true,
+					["align"] = "LEFT",
+					["growOn"] = "changed",
+					["version"] = 6,
+					["subRegions"] = {
+					},
+					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
-						1, -- [4]
+						0.5, -- [4]
 					},
-					["preferToUpdate"] = false,
-					["anchorFrameType"] = "SCREEN",
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
+					["source"] = "import",
+					["centerType"] = "LR",
+					["border"] = false,
+					["borderEdge"] = "Square Full White",
+					["borderSize"] = 1,
+					["limit"] = 8,
+					["config"] = {
+					},
+					["groupIcon"] = "Interface\\AddOns\\ElvUI\\Media\\Textures\\OhanaRogue",
+					["anchorFrameParent"] = false,
+					["xOffset"] = 0,
+					["rowSpace"] = 1,
+					["internalVersion"] = 90,
+					["semver"] = "1.5.4",
+					["rotation"] = 0,
+					["id"] = "[Rogue] Specs",
+					["sort"] = "none",
 					["frameStrata"] = 2,
+					["anchorFrameType"] = "SELECTFRAME",
+					["gridWidth"] = 5,
+					["borderInset"] = 1,
+					["anchorFrameFrame"] = "WeakAuras:[PC] Bar - Power",
+					["stepAngle"] = 15,
+					["gridType"] = "RD",
+					["conditions"] = {
+					},
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+					},
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 					},
-					["icon_side"] = "RIGHT",
-					["id"] = "[Rogue] Combo Point #3",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "OhanaDegraded",
-					["semver"] = "1.5.4",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["sparkHidden"] = "NEVER",
-					["parent"] = "[Rogue] Combo Points",
-					["alpha"] = 1,
-					["width"] = 59,
-					["icon"] = false,
+				},
+				["[Rogue] CD - Evasion"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["xOffset"] = 0,
+					["preferToUpdate"] = false,
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["icon"] = true,
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"26669", -- [1]
+								},
+								["ownOnly"] = true,
+								["event"] = "Health",
+								["unit"] = "player",
+								["spellIds"] = {
+								},
+								["names"] = {
+								},
+								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						{
+							["trigger"] = {
+								["type"] = "spell",
+								["subeventSuffix"] = "_CAST_START",
+								["use_genericShowOn"] = true,
+								["genericShowOn"] = "showOnCooldown",
+								["unit"] = "player",
+								["realSpellName"] = "Evasión",
+								["use_spellName"] = true,
+								["spellIds"] = {
+								},
+								["spellName"] = 26669,
+								["names"] = {
+								},
+								["event"] = "Cooldown Progress (Spell)",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [2]
+						["disjunctive"] = "custom",
+						["customTriggerLogic"] = "function(t)\nreturn t[2]\nend",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["animation"] = {
+						["start"] = {
+							["type"] = "preset",
+							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "preset",
+							["easeType"] = "none",
+							["easeStrength"] = 3,
+							["preset"] = "fade",
+							["duration_type"] = "seconds",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								0.60000002384186, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "CENTER",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+						{
+							["type"] = "subborder",
+							["border_offset"] = -1,
+							["border_color"] = {
+								1, -- [1]
+								0.7843137254902, -- [2]
+								0.23529411764706, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = false,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [4]
+						{
+							["type"] = "subborder",
+							["border_offset"] = -2,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = false,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [5]
+					},
+					["height"] = 31,
+					["load"] = {
+						["use_class"] = true,
+						["use_spellknown"] = false,
+						["use_vehicleUi"] = false,
+						["talent"] = {
+							["single"] = 66,
+							["multi"] = {
+								[66] = true,
+							},
+						},
+						["use_exact_spellknown"] = false,
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["selfPoint"] = "CENTER",
+					["keepAspectRatio"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["config"] = {
 					},
+					["zoom"] = 0.3,
+					["width"] = 31,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] CD - Evasion",
+					["useCooldownModRate"] = true,
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["uid"] = "jyiNmcwImDW",
 					["inverse"] = false,
-					["uid"] = "YvhL4)16elt",
-					["orientation"] = "HORIZONTAL",
+					["adjustedMax"] = "",
+					["parent"] = "[Rogue] Cooldowns",
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
-								["op"] = ">=",
-								["value"] = "3",
-								["variable"] = "power",
+								["variable"] = "show",
+								["value"] = 1,
 							},
 							["changes"] = {
 								{
+									["property"] = "color",
+								}, -- [1]
+								{
+									["property"] = "inverse",
+								}, -- [2]
+								{
 									["value"] = {
-										1, -- [1]
-										0.86274509803922, -- [2]
+										0, -- [1]
+										0, -- [2]
 										0, -- [3]
 										1, -- [4]
 									},
-									["property"] = "backgroundColor",
-								}, -- [1]
+									["property"] = "sub.2.border_color",
+								}, -- [3]
+								{
+									["value"] = true,
+									["property"] = "sub.4.border_visible",
+								}, -- [4]
+								{
+									["value"] = true,
+									["property"] = "sub.5.border_visible",
+								}, -- [5]
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["authorOptions"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						0.60000002384186, -- [4]
 					},
 				},
 				["[Rogue] Heroism"] = {
@@ -18152,9 +18152,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -18171,11 +18171,11 @@ CrokUI:LoadData({
 								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["useExactSpellId"] = false,
+								["useName"] = true,
 								["names"] = {
 								},
-								["useName"] = true,
-								["useExactSpellId"] = false,
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -18189,20 +18189,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["easeStrength"] = 3,
 							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
 							["easeType"] = "none",
 						},
@@ -18215,7 +18215,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -18224,7 +18224,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
@@ -18236,9 +18236,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = true,
+							["text_shadowXOffset"] = 0,
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -18251,17 +18251,17 @@ CrokUI:LoadData({
 							["text_anchorYOffset"] = 20,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_fontType"] = "OUTLINE",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 14,
-							["anchorXOffset"] = 0,
-							["text_shadowXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
 						}, -- [3]
 					},
 					["height"] = 35,
@@ -18288,386 +18288,115 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
 					["xOffset"] = 0,
-					["icon"] = true,
-					["adjustedMax"] = "",
-					["customText"] = "",
-					["config"] = {
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
 					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "YBCCc0eiu9l",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
 					["cooldownTextDisabled"] = false,
 					["semver"] = "1.5.4",
 					["tocversion"] = 30300,
 					["id"] = "[Rogue] Heroism",
 					["frameStrata"] = 2,
-					["useCooldownModRate"] = true,
-					["width"] = 35,
-					["zoom"] = 0.3,
-					["uid"] = "YBCCc0eiu9l",
-					["inverse"] = false,
-					["authorOptions"] = {
-					},
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-				},
-				["[Rogue] Combo Point #5"] = {
-					["sparkWidth"] = 10,
-					["sparkOffsetX"] = 0,
-					["wagoID"] = "jDIlZXsGS",
-					["xOffset"] = 0,
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["version"] = 6,
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
-					["url"] = "https://wago.io/jDIlZXsGS/6",
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["power"] = {
-									"5", -- [1]
-								},
-								["power_operator"] = {
-									">=", -- [1]
-								},
-								["use_power"] = true,
-								["event"] = "Power",
-								["use_unit"] = true,
-								["names"] = {
-								},
-								["powertype"] = 4,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "player",
-								["use_powertype"] = true,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["use_alwaystrue"] = true,
-								["use_unit"] = true,
-								["debuffType"] = "HELPFUL",
-								["event"] = "Conditions",
-								["unit"] = "player",
-							},
-							["untrigger"] = {
-							},
-						}, -- [2]
-						["disjunctive"] = "any",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["icon_color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["internalVersion"] = 90,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["iconSource"] = -1,
-					["barColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0, -- [4]
-					},
-					["desaturate"] = false,
-					["enableGradient"] = false,
-					["backgroundColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						0.70000001788139, -- [4]
-					},
-					["sparkOffsetY"] = 0,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["type"] = "subforeground",
-						}, -- [2]
-						{
-							["border_size"] = 1,
-							["type"] = "subborder",
-							["anchor_area"] = "bar",
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
-						}, -- [3]
-					},
-					["gradientOrientation"] = "HORIZONTAL",
-					["textureSource"] = "LSM",
-					["load"] = {
-						["use_class"] = true,
-						["use_vehicleUi"] = false,
-						["talent"] = {
-							["single"] = 70,
-							["multi"] = {
-								[70] = true,
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["sparkBlendMode"] = "ADD",
-					["useAdjustededMax"] = false,
-					["height"] = 12,
-					["source"] = "import",
-					["toolTipArea"] = "ICON",
-					["sparkColor"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["preferToUpdate"] = false,
-					["anchorFrameType"] = "SCREEN",
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["frameStrata"] = 2,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["icon_side"] = "RIGHT",
-					["id"] = "[Rogue] Combo Point #5",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "OhanaDegraded",
-					["semver"] = "1.5.4",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["sparkHidden"] = "NEVER",
-					["parent"] = "[Rogue] Combo Points",
 					["alpha"] = 1,
-					["width"] = 58,
-					["icon"] = false,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
 					["config"] = {
 					},
 					["inverse"] = false,
-					["uid"] = "YGPAQs0mmfM",
-					["orientation"] = "HORIZONTAL",
+					["adjustedMax"] = "",
+					["icon"] = true,
 					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["op"] = ">=",
-								["value"] = "5",
-								["variable"] = "power",
-							},
-							["changes"] = {
-								{
-									["value"] = {
-										0.86666666666667, -- [1]
-										0.011764705882353, -- [2]
-										0, -- [3]
-										1, -- [4]
-									},
-									["property"] = "backgroundColor",
-								}, -- [1]
-							},
-						}, -- [1]
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["op"] = "==",
-								["value"] = "5",
-								["variable"] = "power",
-							},
-							["changes"] = {
-								{
-									["value"] = {
-										["sound_type"] = "Play",
-										["sound"] = "Interface\\Addons\\WeakAuras\\PowerAurasMedia\\Sounds\\sonar.ogg",
-										["sound_channel"] = "Master",
-									},
-									["property"] = "sound",
-								}, -- [1]
-							},
-						}, -- [2]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["authorOptions"] = {
-					},
-				},
-				["[Rogue] Low quantity:Deadly Poison IX"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "jDIlZXsGS",
+					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
+				},
+				["[Rogue] Soulstone Resurrection"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["parent"] = "[Rogue] PowerUps",
 					["preferToUpdate"] = false,
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
 					["cooldownSwipe"] = true,
-					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["cooldownEdge"] = false,
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["count_operator"] = "<",
-								["itemName"] = 43233,
-								["use_count"] = true,
-								["subeventSuffix"] = "_CAST_START",
-								["use_exact_itemName"] = true,
-								["use_genericShowOn"] = true,
-								["use_itemName"] = true,
-								["unit"] = "player",
-								["names"] = {
+								["showClones"] = false,
+								["type"] = "aura2",
+								["auranames"] = {
+									"47883", -- [1]
 								},
-								["count"] = "11",
+								["ownOnly"] = false,
+								["event"] = "Health",
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
 								["spellIds"] = {
 								},
-								["event"] = "Item Count",
+								["useExactSpellId"] = false,
+								["useName"] = true,
+								["names"] = {
+								},
 								["subeventPrefix"] = "SPELL",
-								["genericShowOn"] = "showOnCooldown",
-								["type"] = "item",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
+						["disjunctive"] = "any",
+						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "preset",
-							["easeType"] = "none",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["preset"] = "shrink",
+							["easeType"] = "none",
 						},
 						["main"] = {
-							["colorR"] = 0.4,
+							["type"] = "none",
+							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["colorB"] = 0.4,
-							["colorG"] = 0.4,
-							["use_translate"] = false,
-							["scalex"] = 1,
-							["duration"] = "1.5",
-							["type"] = "custom",
-							["rotate"] = 0,
 							["easeType"] = "none",
-							["translateFunc"] = "function(progress, startX, startY, deltaX, deltaY)\n    return startX + (progress * deltaX), startY + (progress * deltaY)\nend\n",
-							["use_color"] = true,
-							["alpha"] = 0,
-							["colorType"] = "pulseHSV",
-							["y"] = 0,
-							["x"] = 0,
-							["translateType"] = "straightTranslate",
-							["preset"] = "alphaPulse",
-							["colorFunc"] = "function(progress, r1, g1, b1, a1, r2, g2, b2, a2)\n    local angle = (progress * 2 * math.pi) - (math.pi / 2)\n    local newProgress = ((math.sin(angle) + 1)/2);\n    return WeakAuras.GetHSVTransition(newProgress, r1, g1, b1, a1, r2, g2, b2, a2)\nend\n",
-							["easeStrength"] = 1,
-							["scaley"] = 1,
-							["colorA"] = 1,
 						},
 						["finish"] = {
 							["type"] = "none",
-							["easeType"] = "none",
 							["easeStrength"] = 3,
 							["duration_type"] = "seconds",
-							["preset"] = "slideright",
+							["easeType"] = "none",
 						},
 					},
 					["desaturate"] = false,
@@ -18678,7 +18407,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["type"] = "subborder",
-							["border_size"] = 1,
+							["border_offset"] = 0,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -18687,117 +18416,75 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_text_format_p_time_format"] = 0,
-							["text_text_format_s_format"] = "none",
-							["text_text"] = "%s",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "BOTTOMRIGHT",
-							["text_automaticWidth"] = "Fixed",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "RIGHT",
-							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 2,
-							["text_color"] = {
-								1, -- [1]
-								0.7843137254902, -- [2]
-								0.23529411764706, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 1,
-							["text_shadowYOffset"] = 0,
+							["text_text"] = "%1.casterName",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
+							["text_text_format_1.casterName_format"] = "Unit",
+							["text_text_format_1.unitName_abbreviate"] = true,
+							["rotateText"] = "NONE",
+							["text_text_format_1.casterName_abbreviate"] = true,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_shadowYOffset"] = 0,
+							["text_text_format_1.casterName_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
+							["text_fontSize"] = 13,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_1.unitName_realm_name"] = "never",
+							["text_text_format_1.unitName_color"] = "class",
+							["text_text_format_1.casterName_realm_name"] = "never",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "TOP",
+							["text_automaticWidth"] = "Auto",
+							["text_text_format_1.casterName_color"] = "class",
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["type"] = "subtext",
+							["text_text_format_1.casterName_pad_max"] = 8,
+							["text_font"] = "Expressway",
+							["text_text_format_1.unitName_format"] = "Unit",
+							["text_anchorYOffset"] = 16,
+							["text_text_format_1.casterName_pad_mode"] = "left",
+							["text_shadowXOffset"] = 0,
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
-							["anchor_point"] = "INNER_BOTTOMRIGHT",
-							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
-						}, -- [3]
-						{
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_s_format"] = "none",
-							["text_text"] = "0",
-							["text_text_format_p_format"] = "timed",
-							["text_selfPoint"] = "BOTTOMRIGHT",
-							["text_automaticWidth"] = "Fixed",
+							["text_text_format_1.unitName_abbreviate_max"] = 5,
 							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "RIGHT",
-							["rotateText"] = "NONE",
-							["text_shadowXOffset"] = 0,
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 2,
-							["text_color"] = {
-								1, -- [1]
-								0.7843137254902, -- [2]
-								0.23529411764706, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Expressway",
-							["text_text_format_p_time_dynamic_threshold"] = 1,
-							["text_shadowYOffset"] = 0,
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_wordWrap"] = "WordWrap",
-							["text_fontType"] = "OUTLINE",
-							["text_visible"] = false,
+							["anchor_point"] = "OUTER_TOP",
+							["text_text_format_1.casterName_abbreviate_max"] = 4,
 							["text_text_format_p_time_precision"] = 1,
-							["anchor_point"] = "INNER_BOTTOMRIGHT",
-							["text_fontSize"] = 13,
 							["anchorXOffset"] = 0,
-							["text_anchorYOffset"] = 0,
-						}, -- [4]
+						}, -- [3]
 					},
-					["height"] = 36,
+					["height"] = 35,
 					["load"] = {
-						["ingroup"] = {
-						},
-						["use_never"] = false,
+						["use_class"] = true,
+						["use_vehicleUi"] = false,
 						["talent"] = {
 							["multi"] = {
 							},
 						},
-						["level_operator"] = {
-							">=", -- [1]
-						},
-						["class"] = {
-							["single"] = "ROGUE",
-							["multi"] = {
-								["PALADIN"] = true,
-							},
-						},
-						["use_alive"] = true,
-						["use_exact_spellknown"] = false,
-						["use_class"] = true,
-						["use_spellknown"] = false,
 						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_vehicleUi"] = false,
-						["use_level"] = true,
-						["level"] = {
-							"80", -- [1]
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+							},
 						},
-						["use_combat"] = false,
 						["size"] = {
 							["multi"] = {
 							},
@@ -18805,62 +18492,376 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["cooldownEdge"] = false,
-					["cooldown"] = false,
-					["conditions"] = {
-						{
-							["check"] = {
-								["trigger"] = 1,
-								["op"] = "==",
-								["value"] = "0",
-								["variable"] = "stacks",
-							},
-							["changes"] = {
-								{
-								}, -- [1]
-								{
-									["property"] = "sub.3.text_visible",
-								}, -- [2]
-								{
-									["value"] = true,
-									["property"] = "sub.4.text_visible",
-								}, -- [3]
-							},
-						}, -- [1]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["adjustedMax"] = "",
-					["icon"] = true,
-					["config"] = {
-					},
-					["parent"] = "[Rogue] Missings Poisons",
-					["anchorFrameType"] = "SCREEN",
-					["alpha"] = 1,
-					["xOffset"] = 0,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.5.4",
-					["tocversion"] = 30300,
-					["id"] = "[Rogue] Low quantity:Deadly Poison IX",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 36,
-					["frameStrata"] = 2,
-					["uid"] = "RrsQw7Cg(lP",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["authorOptions"] = {
-					},
-					["displayIcon"] = "",
+					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = true,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["xOffset"] = 0,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["authorOptions"] = {
+					},
+					["customText"] = "",
+					["uid"] = "vX7oZPi990y",
+					["zoom"] = 0.3,
+					["width"] = 35,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Soulstone Resurrection",
+					["frameStrata"] = 2,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+					},
+					["inverse"] = false,
+					["adjustedMax"] = "",
+					["icon"] = true,
+					["conditions"] = {
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+				},
+				["[Rogue] Adrenaline Rush"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "jDIlZXsGS",
+					["xOffset"] = 0,
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"13750", -- [1]
+								},
+								["ownOnly"] = true,
+								["event"] = "Health",
+								["unit"] = "player",
+								["spellIds"] = {
+								},
+								["names"] = {
+								},
+								["useName"] = true,
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						{
+							["trigger"] = {
+								["track"] = "cooldown",
+								["use_matchedRune"] = false,
+								["use_charges"] = false,
+								["genericShowOn"] = "showAlways",
+								["subeventPrefix"] = "SPELL",
+								["use_showgcd"] = true,
+								["remaining"] = "60",
+								["debuffType"] = "HELPFUL",
+								["use_remaining"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["unit"] = "player",
+								["names"] = {
+								},
+								["event"] = "Cooldown Progress (Spell)",
+								["use_genericShowOn"] = true,
+								["realSpellName"] = "Subidón de adrenalina",
+								["use_spellName"] = true,
+								["spellIds"] = {
+								},
+								["spellName"] = 13750,
+								["remaining_operator"] = "==",
+								["type"] = "spell",
+								["use_track"] = true,
+								["use_unit"] = true,
+							},
+							["untrigger"] = {
+							},
+						}, -- [2]
+						["disjunctive"] = "custom",
+						["customTriggerLogic"] = "function(t)\n    return t[2]\nend",
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 6,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["type"] = "subborder",
+							["border_offset"] = 0,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_text_format_p_time_format"] = 0,
+							["text_text"] = "%p",
+							["text_text_format_p_format"] = "timed",
+							["text_selfPoint"] = "CENTER",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_shadowXOffset"] = 0,
+							["type"] = "subtext",
+							["anchorXOffset"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Expressway",
+							["text_text_format_p_time_precision"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_anchorYOffset"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_fontType"] = "OUTLINE",
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 14,
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_text_format_p_time_legacy_floor"] = true,
+						}, -- [3]
+						{
+							["type"] = "subborder",
+							["border_offset"] = -1,
+							["border_color"] = {
+								1, -- [1]
+								0.7843137254902, -- [2]
+								0.23529411764706, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = false,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [4]
+						{
+							["type"] = "subborder",
+							["border_offset"] = -2,
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = false,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [5]
+					},
+					["height"] = 37,
+					["load"] = {
+						["use_never"] = false,
+						["talent"] = {
+							["single"] = 60,
+							["multi"] = {
+								[60] = true,
+							},
+						},
+						["class"] = {
+							["single"] = "ROGUE",
+							["multi"] = {
+								["ROGUE"] = true,
+							},
+						},
+						["use_class"] = true,
+						["use_spellknown"] = true,
+						["use_vehicleUi"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["use_exact_spellknown"] = false,
+						["spellknown"] = 13750,
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["preferToUpdate"] = false,
+					["authorOptions"] = {
+					},
+					["url"] = "https://wago.io/jDIlZXsGS/6",
+					["uid"] = "7F9wC5kIjQe",
+					["zoom"] = 0.3,
+					["anchorFrameType"] = "SCREEN",
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Adrenaline Rush",
+					["alpha"] = 1,
+					["frameStrata"] = 2,
+					["width"] = 37,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+					["config"] = {
+					},
+					["inverse"] = true,
+					["selfPoint"] = "CENTER",
+					["parent"] = "[Rogue] Specs",
+					["conditions"] = {
+						{
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "show",
+								["value"] = 1,
+							},
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "sub.4.border_visible",
+								}, -- [1]
+								{
+									["value"] = true,
+									["property"] = "sub.5.border_visible",
+								}, -- [2]
+								{
+									["property"] = "inverse",
+								}, -- [3]
+							},
+						}, -- [1]
+						{
+							["check"] = {
+								["trigger"] = 2,
+								["variable"] = "spellUsable",
+								["value"] = 0,
+							},
+							["linked"] = true,
+							["changes"] = {
+								{
+									["value"] = {
+										0.4, -- [1]
+										0.4, -- [2]
+										0.4, -- [3]
+										1, -- [4]
+									},
+									["property"] = "color",
+								}, -- [1]
+							},
+						}, -- [2]
+						{
+							["check"] = {
+								["trigger"] = 2,
+								["variable"] = "onCooldown",
+								["value"] = 1,
+							},
+							["linked"] = true,
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+							},
+						}, -- [3]
+						{
+							["check"] = {
+								["trigger"] = -2,
+								["variable"] = "AND",
+								["checks"] = {
+									{
+										["trigger"] = 1,
+										["variable"] = "show",
+										["value"] = 0,
+									}, -- [1]
+									{
+										["trigger"] = 2,
+										["variable"] = "onCooldown",
+										["value"] = 0,
+									}, -- [2]
+								},
+							},
+							["changes"] = {
+								{
+									["property"] = "sub.3.text_visible",
+								}, -- [1]
+							},
+						}, -- [4]
+					},
+					["cooldown"] = true,
 					["iconInset"] = 0,
 				},
 				["[Rogue] Combo Point #4"] = {
@@ -18872,16 +18873,17 @@ CrokUI:LoadData({
 					["adjustedMin"] = "",
 					["yOffset"] = 0,
 					["anchorPoint"] = "CENTER",
-					["version"] = 6,
+					["authorOptions"] = {
+					},
 					["sparkRotation"] = 0,
 					["sparkRotationMode"] = "AUTO",
 					["url"] = "https://wago.io/jDIlZXsGS/6",
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -18903,8 +18905,8 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
 								["use_powertype"] = true,
 								["debuffType"] = "HELPFUL",
 							},
@@ -18915,10 +18917,10 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "unit",
 								["use_alwaystrue"] = true,
-								["use_unit"] = true,
+								["unit"] = "player",
 								["debuffType"] = "HELPFUL",
 								["event"] = "Conditions",
-								["unit"] = "player",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -18939,13 +18941,12 @@ CrokUI:LoadData({
 						"", -- [2]
 					},
 					["selfPoint"] = "CENTER",
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
-					["iconSource"] = -1,
+					["enableGradient"] = false,
 					["barColor"] = {
 						0, -- [1]
 						0, -- [2]
@@ -18953,14 +18954,14 @@ CrokUI:LoadData({
 						0, -- [4]
 					},
 					["desaturate"] = false,
-					["enableGradient"] = false,
 					["backgroundColor"] = {
 						0, -- [1]
 						0, -- [2]
 						0, -- [3]
 						0.70000001788139, -- [4]
 					},
-					["sparkOffsetY"] = 0,
+					["uid"] = "IZA89OiGdkK",
+					["version"] = 6,
 					["subRegions"] = {
 						{
 							["type"] = "subbackground",
@@ -18970,17 +18971,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_size"] = 1,
-							["type"] = "subborder",
-							["anchor_area"] = "bar",
+							["border_offset"] = 0,
+							["border_visible"] = true,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["border_visible"] = true,
+							["anchor_area"] = "bar",
 							["border_edge"] = "Square Full White",
-							["border_offset"] = 0,
+							["type"] = "subborder",
 						}, -- [3]
 					},
 					["gradientOrientation"] = "HORIZONTAL",
@@ -19013,63 +19014,63 @@ CrokUI:LoadData({
 					["height"] = 12,
 					["source"] = "import",
 					["toolTipArea"] = "ICON",
+					["config"] = {
+					},
+					["icon"] = false,
+					["width"] = 59,
+					["useAdjustededMin"] = false,
+					["regionType"] = "aurabar",
+					["alpha"] = 1,
+					["parent"] = "[Rogue] Combo Points",
+					["icon_side"] = "RIGHT",
+					["sparkHidden"] = "NEVER",
+					["zoom"] = 0,
+					["sparkHeight"] = 30,
+					["texture"] = "OhanaDegraded",
+					["spark"] = false,
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["semver"] = "1.5.4",
+					["tocversion"] = 30300,
+					["id"] = "[Rogue] Combo Point #4",
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["easeStrength"] = 3,
+							["duration_type"] = "seconds",
+							["easeType"] = "none",
+						},
+					},
+					["frameStrata"] = 2,
+					["anchorFrameType"] = "SCREEN",
+					["preferToUpdate"] = false,
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["preferToUpdate"] = false,
-					["anchorFrameType"] = "SCREEN",
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["frameStrata"] = 2,
-					["animation"] = {
-						["start"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["easeStrength"] = 3,
-							["type"] = "none",
-							["duration_type"] = "seconds",
-							["easeType"] = "none",
-						},
-					},
-					["icon_side"] = "RIGHT",
-					["id"] = "[Rogue] Combo Point #4",
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["sparkHeight"] = 30,
-					["texture"] = "OhanaDegraded",
-					["semver"] = "1.5.4",
-					["zoom"] = 0,
-					["spark"] = false,
-					["tocversion"] = 30300,
-					["sparkHidden"] = "NEVER",
-					["parent"] = "[Rogue] Combo Points",
-					["alpha"] = 1,
-					["width"] = 59,
-					["icon"] = false,
-					["config"] = {
-					},
 					["inverse"] = false,
-					["uid"] = "IZA89OiGdkK",
+					["sparkOffsetY"] = 0,
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
 							["check"] = {
 								["trigger"] = 1,
 								["op"] = ">=",
-								["value"] = "4",
 								["variable"] = "power",
+								["value"] = "4",
 							},
 							["changes"] = {
 								{
@@ -19084,16 +19085,15 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
-					["authorOptions"] = {
-					},
+					["iconSource"] = -1,
 				},
 			},
-			["name"] = "[OhanaUI] - C - RogueUI",
 			["desc"] = "\n• Autor: Ohana\n• Discord: Ohana0626\n• Si buscas algún WeakAuras referente a este, alguno en específico, soporte o mayor información, encuéntranos en:  \n• https://discord.gg/4ZKxMxwZzh",
 		},
 		["kind"] = "aura",

@@ -4,32 +4,42 @@ CrokUI:LoadData({
 		["cat"] = "general",
 		["entry"] = {
 			["root"] = "[Crok] Unit Cast Bars",
-			["name"] = "Unit Cast Bars",
 			["displays"] = {
 				["[ElvUI] Cast Bar - Target"] = {
 					["sparkWidth"] = 10,
-					["xOffset"] = 0,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+							["custom"] = "local region = WeakAuras.GetRegion(aura_env.id)\n\nlocal function OnInit()\n    local frame = _G['ElvUF_Target']\n    if not frame then return end\n    local width = frame:GetWidth()\n    region:SetRegionWidth(width)\nend\n\nWeakAuras.timer:ScheduleRepeatingTimer(OnInit, 0.1)",
+							["do_custom"] = true,
+						},
+					},
 					["iconSource"] = -1,
 					["wagoID"] = "Pj0HsX1va",
-					["authorOptions"] = {
-					},
+					["xOffset"] = 0,
 					["adjustedMax"] = "",
 					["adjustedMin"] = "",
 					["yOffset"] = 1,
 					["anchorPoint"] = "BOTTOM",
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
-					["icon"] = true,
-					["sparkRotation"] = 0,
-					["sparkRotationMode"] = "AUTO",
-					["url"] = "",
 					["backgroundColor"] = {
 						0, -- [1]
 						0, -- [2]
 						0, -- [3]
 						0.60000002384186, -- [4]
 					},
+					["sparkRotation"] = 0,
+					["sparkRotationMode"] = "AUTO",
+					["url"] = "",
+					["icon"] = true,
 					["triggers"] = {
 						{
 							["trigger"] = {
@@ -41,8 +51,8 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["use_unit"] = true,
-								["unit"] = "target",
 								["subeventPrefix"] = "SPELL",
+								["unit"] = "target",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -63,26 +73,26 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["sparkOffsetX"] = 0,
-					["parent"] = "[Crok] Unit Cast Bars",
+					["version"] = 3,
 					["barColor"] = {
 						1, -- [1]
 						0.6235294342041, -- [2]
@@ -90,8 +100,9 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["desaturate"] = false,
-					["gradientOrientation"] = "HORIZONTAL",
-					["uid"] = "9b1n60Oh7Al",
+					["height"] = 25,
+					["config"] = {
+					},
 					["sparkOffsetY"] = 0,
 					["subRegions"] = {
 						{
@@ -102,17 +113,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -131,7 +142,7 @@ CrokUI:LoadData({
 							["text_justify"] = "LEFT",
 							["rotateText"] = "NONE",
 							["text_text_format_n_format"] = "string",
-							["text_text_format_n_pad_mode"] = "left",
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -141,16 +152,16 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "SFUIDisplayCondensed-Semibold",
-							["text_text_format_n_pad_max"] = 8,
-							["text_anchorYOffset"] = 1,
-							["text_visible"] = true,
-							["text_wordWrap"] = "Elide",
-							["text_fontType"] = "OUTLINE",
-							["text_text_format_n_abbreviate_max"] = 25,
-							["text_shadowYOffset"] = 0,
-							["anchor_point"] = "INNER_LEFT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
+							["text_anchorYOffset"] = 1,
+							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "Elide",
+							["text_visible"] = true,
+							["text_shadowYOffset"] = 0,
+							["text_text_format_n_abbreviate_max"] = 25,
+							["anchor_point"] = "INNER_LEFT",
+							["text_text_format_n_pad_max"] = 8,
+							["text_text_format_n_pad_mode"] = "left",
 							["text_text_format_n_abbreviate"] = true,
 						}, -- [4]
 						{
@@ -165,11 +176,11 @@ CrokUI:LoadData({
 							["text_selfPoint"] = "RIGHT",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_text_format_p_time_mod_rate"] = true,
+							["text_text_format_p_time_precision"] = 1,
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_time_legacy_floor"] = true,
 							["text_text_format_n_format"] = "none",
 							["type"] = "subtext",
@@ -181,23 +192,23 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "SFUIDisplayCondensed-Semibold",
-							["text_text_format_p_time_format"] = 0,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
 							["text_anchorYOffset"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_visible"] = true,
+							["text_text_format_p_time_format"] = 0,
 							["anchor_point"] = "INNER_RIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_mod_rate"] = true,
 						}, -- [5]
 					},
-					["height"] = 25,
+					["gradientOrientation"] = "HORIZONTAL",
 					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -209,46 +220,45 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
+					["selfPoint"] = "TOP",
+					["source"] = "import",
+					["toolTipArea"] = "ICON",
+					["anchorFrameType"] = "SELECTFRAME",
+					["alpha"] = 1,
+					["internalVersion"] = 90,
+					["anchorFrameFrame"] = "ElvUF_Target",
+					["regionType"] = "aurabar",
+					["id"] = "[ElvUI] Cast Bar - Target",
+					["anchorFrameParent"] = true,
+					["icon_side"] = "LEFT",
+					["semver"] = "1.0.2",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["sparkHeight"] = 30,
+					["texture"] = "Flatt",
+					["preferToUpdate"] = false,
+					["zoom"] = 0.3,
+					["spark"] = false,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
+					["useAdjustededMin"] = false,
+					["frameStrata"] = 1,
+					["width"] = 270,
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["source"] = "import",
-					["toolTipArea"] = "ICON",
-					["width"] = 270,
-					["frameStrata"] = 1,
-					["anchorFrameFrame"] = "ElvUF_Target",
-					["useAdjustededMin"] = false,
-					["regionType"] = "aurabar",
-					["sparkHidden"] = "NEVER",
-					["sparkHeight"] = 30,
-					["icon_side"] = "LEFT",
-					["spark"] = false,
-					["zoom"] = 0.3,
-					["anchorFrameParent"] = true,
-					["texture"] = "Flatt",
-					["preferToUpdate"] = false,
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "[ElvUI] Cast Bar - Target",
-					["internalVersion"] = 90,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["selfPoint"] = "TOP",
-					["config"] = {
-					},
+					["uid"] = "9b1n60Oh7Al",
 					["inverse"] = false,
-					["version"] = 3,
+					["parent"] = "[Crok] Unit Cast Bars",
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
@@ -270,21 +280,10 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-							["custom"] = "local region = WeakAuras.GetRegion(aura_env.id)\n\nlocal function OnInit()\n    local frame = _G['ElvUF_Target']\n    if not frame then return end\n    local width = frame:GetWidth()\n    region:SetRegionWidth(width)\nend\n\nWeakAuras.timer:ScheduleRepeatingTimer(OnInit, 0.1)",
-							["do_custom"] = true,
-						},
-						["finish"] = {
-						},
+					["authorOptions"] = {
 					},
 				},
 				["[Crok] Unit Cast Bars"] = {
@@ -310,15 +309,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -327,7 +326,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -336,20 +335,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -359,7 +358,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -371,7 +370,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -392,21 +391,21 @@ CrokUI:LoadData({
 					["semver"] = "1.0.2",
 					["tocversion"] = 30300,
 					["id"] = "[Crok] Unit Cast Bars",
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 					["alpha"] = 1,
 					["anchorFrameType"] = "SCREEN",
-					["borderInset"] = 1,
 					["config"] = {
 					},
+					["borderInset"] = 1,
 					["uid"] = "FdX73SprYaD",
-					["selfPoint"] = "CENTER",
 					["frameStrata"] = 1,
+					["selfPoint"] = "CENTER",
 					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 					},
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 				},
 				["[ElvUI] Cast Bar - Focus"] = {
 					["sparkWidth"] = 10,
@@ -418,9 +417,21 @@ CrokUI:LoadData({
 					["adjustedMin"] = "",
 					["yOffset"] = 1,
 					["anchorPoint"] = "BOTTOM",
-					["xOffset"] = 0,
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["actions"] = {
+						["start"] = {
+						},
+						["finish"] = {
+						},
+						["init"] = {
+							["custom"] = "local region = WeakAuras.GetRegion(aura_env.id)\n\nlocal function OnInit()\n    local frame = _G['ElvUF_Focus']\n    if not frame then return end\n    local width = frame:GetWidth()\n    region:SetRegionWidth(width)\nend\n\nWeakAuras.timer:ScheduleRepeatingTimer(OnInit, 0.1)\n\n\n",
+							["do_custom"] = true,
+						},
+					},
+					["barColor2"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
 					},
 					["sparkRotation"] = 0,
 					["sparkRotationMode"] = "AUTO",
@@ -442,8 +453,8 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["use_unit"] = true,
-								["unit"] = "focus",
 								["subeventPrefix"] = "SPELL",
+								["unit"] = "focus",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -464,20 +475,20 @@ CrokUI:LoadData({
 					},
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -491,8 +502,8 @@ CrokUI:LoadData({
 						1, -- [4]
 					},
 					["desaturate"] = false,
-					["parent"] = "[Crok] Unit Cast Bars",
-					["gradientOrientation"] = "HORIZONTAL",
+					["sparkOffsetX"] = 0,
+					["height"] = 25,
 					["version"] = 3,
 					["subRegions"] = {
 						{
@@ -503,17 +514,17 @@ CrokUI:LoadData({
 						}, -- [2]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
-							["border_visible"] = true,
+							["border_size"] = 1,
+							["anchor_area"] = "bar",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["anchor_area"] = "bar",
+							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -532,7 +543,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["text_text_format_n_format"] = "string",
-							["text_text_format_n_pad_mode"] = "left",
+							["anchorXOffset"] = 0,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 2,
 							["text_color"] = {
@@ -542,16 +553,16 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "SFUIDisplayCondensed-Semibold",
-							["text_text_format_n_pad_max"] = 8,
-							["text_anchorYOffset"] = 1,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
-							["text_fontType"] = "OUTLINE",
-							["text_text_format_n_abbreviate_max"] = 30,
-							["text_shadowYOffset"] = 0,
-							["anchor_point"] = "INNER_LEFT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
+							["text_anchorYOffset"] = 1,
+							["text_fontType"] = "OUTLINE",
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
+							["text_shadowYOffset"] = 0,
+							["text_text_format_n_abbreviate_max"] = 30,
+							["anchor_point"] = "INNER_LEFT",
+							["text_text_format_n_pad_max"] = 8,
+							["text_text_format_n_pad_mode"] = "left",
 							["text_text_format_n_abbreviate"] = true,
 						}, -- [4]
 						{
@@ -566,11 +577,11 @@ CrokUI:LoadData({
 							["text_selfPoint"] = "RIGHT",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_text_format_p_time_mod_rate"] = true,
+							["text_text_format_p_time_precision"] = 1,
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_text_format_p_time_legacy_floor"] = true,
 							["text_text_format_n_format"] = "none",
 							["type"] = "subtext",
@@ -582,23 +593,23 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "SFUIDisplayCondensed-Semibold",
-							["text_text_format_p_time_format"] = 0,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
 							["text_anchorYOffset"] = 1,
+							["text_shadowYOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_visible"] = true,
+							["text_text_format_p_time_format"] = 0,
 							["anchor_point"] = "INNER_RIGHT",
 							["text_fontSize"] = 13,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_mod_rate"] = true,
 						}, -- [5]
 					},
-					["height"] = 25,
+					["gradientOrientation"] = "HORIZONTAL",
 					["textureSource"] = "LSM",
 					["load"] = {
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -610,46 +621,46 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
 					},
 					["sparkBlendMode"] = "ADD",
 					["useAdjustededMax"] = false,
-					["uid"] = "3KwWAL19iQQ",
+					["config"] = {
+					},
 					["source"] = "import",
 					["toolTipArea"] = "ICON",
+					["sparkOffsetY"] = 0,
+					["anchorFrameType"] = "SELECTFRAME",
+					["alpha"] = 1,
 					["anchorFrameFrame"] = "ElvUF_Focus",
-					["width"] = 240,
-					["frameStrata"] = 1,
-					["useAdjustededMin"] = false,
 					["regionType"] = "aurabar",
+					["internalVersion"] = 90,
+					["id"] = "[ElvUI] Cast Bar - Focus",
+					["icon_side"] = "LEFT",
+					["preferToUpdate"] = false,
+					["semver"] = "1.0.2",
+					["sparkHeight"] = 30,
+					["texture"] = "Flatt",
+					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
+					["zoom"] = 0.3,
+					["spark"] = false,
+					["tocversion"] = 30300,
+					["sparkHidden"] = "NEVER",
 					["sparkColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
-					["sparkHidden"] = "NEVER",
-					["icon_side"] = "LEFT",
-					["preferToUpdate"] = false,
-					["spark"] = false,
-					["sparkHeight"] = 30,
-					["texture"] = "Flatt",
-					["zoom"] = 0.3,
-					["sparkTexture"] = "Interface\\CastingBar\\UI-CastingBar-Spark",
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "[ElvUI] Cast Bar - Focus",
-					["internalVersion"] = 90,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SELECTFRAME",
-					["sparkOffsetY"] = 0,
-					["config"] = {
-					},
+					["frameStrata"] = 1,
+					["width"] = 240,
+					["useAdjustededMin"] = false,
+					["uid"] = "3KwWAL19iQQ",
 					["inverse"] = false,
-					["sparkOffsetX"] = 0,
+					["parent"] = "[Crok] Unit Cast Bars",
 					["orientation"] = "HORIZONTAL",
 					["conditions"] = {
 						{
@@ -671,24 +682,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["barColor2"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["actions"] = {
-						["start"] = {
-						},
-						["init"] = {
-							["custom"] = "local region = WeakAuras.GetRegion(aura_env.id)\n\nlocal function OnInit()\n    local frame = _G['ElvUF_Focus']\n    if not frame then return end\n    local width = frame:GetWidth()\n    region:SetRegionWidth(width)\nend\n\nWeakAuras.timer:ScheduleRepeatingTimer(OnInit, 0.1)\n\n\n",
-							["do_custom"] = true,
-						},
-						["finish"] = {
-						},
-					},
+					["xOffset"] = 0,
 				},
 			},
+			["name"] = "Unit Cast Bars",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

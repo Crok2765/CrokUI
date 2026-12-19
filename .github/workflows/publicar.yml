@@ -1,5 +1,6 @@
-# Cada vez que cambia la carpeta CrokUI, publica CrokUI.zip como ultima version.
-# Enlace fijo para los jugadores:
+# Cada vez que cambia la carpeta CrokUI publica una version nueva (v1, v2, v3...)
+# con CrokUI.zip y la lista de perfiles/auras nuevos, actualizados y quitados.
+# Enlace fijo para los jugadores (siempre la ultima):
 #   https://github.com/Crok2765/CrokUI/releases/latest/download/CrokUI.zip
 name: Publicar CrokUI
 
@@ -14,33 +15,76 @@ permissions:
 
 concurrency:
   group: publicar
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
-  zip:
+  publicar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Crear CrokUI.zip
+        run: zip -rq CrokUI.zip CrokUI -x '*.log'
+
+      - name: Version y lista de cambios
         run: |
-          zip -rq CrokUI.zip CrokUI -x '*.log'
-          echo "PERFILES=$(find CrokUI/Datos/Perfiles -name '*.lua' | wc -l)" >> "$GITHUB_ENV"
-          echo "AURAS=$(find CrokUI/Datos/WeakAuras -name '*.lua' | wc -l)" >> "$GITHUB_ENV"
-          echo "FECHA=$(TZ=America/Mexico_City date '+%Y-%m-%d %H:%M')" >> "$GITHUB_ENV"
+          git fetch --tags --force
+          PREV=$(git tag -l 'v*' --sort=-v:refname | head -n1)
+          N=$(git tag -l 'v*' | wc -l)
+          VERSION="v$((N + 1))"
+          if [ -n "$PREV" ]; then
+            DIFF=$(git -c core.quotepath=false diff --no-renames --name-status "$PREV" HEAD -- CrokUI/Datos)
+          else
+            DIFF=$(git -c core.quotepath=false ls-files CrokUI/Datos | sed 's/^/A\t/')
+          fi
+
+          lista() {
+            printf '%s\n' "$DIFF" | awk -F'\t' -v s="$1" '$1==s && $2 ~ /^CrokUI\/Datos\/(Perfiles|WeakAuras)\/.*\.lua$/ {print $2}' |
+            while IFS= read -r p; do
+              p=${p#CrokUI/Datos/}; p=${p%.lua}
+              case "$p" in
+                Perfiles/*) t="Perfil"; p=${p#Perfiles/} ;;
+                *)          t="Aura";   p=${p#WeakAuras/}; p=${p#Opcionales/} ;;
+              esac
+              echo "- $t ${p%/*}: **${p##*/}**"
+            done
+          }
+
+          PERFILES=$(find CrokUI/Datos/Perfiles -name '*.lua' | wc -l)
+          AURAS=$(find CrokUI/Datos/WeakAuras -name '*.lua' | wc -l)
+          FECHA=$(TZ=America/Mexico_City date '+%Y-%m-%d %H:%M')
+          TOTAL=0
+          {
+            echo "**$FECHA** - En total: $PERFILES perfiles y $AURAS WeakAuras."
+            echo
+            for s in A M D; do
+              L=$(lista "$s")
+              n=$(printf '%s' "$L" | grep -c '^- ' || true)
+              if [ "$n" -gt 0 ]; then
+                case $s in A) h="Nuevos" ;; M) h="Actualizados" ;; D) h="Quitados" ;; esac
+                echo "### $h ($n)"
+                echo "$L"
+                echo
+                TOTAL=$((TOTAL + n))
+              fi
+            done
+            if [ "$TOTAL" -eq 0 ]; then echo "Cambios internos del addon (sin perfiles ni auras nuevos)."; echo; fi
+            echo "---"
+            echo "Descarga **CrokUI.zip**, descomprimelo en \`World of Warcraft\\Interface\\AddOns\` (reemplaza la carpeta CrokUI) y escribe \`/crok\` en el juego."
+          } > notas.md
+          cat notas.md
+          echo "VERSION=$VERSION" >> "$GITHUB_ENV"
+          echo "TITULO=CrokUI $VERSION - $FECHA ($TOTAL cambios)" >> "$GITHUB_ENV"
 
       - name: Publicar version
         env:
           GH_TOKEN: ${{ github.token }}
-          CAMBIOS: ${{ github.event.head_commit.message }}
         run: |
-          gh release delete ultima --yes --cleanup-tag || true
-          gh release create ultima CrokUI.zip \
+          gh release delete ultima --yes --cleanup-tag 2>/dev/null || true
+          gh release create "$VERSION" CrokUI.zip \
             --target "${{ github.sha }}" \
             --latest \
-            --title "CrokUI $FECHA" \
-            --notes "Perfiles: $PERFILES - WeakAuras: $AURAS
-
-          Descomprime CrokUI.zip en World of Warcraft\Interface\AddOns (reemplaza la carpeta CrokUI) y entra al juego. Escribe /crok para abrir el instalador.
-
-          Cambios: $CAMBIOS"
+            --title "$TITULO" \
+            --notes-file notas.md

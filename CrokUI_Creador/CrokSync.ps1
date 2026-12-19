@@ -9,6 +9,7 @@
 param([switch]$Vigilar)
 
 $ErrorActionPreference = 'Continue'
+try { [Console]::OutputEncoding = New-Object System.Text.UTF8Encoding $false } catch {}
 $REPO_URL = 'https://github.com/Crok2765/CrokUI.git'
 $BRANCH   = 'main'
 $GIT_NAME = 'Crok2765'
@@ -19,6 +20,9 @@ $addons = Split-Path -Parent $here                                # ...\Interfac
 $wow    = (Resolve-Path (Join-Path $addons '..\..')).Path         # carpeta del juego
 $clone  = Join-Path (Split-Path -Parent $wow) 'CrokUI-GitHub'     # copia local del repositorio
 $accounts = Join-Path $wow 'WTF\Account'
+
+# prioridad baja: que el juego no note nada (los procesos hijos la heredan)
+try { (Get-Process -Id $PID).PriorityClass = 'BelowNormal' } catch {}
 
 function Say($text, $color = 'Gray') { Write-Host ("[" + (Get-Date -Format 'HH:mm:ss') + "] " + $text) -ForegroundColor $color }
 
@@ -103,21 +107,55 @@ function Sync {
     & $git -C $clone diff --cached --quiet
     if ($LASTEXITCODE -eq 0) { Say 'Sin cambios: GitHub ya esta al dia.' Green; return }
 
-    $status = & $git -C $clone diff --cached --name-status
-    $a = @($status | Where-Object { $_ -match '^A' }).Count
-    $m = @($status | Where-Object { $_ -match '^M' }).Count
-    $d = @($status | Where-Object { $_ -match '^D' }).Count
-    $status | Where-Object { $_ -match 'Datos/(Perfiles|WeakAuras)/' } | ForEach-Object {
-        $color = 'Yellow'; if ($_ -match '^A') { $color = 'Green' } elseif ($_ -match '^D') { $color = 'DarkYellow' }
-        Write-Host ('    ' + $_) -ForegroundColor $color
+    $status = & $git -C $clone -c core.quotepath=false diff --cached --name-status --no-renames
+    $grp = @{ 'A' = @(); 'M' = @(); 'D' = @() }
+    $otros = 0
+    foreach ($l in $status) {
+        $parts = $l -split "`t"
+        if ($parts.Count -lt 2) { continue }
+        $st = $parts[0].Substring(0, 1); $p = $parts[1]
+        if ($p -match '^CrokUI/Datos/(Perfiles|WeakAuras)/(.+)\.lua$') {
+            $tipo = 'Aura'; if ($matches[1] -eq 'Perfiles') { $tipo = 'Perfil' }
+            $rest = $matches[2] -replace '^Opcionales/', ''
+            $i = $rest.LastIndexOf('/')
+            $label = "$tipo " + $rest.Substring(0, $i) + ': ' + $rest.Substring($i + 1)
+            if ($grp.ContainsKey($st)) { $grp[$st] += $label }
+        } else { $otros++ }
     }
+    $a = $grp['A'].Count; $m = $grp['M'].Count; $d = $grp['D'].Count
+    $fecha = Get-Date -Format 'yyyy-MM-dd HH:mm'
 
-    $msg = "CrokUI: $a nuevos, $m cambiados, $d borrados (" + (Get-Date -Format 'yyyy-MM-dd HH:mm') + ")"
-    if (-not (G commit -q -m $msg)) { Say 'No se pudo crear el commit.' Red; return }
+    $body = New-Object System.Text.StringBuilder
+    foreach ($k in @(@('A', 'Nuevos', 'Green'), @('M', 'Actualizados', 'Yellow'), @('D', 'Quitados', 'DarkYellow'))) {
+        $lst = $grp[$k[0]]
+        if ($lst.Count -eq 0) { continue }
+        Write-Host ("  " + $k[1] + " (" + $lst.Count + "):") -ForegroundColor $k[2]
+        [void]$body.AppendLine("**" + $k[1] + " (" + $lst.Count + ")**")
+        foreach ($x in ($lst | Sort-Object)) {
+            Write-Host ("    " + $x) -ForegroundColor $k[2]
+            [void]$body.AppendLine("- $x")
+        }
+        [void]$body.AppendLine('')
+    }
+    if ($otros -gt 0) { [void]$body.AppendLine("Otros archivos del addon cambiados: $otros"); Say "Otros archivos cambiados: $otros" Gray }
+
+    # CHANGELOG.md: historial completo en el repositorio (lo mas nuevo arriba)
+    $utf8 = New-Object System.Text.UTF8Encoding $false
+    $clPath = Join-Path $clone 'CHANGELOG.md'
+    $prev = ''
+    if (Test-Path $clPath) { $prev = ([System.IO.File]::ReadAllText($clPath, $utf8) -replace '^# Historial de CrokUI\s*', '') }
+    $entry = "## $fecha`r`n`r`n" + $body.ToString()
+    [System.IO.File]::WriteAllText($clPath, "# Historial de CrokUI`r`n`r`n" + $entry + "`r`n" + $prev, $utf8)
+    G add CHANGELOG.md | Out-Null
+
+    $msg = "CrokUI: $a nuevos, $m actualizados, $d quitados ($fecha)"
+    $msgFile = Join-Path $clone '.git\CROKSYNC_MSG'
+    [System.IO.File]::WriteAllText($msgFile, $msg + "`n`n" + ($body.ToString() -replace "`r", ''), $utf8)
+    if (-not (G commit -q -F $msgFile)) { Say 'No se pudo crear el commit.' Red; return }
     Say 'Subiendo a GitHub...' Cyan
     if (G push -u origin $BRANCH) {
         Say "Subido: $msg" Green
-        Say 'En 1-2 minutos estara el zip nuevo en https://github.com/Crok2765/CrokUI/releases/latest' Gray
+        Say 'En 1-2 minutos estara la version nueva con su lista de cambios en https://github.com/Crok2765/CrokUI/releases' Gray
     } else {
         Say 'No se pudo subir (push). Se reintentara en la proxima sincronizacion.' Red
     }
@@ -148,7 +186,8 @@ if ($Vigilar) {
             do { $prev = $now; Start-Sleep -Seconds 3; $now = Newest-SV } while ($now -ne $prev)
             $last = $now
             Write-Host ''
-            Say 'El Creador ha guardado cambios.' Cyan
+            Say 'El Creador ha guardado cambios. Esperando a que termine la pantalla de carga...' Cyan
+            Start-Sleep -Seconds 15
             Sync
             Say 'Vigilando...' DarkGray
         }

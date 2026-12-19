@@ -74,9 +74,29 @@ foreach ($line in $lines) {
     }
 }
 
-if ($files.Count -eq 0 -and $borrados.Count -eq 0) {
-    Write-Host 'El archivo no tiene datos capturados. No se ha tocado nada.' -ForegroundColor Red
-    exit 1
+# ---------------------------------------------------------------------------
+# Planificar: que hay que borrar y que hay que escribir (solo lo que cambia)
+# ---------------------------------------------------------------------------
+$toDelete = @()
+foreach ($rel in $borrados.Keys) {
+    if ($rel -notmatch '^(Perfiles|WeakAuras)/') { continue }
+    if ($files.ContainsKey($rel)) { continue }
+    $full = Join-Path $data ($rel -replace '/', '\')
+    if (Test-Path -LiteralPath $full) { $toDelete += $rel }
+}
+$toWrite = @()
+foreach ($rel in ($files.Keys | Sort-Object)) {
+    if ($rel -notmatch '^(Perfiles|WeakAuras)/') { continue }
+    $full = Join-Path $data ($rel -replace '/', '\')
+    if (Test-Path -LiteralPath $full) {
+        if ([System.IO.File]::ReadAllText($full, $utf8) -eq $files[$rel]) { continue }
+    }
+    $toWrite += $rel
+}
+
+if ($toDelete.Count -eq 0 -and $toWrite.Count -eq 0) {
+    Write-Host 'Nada pendiente: CrokUI\Datos ya esta al dia. No se ha tocado nada.' -ForegroundColor Green
+    exit 0
 }
 
 # ---------------------------------------------------------------------------
@@ -95,46 +115,27 @@ Get-ChildItem -Path $respaldos -Directory | Sort-Object Name -Descending |
     Select-Object -Skip $MAX_RESPALDOS | Remove-Item -Recurse -Force
 
 # ---------------------------------------------------------------------------
-# 1) Quitar solo lo que borraste a proposito (y que no se ha vuelto a capturar)
+# Aplicar
 # ---------------------------------------------------------------------------
-$nBorrados = 0
-foreach ($rel in $borrados.Keys) {
-    if ($rel -notmatch '^(Perfiles|WeakAuras)/') { continue }
-    if ($files.ContainsKey($rel)) { continue }
-    $full = Join-Path $data ($rel -replace '/', '\')
-    if (Test-Path -LiteralPath $full) {
-        Remove-Item -LiteralPath $full -Force
-        $nBorrados++
-        Write-Host ("  - " + ($rel -replace '/', '\')) -ForegroundColor DarkYellow
-    }
+$nNuevos = 0; $nActualizados = 0; $nBorrados = 0
+foreach ($rel in $toDelete) {
+    Remove-Item -LiteralPath (Join-Path $data ($rel -replace '/', '\')) -Force
+    $nBorrados++
+    Write-Host ("  - " + ($rel -replace '/', '\')) -ForegroundColor DarkYellow
 }
-
-# ---------------------------------------------------------------------------
-# 2) Anadir / actualizar (lo que ya existe y no esta en el SavedVariables se queda)
-# ---------------------------------------------------------------------------
-$nNuevos = 0; $nActualizados = 0; $nIguales = 0
-foreach ($rel in ($files.Keys | Sort-Object)) {
-    if ($rel -notmatch '^(Perfiles|WeakAuras)/') { continue }
+foreach ($rel in $toWrite) {
     $winRel = $rel -replace '/', '\'
     $full = Join-Path $data $winRel
     $dir = Split-Path -Parent $full
     if (-not (Test-Path -LiteralPath $dir)) { New-Item -ItemType Directory -Path $dir | Out-Null }
-
-    if (Test-Path -LiteralPath $full) {
-        $old = [System.IO.File]::ReadAllText($full, $utf8)
-        if ($old -eq $files[$rel]) { $nIguales++; continue }
-        [System.IO.File]::WriteAllText($full, $files[$rel], $utf8)
-        $nActualizados++
-        Write-Host ("  * " + $winRel) -ForegroundColor Yellow
-    } else {
-        [System.IO.File]::WriteAllText($full, $files[$rel], $utf8)
-        $nNuevos++
-        Write-Host ("  + " + $winRel) -ForegroundColor Green
-    }
+    $existed = Test-Path -LiteralPath $full
+    [System.IO.File]::WriteAllText($full, $files[$rel], $utf8)
+    if ($existed) { $nActualizados++; Write-Host ("  * " + $winRel) -ForegroundColor Yellow }
+    else          { $nNuevos++;       Write-Host ("  + " + $winRel) -ForegroundColor Green }
 }
 
 # ---------------------------------------------------------------------------
-# 3) Datos.xml con TODO lo que hay en disco (nuevo + antiguo)
+# Datos.xml con TODO lo que hay en disco (solo se reescribe si cambia)
 # ---------------------------------------------------------------------------
 $all = @()
 foreach ($dir in @('Perfiles', 'WeakAuras')) {
@@ -153,10 +154,16 @@ foreach ($winRel in ($all | Sort-Object)) {
     if ($winRel -like 'Perfiles\*') { $nPerfiles++ } else { $nAuras++ }
 }
 [void]$xml.AppendLine('</Ui>')
-[System.IO.File]::WriteAllText((Join-Path $data 'Datos.xml'), $xml.ToString(), $utf8)
+$xmlPath = Join-Path $data 'Datos.xml'
+$xmlNew = $xml.ToString()
+$xmlOld = ''
+if (Test-Path $xmlPath) { $xmlOld = [System.IO.File]::ReadAllText($xmlPath, $utf8) }
+if ($xmlOld -ne $xmlNew) {
+    [System.IO.File]::WriteAllText($xmlPath, $xmlNew, $utf8)
+    Write-Host 'Datos.xml actualizado: hay archivos nuevos, cierra y abre el juego para verlos (/reload no basta).' -ForegroundColor Yellow
+}
 
 Write-Host ''
-Write-Host ("Nuevos: $nNuevos   Actualizados: $nActualizados   Sin cambios: $nIguales   Borrados: $nBorrados") -ForegroundColor Cyan
+Write-Host ("Nuevos: $nNuevos   Actualizados: $nActualizados   Borrados: $nBorrados") -ForegroundColor Cyan
 Write-Host "Listo: CrokUI\Datos tiene $nPerfiles perfiles y $nAuras auras en total." -ForegroundColor Green
 Write-Host 'Si algo sale mal, copia de vuelta la carpeta de Respaldos.'
-Write-Host 'Ya puedes abrir el juego (cierralo y abrelo si hay archivos nuevos) o repartir la carpeta CrokUI.'

@@ -4,15 +4,14 @@ CrokUI:LoadData({
 		["cat"] = "opt_general",
 		["entry"] = {
 			["root"] = "[Crok] Autoswapper DMC [Clickable]",
-			["name"] = "Autoswapper DMC Clickable",
 			["displays"] = {
 				["[Crok] Autoswapper DMC [Clickable]"] = {
 					["iconSource"] = 0,
 					["wagoID"] = "R8s_wSIdp",
 					["authorOptions"] = {
 						{
-							["text"] = "|cffa8a8a8Enable slots and write name of T7 item that's gonna be swapped on that place|r\n\n",
 							["fontSize"] = "medium",
+							["text"] = "|cffa8a8a8Enable slots and write name of T7 item that's gonna be swapped on that place|r\n\n",
 							["type"] = "description",
 							["width"] = 2,
 						}, -- [1]
@@ -22,9 +21,9 @@ CrokUI:LoadData({
 							["multiline"] = false,
 							["default"] = "",
 							["width"] = 2,
-							["key"] = "dmc",
-							["length"] = 10,
 							["name"] = "Darkmoon Card",
+							["length"] = 10,
+							["key"] = "dmc",
 							["useLength"] = false,
 						}, -- [2]
 						{
@@ -33,9 +32,9 @@ CrokUI:LoadData({
 							["multiline"] = false,
 							["default"] = "",
 							["width"] = 2,
-							["key"] = "maintrinket",
-							["length"] = 10,
 							["name"] = "Main Trinket to Swap",
+							["length"] = 10,
+							["key"] = "maintrinket",
 							["useLength"] = false,
 						}, -- [3]
 					},
@@ -50,12 +49,12 @@ CrokUI:LoadData({
 							["custom"] = "local button = aura_env.GetButtonFrame()\nlocal EquipDMC = aura_env.EquipDMC\n\nbutton:SetAllPoints(aura_env.region)\nbutton:Show()\nbutton:RegisterForClicks(\"LeftButtonUp\")\n\nbutton:SetScript(\"OnClick\", function(s, b)\n        EquipDMC() \nend)",
 							["do_custom"] = true,
 						},
-						["init"] = {
-							["custom"] = "local cfg = aura_env.config\n\naura_env.GetButtonFrame = function()\n    local frameName = aura_env.id\n    local frame = _G[frameName]\n    if not frame then\n        frame = CreateFrame(\"Button\", frameName)\n        _G[frameName] = frame\n    end\n    return frame\nend\n\nlocal GetSlotItemInfo = function(equipmentSlot)\n    \n    local itemLink = GetInventoryItemLink(\"player\", equipmentSlot)\n    \n    if itemLink then\n        local itemString = select(3, strfind(itemLink, \"|H(.+)|h\"))\n        local _, itemId, enchantId, metaGem = strsplit(\":\", itemString)\n        return GetItemInfo(itemId)\n    end\n    \nend\n\naura_env.EquipDMC = function()\n    local swapItem = cfg.maintrinket\n    local name = cfg.dmc\n    \n    if name then\n        EquipItemByName(name, GetSlotItemInfo(13) == swapItem and 13 or 14)\n    end\nend\n\naura_env.EquipMainTrinket = function()\n    local swapItem = cfg.dmc\n    local name = cfg.maintrinket\n    \n    if name then\n        EquipItemByName(name, GetSlotItemInfo(13) == swapItem and 13 or 14)\n    end\nend",
-							["do_custom"] = true,
-						},
 						["finish"] = {
 							["custom"] = "local button = aura_env.GetButtonFrame()\n\nif button then\n    button:Hide()\n    button:ClearAllPoints()\nend",
+							["do_custom"] = true,
+						},
+						["init"] = {
+							["custom"] = "local cfg = aura_env.config\n\naura_env.GetButtonFrame = function()\n    local frameName = aura_env.id\n    local frame = _G[frameName]\n    if not frame then\n        frame = CreateFrame(\"Button\", frameName)\n        _G[frameName] = frame\n    end\n    return frame\nend\n\nlocal GetSlotItemInfo = function(equipmentSlot)\n    \n    local itemLink = GetInventoryItemLink(\"player\", equipmentSlot)\n    \n    if itemLink then\n        local itemString = select(3, strfind(itemLink, \"|H(.+)|h\"))\n        local _, itemId, enchantId, metaGem = strsplit(\":\", itemString)\n        return GetItemInfo(itemId)\n    end\n    \nend\n\naura_env.EquipDMC = function()\n    local swapItem = cfg.maintrinket\n    local name = cfg.dmc\n    \n    if name then\n        EquipItemByName(name, GetSlotItemInfo(13) == swapItem and 13 or 14)\n    end\nend\n\naura_env.EquipMainTrinket = function()\n    local swapItem = cfg.dmc\n    local name = cfg.maintrinket\n    \n    if name then\n        EquipItemByName(name, GetSlotItemInfo(13) == swapItem and 13 or 14)\n    end\nend",
 							["do_custom"] = true,
 						},
 					},
@@ -72,16 +71,16 @@ CrokUI:LoadData({
 								["type"] = "addons",
 								["subeventSuffix"] = "_CAST_START",
 								["event"] = "DBM Timer",
-								["use_remaining"] = true,
+								["message_operator"] = "find('%s')",
 								["message"] = "Pull",
-								["use_genericShowOn"] = true,
+								["subeventPrefix"] = "SPELL",
 								["spellIds"] = {
 								},
-								["use_itemName"] = true,
-								["use_message"] = true,
 								["unit"] = "player",
-								["subeventPrefix"] = "SPELL",
-								["message_operator"] = "find('%s')",
+								["use_message"] = true,
+								["use_itemName"] = true,
+								["use_genericShowOn"] = true,
+								["use_remaining"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -93,9 +92,9 @@ CrokUI:LoadData({
 								["event"] = "Item Equipped",
 								["unit"] = "player",
 								["use_itemName"] = true,
-								["use_inverse"] = false,
-								["type"] = "item",
 								["genericShowOn"] = "showOnCooldown",
+								["type"] = "item",
+								["use_inverse"] = false,
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -107,9 +106,9 @@ CrokUI:LoadData({
 								["auranames"] = {
 									"60234", -- [1]
 								},
-								["unit"] = "player",
-								["useName"] = true,
 								["debuffType"] = "HELPFUL",
+								["useName"] = true,
+								["unit"] = "player",
 							},
 							["untrigger"] = {
 							},
@@ -117,11 +116,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["use_unit"] = true,
+								["debuffType"] = "HELPFUL",
 								["unit"] = "player",
 								["use_inverse"] = true,
 								["event"] = "Cast",
-								["debuffType"] = "HELPFUL",
+								["use_unit"] = true,
 							},
 							["untrigger"] = {
 							},
@@ -134,20 +133,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -160,7 +159,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 3,
 							["border_color"] = {
 								1, -- [1]
 								0.25098040699959, -- [2]
@@ -169,7 +168,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 3,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -186,9 +185,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = false,
+							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								0.25098040699959, -- [2]
@@ -198,15 +197,15 @@ CrokUI:LoadData({
 							["text_font"] = "SFUIDisplayCondensed-Semibold",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = true,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_format"] = 0,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = true,
 							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_format"] = 0,
 							["anchor_point"] = "TOP",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_legacy_floor"] = false,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -223,9 +222,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = false,
+							["text_text_format_p_format"] = "timed",
 							["type"] = "subtext",
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -235,15 +234,15 @@ CrokUI:LoadData({
 							["text_font"] = "SFUIDisplayCondensed-Semibold",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_visible"] = false,
-							["text_wordWrap"] = "WordWrap",
 							["text_fontType"] = "OUTLINE",
-							["text_text_format_p_time_format"] = 0,
+							["text_wordWrap"] = "WordWrap",
+							["text_visible"] = false,
 							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_format"] = 0,
 							["anchor_point"] = "TOP",
 							["text_fontSize"] = 15,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_legacy_floor"] = false,
 						}, -- [4]
 					},
 					["height"] = 50,
@@ -256,25 +255,25 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
+						["use_class"] = true,
 						["difficulty"] = {
 						},
-						["use_class"] = true,
-						["use_combat"] = false,
-						["use_alive"] = true,
-						["talent"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							">=", -- [1]
+						},
+						["level"] = {
+							"5", -- [1]
 						},
 						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["level"] = {
-							"5", -- [1]
+						["talent"] = {
+							["multi"] = {
+							},
 						},
-						["level_operator"] = {
-							">=", -- [1]
-						},
+						["use_combat"] = false,
+						["use_alive"] = true,
 						["size"] = {
 							["multi"] = {
 								["ten"] = true,
@@ -286,41 +285,13 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["xOffset"] = -240,
-					["information"] = {
-						["forceEvents"] = true,
-						["showNilIsFalse"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["displayIcon"] = "Interface\\Icons\\INV_Inscription_TarotGreatness",
-					["useTooltip"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["url"] = "",
-					["selfPoint"] = "CENTER",
-					["uid"] = "frRXpls2b8f",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["width"] = 50,
-					["useCooldownModRate"] = true,
-					["preferToUpdate"] = false,
-					["zoom"] = 0.3,
-					["cooldownTextDisabled"] = true,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "[Crok] Autoswapper DMC [Clickable]",
-					["icon"] = true,
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["config"] = {
-						["dmc"] = "Darkmoon Card: Greatness",
-						["maintrinket"] = "Sindragosa's Flawless Fang",
-					},
-					["inverse"] = true,
-					["desc"] = "",
-					["customText"] = "",
+					["cooldown"] = false,
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -374,8 +345,8 @@ CrokUI:LoadData({
 											{
 												["trigger"] = 1,
 												["op"] = "<",
-												["variable"] = "expirationTime",
 												["value"] = "3",
+												["variable"] = "expirationTime",
 											}, -- [1]
 											{
 												["trigger"] = -2,
@@ -404,15 +375,44 @@ CrokUI:LoadData({
 							},
 						}, -- [2]
 					},
-					["cooldown"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["customText"] = "",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["desc"] = "",
+					["selfPoint"] = "CENTER",
+					["config"] = {
+						["dmc"] = "Darkmoon Card: Greatness",
+						["maintrinket"] = "Sindragosa's Flawless Fang",
 					},
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["alpha"] = 1,
+					["icon"] = true,
+					["cooldownTextDisabled"] = true,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.2",
+					["tocversion"] = 30300,
+					["id"] = "[Crok] Autoswapper DMC [Clickable]",
+					["preferToUpdate"] = false,
+					["useCooldownModRate"] = true,
+					["width"] = 50,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["uid"] = "frRXpls2b8f",
+					["inverse"] = true,
+					["url"] = "",
+					["useTooltip"] = false,
+					["displayIcon"] = "Interface\\Icons\\INV_Inscription_TarotGreatness",
+					["information"] = {
+						["forceEvents"] = true,
+						["showNilIsFalse"] = true,
+					},
+					["xOffset"] = -240,
 				},
 			},
+			["name"] = "Autoswapper DMC Clickable",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

@@ -4,7 +4,6 @@ CrokUI:LoadData({
 		["cat"] = "opt_general",
 		["entry"] = {
 			["root"] = "[Crok] Middle Texture",
-			["name"] = "Middle Texture",
 			["displays"] = {
 				["[Crok] Middle Texture"] = {
 					["outline"] = "OUTLINE",
@@ -20,9 +19,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["init"] = {
-						},
 						["finish"] = {
+						},
+						["init"] = {
 						},
 					},
 					["triggers"] = {
@@ -37,8 +36,8 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["use_unit"] = true,
-								["unit"] = "player",
 								["subeventPrefix"] = "SPELL",
+								["unit"] = "player",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -50,20 +49,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -99,43 +98,44 @@ CrokUI:LoadData({
 					["source"] = "import",
 					["shadowXOffset"] = 0,
 					["regionType"] = "text",
-					["yOffset"] = 0,
-					["xOffset"] = 0,
-					["fixedWidth"] = 200,
-					["displayText_format_p_time_precision"] = 1,
-					["url"] = "",
-					["wordWrap"] = "WordWrap",
-					["justify"] = "LEFT",
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "[Crok] Middle Texture",
-					["uid"] = "8jOM3JRug(n",
-					["frameStrata"] = 3,
-					["anchorFrameType"] = "SCREEN",
-					["selfPoint"] = "CENTER",
-					["config"] = {
-					},
-					["preferToUpdate"] = false,
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-					},
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
+					["xOffset"] = 0,
+					["conditions"] = {
+					},
+					["displayText_format_p_time_precision"] = 1,
+					["url"] = "",
+					["displayText_format_p_time_dynamic_threshold"] = 60,
+					["preferToUpdate"] = false,
+					["justify"] = "LEFT",
+					["tocversion"] = 30300,
+					["id"] = "[Crok] Middle Texture",
+					["config"] = {
+					},
+					["frameStrata"] = 3,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
+					["uid"] = "8jOM3JRug(n",
+					["semver"] = "1.0.2",
+					["wordWrap"] = "WordWrap",
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
+					["fixedWidth"] = 200,
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["yOffset"] = 0,
 				},
 			},
+			["name"] = "Middle Texture",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

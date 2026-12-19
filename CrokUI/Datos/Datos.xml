@@ -54,16 +54,7 @@
 	<Script file="WeakAuras\Raid Packs\T8 Ulduar.lua"/>
 	<Script file="WeakAuras\Raid Packs\T9 Trial of the Crusader.lua"/>
 	<Script file="WeakAuras\WotLK Anchors\UI Anchors Full HD.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Brujo.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Cazador.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Chaman.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\DK.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Druida.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Guerrero.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Mago.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Paladin.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Picaro.lua"/>
-	<Script file="WeakAuras\WotLK Classpacks\Sacerdote.lua"/>
+	<Script file="WeakAuras\WotLK Classpacks\_OhanaUI_ - C - RogueUI.lua"/>
 	<Script file="WeakAuras\WotLK Raid Extras\ICC Autoporter.lua"/>
 	<Script file="WeakAuras\WotLK Raid Extras\Pull y Break Timers.lua"/>
 </Ui>

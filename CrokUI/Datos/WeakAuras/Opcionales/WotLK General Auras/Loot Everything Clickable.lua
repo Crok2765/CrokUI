@@ -4,7 +4,6 @@ CrokUI:LoadData({
 		["cat"] = "opt_general",
 		["entry"] = {
 			["root"] = "[Crok] Loot Everything (Clickable)",
-			["name"] = "Loot Everything Clickable",
 			["displays"] = {
 				["[Crok] Loot Everything (Clickable)"] = {
 					["iconSource"] = -1,
@@ -14,8 +13,8 @@ CrokUI:LoadData({
 							["type"] = "toggle",
 							["default"] = true,
 							["key"] = "urself",
-							["useDesc"] = false,
 							["name"] = "Loot to urself",
+							["useDesc"] = false,
 							["width"] = 0.6,
 						}, -- [1]
 						{
@@ -24,10 +23,10 @@ CrokUI:LoadData({
 							["desc"] = "Works only if \"Loot to urself\" is unchecked",
 							["width"] = 1,
 							["default"] = "",
-							["key"] = "unitName",
+							["multiline"] = false,
 							["name"] = "Loot Unitname:",
 							["length"] = 12,
-							["multiline"] = false,
+							["key"] = "unitName",
 							["useLength"] = true,
 						}, -- [2]
 					},
@@ -40,11 +39,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
+						["finish"] = {
+						},
 						["init"] = {
 							["custom"] = "local aura_env = aura_env\n\naura_env.IsMasterLooter = function()\n    local method, partyMaster, raidMaster = GetLootMethod()\n    if method ~= \"master\" then\n        return false\n    end\n    if raidMaster and raidMaster > 0 then\n        return UnitIsUnit(\"player\", \"raid\" .. raidMaster)\n    end\n    return partyMaster == 0\nend\n\nif not aura_env.button then\n    aura_env.button = CreateFrame(\"Button\", nil, aura_env.region)\n    aura_env.button:SetAllPoints(aura_env.region)\n    aura_env.button:SetFrameLevel(aura_env.region:GetFrameLevel() + 1)\n    aura_env.button:RegisterForClicks(\"LeftButtonUp\")\n    aura_env.button:SetScript(\"OnClick\", function()\n            local target = aura_env.config.urself and UnitName(\"player\")\n            or aura_env.config.unitName\n            if not target or target == \"\" then\n                return\n            end\n            for candidate = 1, 40 do\n                if GetMasterLootCandidate(candidate) == target then\n                    for slot = GetNumLootItems(), 1, -1 do\n                        GiveMasterLoot(slot, candidate)\n                    end\n                    return\n                end\n            end\n    end)\nend",
 							["do_custom"] = true,
-						},
-						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -52,19 +51,19 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "custom",
 								["custom_type"] = "status",
-								["debuffType"] = "HELPFUL",
+								["custom_hide"] = "custom",
 								["event"] = "Health",
 								["unit"] = "player",
-								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["names"] = {
+								},
+								["events"] = "LOOT_OPENED, LOOT_CLOSED",
 								["custom"] = "function(event)\n  if event == \"LOOT_OPENED\" then\n    return aura_env.IsMasterLooter()\n  elseif event == \"LOOT_CLOSED\" then\n    return false\n  end\nend",
 								["spellIds"] = {
 								},
 								["check"] = "event",
-								["events"] = "LOOT_OPENED, LOOT_CLOSED",
-								["names"] = {
-								},
-								["custom_hide"] = "custom",
+								["subeventPrefix"] = "SPELL",
+								["subeventSuffix"] = "_CAST_START",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 								["custom"] = "function()\n  return true\nend",
@@ -76,20 +75,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["type"] = "none",
 							["duration_type"] = "seconds",
+							["type"] = "none",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -102,7 +101,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["type"] = "subborder",
+							["border_size"] = 1,
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -111,7 +110,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["border_size"] = 1,
+							["type"] = "subborder",
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -136,17 +135,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_format"] = "timed",
 							["text_shadowYOffset"] = 0,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["anchorXOffset"] = 0,
 							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
 							["text_text_format_p_time_format"] = 0,
 							["text_fontType"] = "OUTLINE",
 							["anchor_point"] = "TOP",
 							["text_fontSize"] = 21,
-							["anchorXOffset"] = 0,
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_text_format_p_time_precision"] = 1,
 						}, -- [3]
 					},
 					["height"] = 45,
@@ -175,54 +174,55 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["xOffset"] = 5,
-					["source"] = "import",
-					["information"] = {
-						["forceEvents"] = false,
-						["showNilIsFalse"] = false,
-					},
-					["displayIcon"] = "Interface\\Icons\\inv_misc_bag_09_black",
-					["customAnchor"] = "function()\n  return _G.ElvLootFrame or _G.LootFrame or WeakAuras.HiddenFrames\nend",
-					["preferToUpdate"] = false,
-					["anchorFrameFrame"] = "ElvLootFrame",
-					["regionType"] = "icon",
-					["selfPoint"] = "TOPLEFT",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["uid"] = "5SNDba1(vxf",
-					["useCooldownModRate"] = true,
-					["width"] = 45,
-					["anchorFrameParent"] = true,
-					["frameStrata"] = 1,
-					["zoom"] = 0.3,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "[Crok] Loot Everything (Clickable)",
-					["useAdjustededMin"] = false,
-					["alpha"] = 1,
-					["anchorFrameType"] = "CUSTOM",
-					["icon"] = true,
-					["config"] = {
-						["unitName"] = "",
-						["urself"] = true,
-					},
-					["inverse"] = false,
-					["url"] = "",
-					["desc"] = "",
-					["conditions"] = {
-					},
-					["cooldown"] = false,
 					["color"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						1, -- [4]
 					},
+					["source"] = "import",
+					["cooldown"] = false,
+					["conditions"] = {
+					},
+					["customAnchor"] = "function()\n  return _G.ElvLootFrame or _G.LootFrame or WeakAuras.HiddenFrames\nend",
+					["desc"] = "",
+					["anchorFrameFrame"] = "ElvLootFrame",
+					["regionType"] = "icon",
+					["url"] = "",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["config"] = {
+						["unitName"] = "",
+						["urself"] = true,
+					},
+					["icon"] = true,
+					["anchorFrameType"] = "CUSTOM",
+					["anchorFrameParent"] = true,
+					["alpha"] = 1,
+					["useAdjustededMin"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.2",
+					["tocversion"] = 30300,
+					["id"] = "[Crok] Loot Everything (Clickable)",
+					["cooldownTextDisabled"] = false,
+					["useCooldownModRate"] = true,
+					["width"] = 45,
+					["frameStrata"] = 1,
+					["uid"] = "5SNDba1(vxf",
+					["inverse"] = false,
+					["selfPoint"] = "TOPLEFT",
+					["preferToUpdate"] = false,
+					["displayIcon"] = "Interface\\Icons\\inv_misc_bag_09_black",
+					["information"] = {
+						["forceEvents"] = false,
+						["showNilIsFalse"] = false,
+					},
+					["xOffset"] = 5,
 				},
 			},
+			["name"] = "Loot Everything Clickable",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

@@ -2,7 +2,7 @@
 CrokUI:LoadData({
 		["path"] = "Perfiles/DBM/CrokUI.lua",
 		["key"] = "DBM",
-		["name"] = "CrokUI",
+		["source"] = "CrokUI",
 		["kind"] = "profile",
 		["data"] = {
 			["options"] = {
@@ -19,8 +19,8 @@ CrokUI:LoadData({
 				["RangeFrameX"] = -383.0002989206237,
 				["WarningColors"] = {
 					{
-						["b"] = 0.9411764705882353,
 						["r"] = 0.4117647058823529,
+						["b"] = 0.9411764705882353,
 					}, -- [1]
 					{
 						["g"] = 0.9490196078431372,
@@ -45,24 +45,24 @@ CrokUI:LoadData({
 				["DontSendYells"] = true,
 				["HideObjectivesFrame"] = true,
 				["HideTooltips"] = true,
-				["ShowFakedRaidWarnings"] = true,
+				["AutoRespond"] = false,
 				["WarningX"] = 1.000007454209101,
-				["SettingsMessageShown"] = true,
+				["InfoFrameLocked"] = true,
 				["SpecialWarningFontSize2"] = 19,
 				["AlwaysPlayVoice"] = true,
 				["WarningFont"] = "Interface\\AddOns\\ElvUI\\Media\\Fonts\\Expressway.ttf",
-				["HideBossEmoteFrame2"] = true,
-				["CountdownVoice3"] = "Corsica",
+				["SpecialWarningY"] = -81.00004356267154,
+				["RangeFrameRadarX"] = -357.9997274084635,
 				["HPFrameY"] = 299.9999953496677,
 				["DisableStatusWhisper"] = true,
-				["RangeFrameRadarX"] = -357.9997274084635,
-				["SpecialWarningY"] = -81.00004356267154,
+				["CountdownVoice3"] = "Corsica",
+				["HideBossEmoteFrame2"] = true,
 				["HPFrameX"] = -149.9999976748339,
 				["GUIPoint"] = "LEFT",
-				["InfoFrameLocked"] = true,
+				["SettingsMessageShown"] = true,
 				["WarningPoint"] = "TOP",
-				["AutoRespond"] = false,
+				["ShowFakedRaidWarnings"] = true,
 			},
 		},
-		["source"] = "CrokUI",
+		["name"] = "CrokUI",
 })

@@ -987,11 +987,3 @@ function C:Toggle()
 	self:Create()
 	if self.frame:IsShown() then self.frame:Hide() else self:ShowMenu() end
 end
-
--- al guardar (/reload o salir) se quitan de pendientes las capturas que ya estan en Datos,
--- aunque no se haya abierto el Creador en esta sesion: el SavedVariables se queda pequeño.
-do
-	local ev = CreateFrame("Frame")
-	ev:RegisterEvent("PLAYER_LOGOUT")
-	ev:SetScript("OnEvent", function() pcall(Pending) end)
-end

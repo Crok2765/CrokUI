@@ -1,0 +1,9 @@
+## Interface: 30300
+## Title: |cff33ccffCrok|rUI |cffff9933Creador|r
+## Notes: Solo para el autor: captura los perfiles y auras en un archivo. No lo incluyas al repartir CrokUI.
+## Author: Crok
+## Version: 1.1.0
+## Dependencies: CrokUI
+## SavedVariables: CrokUI_Archivos, CrokUI_Borrados
+
+Creador.lua

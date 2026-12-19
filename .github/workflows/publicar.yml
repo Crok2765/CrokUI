@@ -1,0 +1,46 @@
+# Cada vez que cambia la carpeta CrokUI, publica CrokUI.zip como ultima version.
+# Enlace fijo para los jugadores:
+#   https://github.com/Crok2765/CrokUI/releases/latest/download/CrokUI.zip
+name: Publicar CrokUI
+
+on:
+  push:
+    branches: [main]
+    paths: ['CrokUI/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publicar
+  cancel-in-progress: true
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Crear CrokUI.zip
+        run: |
+          zip -rq CrokUI.zip CrokUI -x '*.log'
+          echo "PERFILES=$(find CrokUI/Datos/Perfiles -name '*.lua' | wc -l)" >> "$GITHUB_ENV"
+          echo "AURAS=$(find CrokUI/Datos/WeakAuras -name '*.lua' | wc -l)" >> "$GITHUB_ENV"
+          echo "FECHA=$(TZ=America/Mexico_City date '+%Y-%m-%d %H:%M')" >> "$GITHUB_ENV"
+
+      - name: Publicar version
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CAMBIOS: ${{ github.event.head_commit.message }}
+        run: |
+          gh release delete ultima --yes --cleanup-tag || true
+          gh release create ultima CrokUI.zip \
+            --target "${{ github.sha }}" \
+            --latest \
+            --title "CrokUI $FECHA" \
+            --notes "Perfiles: $PERFILES - WeakAuras: $AURAS
+
+          Descomprime CrokUI.zip en World of Warcraft\Interface\AddOns (reemplaza la carpeta CrokUI) y entra al juego. Escribe /crok para abrir el instalador.
+
+          Cambios: $CAMBIOS"

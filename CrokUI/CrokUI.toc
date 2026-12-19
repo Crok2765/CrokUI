@@ -1,0 +1,23 @@
+## Interface: 30300
+## Title: |cff33ccffCrok|rUI
+## Notes: Instalador de perfiles de Crok: ElvUI, Grid, Skada, Details, xCT+, DBM y WeakAuras por categorias.
+## Author: Crok
+## Version: 1.0.0
+## SavedVariables: CrokUIDB
+## OptionalDeps: LibStub, LibDataBroker-1.1, LibDBIcon-1.0, ElvUI, Grid, VuhDo, Skada, Details, xCT+, DBM-Core, WeakAuras
+
+Core.lua
+Serializer.lua
+Handlers.lua
+
+Iconos.lua
+Ajustes.lua
+
+Datos\MenuWeakAuras.lua
+Datos\Datos.xml
+
+UI\Widgets.lua
+UI\Notify.lua
+UI\Installer.lua
+UI\Export.lua
+UI\Minimap.lua

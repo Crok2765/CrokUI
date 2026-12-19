@@ -4,6 +4,7 @@ CrokUI:LoadData({
 		["cat"] = "general",
 		["entry"] = {
 			["root"] = "Crok Target Raid Debuffs",
+			["name"] = "Target Raid Debuffs",
 			["displays"] = {
 				["TDebuff: Spell Crit Damage"] = {
 					["iconSource"] = -1,
@@ -19,9 +20,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -39,10 +40,10 @@ CrokUI:LoadData({
 								["useName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["unit"] = "target",
 								["combineMode"] = "showHighest",
 								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "target",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
@@ -51,11 +52,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
 								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -66,20 +67,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -92,7 +93,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -101,7 +102,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 25,
@@ -132,9 +133,7 @@ CrokUI:LoadData({
 							},
 						},
 						["use_never"] = false,
-						["level_operator"] = {
-							"==", -- [1]
-						},
+						["use_level"] = true,
 						["use_class_and_spec"] = false,
 						["spec"] = {
 							["multi"] = {
@@ -143,7 +142,9 @@ CrokUI:LoadData({
 						["level"] = {
 							"80", -- [1]
 						},
-						["use_level"] = true,
+						["level_operator"] = {
+							"==", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -151,15 +152,36 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
+					["displayIcon"] = "",
+					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["url"] = "",
+					["uid"] = "FEn50calE44",
+					["zoom"] = 0.3,
+					["width"] = 42,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "TDebuff: Spell Crit Damage",
+					["icon"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Crok Target Raid Debuffs",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -175,34 +197,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["parent"] = "Crok Target Raid Debuffs",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["url"] = "",
-					["config"] = {
-					},
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "TDebuff: Spell Crit Damage",
-					["icon"] = true,
-					["useCooldownModRate"] = true,
-					["width"] = 42,
-					["zoom"] = 0.3,
-					["uid"] = "FEn50calE44",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["preferToUpdate"] = false,
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["TDebuff: Minus Armor"] = {
 					["iconSource"] = -1,
@@ -218,9 +219,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -240,10 +241,10 @@ CrokUI:LoadData({
 								["useName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["unit"] = "target",
 								["combineMode"] = "showHighest",
 								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "target",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
@@ -252,11 +253,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
 								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -267,20 +268,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -293,7 +294,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -302,7 +303,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -321,7 +322,7 @@ CrokUI:LoadData({
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
 							["type"] = "subtext",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -329,17 +330,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 4,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 0,
 							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 4,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -357,8 +358,8 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_legacy_floor"] = false,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 2,
 							["text_color"] = {
@@ -368,17 +369,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_shadowYOffset"] = 0,
 							["text_anchorYOffset"] = -2,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
+							["text_shadowYOffset"] = 0,
 							["text_visible"] = true,
-							["text_text_format_p_format"] = "timed",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_format"] = "timed",
 							["anchor_point"] = "INNER_BOTTOMRIGHT",
 							["text_fontSize"] = 14,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_format"] = 0,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_legacy_floor"] = false,
 						}, -- [4]
 					},
 					["height"] = 25,
@@ -397,11 +398,11 @@ CrokUI:LoadData({
 								[259] = true,
 								[70] = true,
 								[72] = true,
-								[103] = true,
+								[253] = true,
 								[260] = true,
 								[104] = true,
 								[250] = true,
-								[253] = true,
+								[103] = true,
 							},
 						},
 						["talent"] = {
@@ -415,9 +416,7 @@ CrokUI:LoadData({
 						["use_never"] = false,
 						["role"] = {
 						},
-						["level_operator"] = {
-							"==", -- [1]
-						},
+						["use_level"] = true,
 						["use_class_and_spec"] = false,
 						["spec"] = {
 							["multi"] = {
@@ -426,7 +425,9 @@ CrokUI:LoadData({
 						["level"] = {
 							"80", -- [1]
 						},
-						["use_level"] = true,
+						["level_operator"] = {
+							"==", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -434,15 +435,36 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
+					["displayIcon"] = "",
+					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["url"] = "",
+					["uid"] = "kYaTvCciwr(",
+					["zoom"] = 0.3,
+					["width"] = 42,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "TDebuff: Minus Armor",
+					["icon"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Crok Target Raid Debuffs",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -458,34 +480,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["parent"] = "Crok Target Raid Debuffs",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["url"] = "",
-					["config"] = {
-					},
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "TDebuff: Minus Armor",
-					["icon"] = true,
-					["useCooldownModRate"] = true,
-					["width"] = 42,
-					["zoom"] = 0.3,
-					["uid"] = "kYaTvCciwr(",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["preferToUpdate"] = false,
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["TDebuff: 3% crit"] = {
 					["iconSource"] = -1,
@@ -501,11 +502,11 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "aura_env.mutilate = GetSpellInfo(48666)\naura_env.deadlyPoison = GetSpellInfo(57970)\n\naura_env.assassinationRogues = aura_env.assassinationRogues or {}\naura_env.duration = nil\naura_env.expirationTime = nil",
 							["do_custom"] = true,
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -521,9 +522,9 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["useName"] = true,
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "target",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
@@ -541,9 +542,9 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["useName"] = true,
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -554,18 +555,18 @@ CrokUI:LoadData({
 								["type"] = "custom",
 								["custom_type"] = "status",
 								["subeventSuffix"] = "_CAST_START",
-								["custom"] = "function(event, ...)\n  if event == \"COMBAT_LOG_EVENT_UNFILTERED\" then\n    local _, _, sourceGUID, _, _, _, _, _, _, spellName = ...\n    \n    if sourceGUID\n    and spellName == aura_env.mutilate then\n      aura_env.assassinationRogues[sourceGUID] = true\n    end\n  end\n  \n  for i = 1, 40 do\n    local name, _, _, _, _, duration, expirationTime, source =\n    UnitDebuff(\"target\", i)\n    \n    if not name then\n      break\n    end\n    \n    if name == aura_env.deadlyPoison\n    and type(source) == \"string\" then\n      local sourceGUID = UnitGUID(source)\n      \n      if sourceGUID\n      and aura_env.assassinationRogues[sourceGUID] then\n        aura_env.duration = duration\n        aura_env.expirationTime = expirationTime\n        return true\n      end\n    end\n  end\n  \n  aura_env.duration = nil\n  aura_env.expirationTime = nil\n  return false\nend",
+								["unit"] = "player",
 								["event"] = "Health",
 								["names"] = {
 								},
 								["customDuration"] = "function()\n    return aura_env.duration or 0, aura_env.expirationTime or 0\nend",
-								["events"] = "CLEU:SPELL_CAST_SUCCESS, UNIT_AURA:target, PLAYER_TARGET_CHANGED",
-								["spellIds"] = {
-								},
+								["subeventPrefix"] = "SPELL",
+								["custom"] = "function(event, ...)\n  if event == \"COMBAT_LOG_EVENT_UNFILTERED\" then\n    local _, _, sourceGUID, _, _, _, _, _, _, spellName = ...\n    \n    if sourceGUID\n    and spellName == aura_env.mutilate then\n      aura_env.assassinationRogues[sourceGUID] = true\n    end\n  end\n  \n  for i = 1, 40 do\n    local name, _, _, _, _, duration, expirationTime, source =\n    UnitDebuff(\"target\", i)\n    \n    if not name then\n      break\n    end\n    \n    if name == aura_env.deadlyPoison\n    and type(source) == \"string\" then\n      local sourceGUID = UnitGUID(source)\n      \n      if sourceGUID\n      and aura_env.assassinationRogues[sourceGUID] then\n        aura_env.duration = duration\n        aura_env.expirationTime = expirationTime\n        return true\n      end\n    end\n  end\n  \n  aura_env.duration = nil\n  aura_env.expirationTime = nil\n  return false\nend",
 								["customIcon"] = "function()\n    return [[Interface/Icons/Ability_Creature_Poison_06]]\nend",
 								["check"] = "event",
-								["subeventPrefix"] = "SPELL",
-								["unit"] = "player",
+								["spellIds"] = {
+								},
+								["events"] = "CLEU:SPELL_CAST_SUCCESS, UNIT_AURA:target, PLAYER_TARGET_CHANGED",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -585,9 +586,9 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["useName"] = true,
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -596,11 +597,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
 								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -613,20 +614,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -639,7 +640,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -648,7 +649,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 25,
@@ -665,15 +666,15 @@ CrokUI:LoadData({
 						["role"] = {
 						},
 						["use_never"] = false,
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
@@ -682,15 +683,36 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
+					["displayIcon"] = "",
+					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["url"] = "",
+					["uid"] = "rta1pmBevU8",
+					["zoom"] = 0.3,
+					["width"] = 42,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "TDebuff: 3% crit",
+					["icon"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Crok Target Raid Debuffs",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -722,34 +744,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["parent"] = "Crok Target Raid Debuffs",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["url"] = "",
-					["config"] = {
-					},
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "TDebuff: 3% crit",
-					["icon"] = true,
-					["useCooldownModRate"] = true,
-					["width"] = 42,
-					["zoom"] = 0.3,
-					["uid"] = "rta1pmBevU8",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["preferToUpdate"] = false,
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["TDebuff: Spell Hit"] = {
 					["iconSource"] = -1,
@@ -765,9 +766,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -785,10 +786,10 @@ CrokUI:LoadData({
 								["useName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["unit"] = "target",
 								["combineMode"] = "showHighest",
 								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "target",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
@@ -797,11 +798,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
 								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -812,20 +813,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -838,7 +839,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -847,30 +848,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 25,
 					["load"] = {
-						["use_level"] = true,
-						["class"] = {
+						["use_never"] = false,
+						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_never"] = false,
+						["use_level"] = true,
 						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["class"] = {
 							["multi"] = {
 							},
 						},
 						["level_operator"] = {
 							"==", -- [1]
-						},
-						["level"] = {
-							"80", -- [1]
-						},
-						["spec"] = {
-							["multi"] = {
-							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -879,15 +880,36 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
+					["displayIcon"] = "",
+					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["url"] = "",
+					["uid"] = "pNggqqNhSmy",
+					["zoom"] = 0.3,
+					["width"] = 42,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "TDebuff: Spell Hit",
+					["icon"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Crok Target Raid Debuffs",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -903,34 +925,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["parent"] = "Crok Target Raid Debuffs",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["url"] = "",
-					["config"] = {
-					},
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "TDebuff: Spell Hit",
-					["icon"] = true,
-					["useCooldownModRate"] = true,
-					["width"] = 42,
-					["zoom"] = 0.3,
-					["uid"] = "pNggqqNhSmy",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["preferToUpdate"] = false,
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["Crok Target Raid Debuffs"] = {
 					["arcLength"] = 360,
@@ -960,15 +961,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -977,7 +978,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -987,43 +988,36 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "RIGHT",
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 					["desc"] = "",
 					["rotation"] = 0,
 					["useLimit"] = false,
 					["fullCircle"] = true,
 					["subRegions"] = {
 					},
-					["gridType"] = "RD",
-					["sortHybridTable"] = {
-						["TDebuff: Spell Crit Damage"] = false,
-						["TDebuff: Minus Armor"] = false,
-						["TDebuff: 3% crit"] = false,
-						["TDebuff: Spell Hit"] = false,
-						["TDebuff: Bleed"] = false,
-						["TDebuff: Spell Damage"] = false,
-					},
+					["stagger"] = 0,
+					["uid"] = "AI66z2pKVMv",
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -1035,284 +1029,56 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["anchorFrameFrame"] = "WeakAuras:Anchor: Target Raid Debuffs",
+					["stepAngle"] = 15,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["borderInset"] = 1,
+					["config"] = {
+					},
 					["animate"] = false,
 					["customGrow"] = "function(newPositions, activeRegions)\n    local resolution = MUI and MUI:GetProfileResolution() or 'UNKNOWN'\n    \n    local spacing, sizes, maxIcons\n    \n    if resolution == 'QUAD_HD' then\n        spacing  = -1\n        sizes    = { w = 42, h = 30 }\n        maxIcons = 10\n    elseif resolution == 'FULL_HD' then\n        spacing  = -1\n        sizes    = { w = 37, h = 27 }\n        maxIcons = 10\n    else\n        spacing  = -1\n        sizes    = { w = 40, h = 27 }\n        maxIcons = 10\n    end\n    \n    local totalIcons  = math.min(#activeRegions, maxIcons)\n    local iconWidth   = sizes.w\n    local iconHeight  = sizes.h\n    \n    -- Growth to the right\n    for i = 1, totalIcons do\n        local region = activeRegions[i]\n        \n        local x = (i - 1) * (iconWidth + spacing)\n        local y = 0\n        \n        region.region:SetRegionWidth(iconWidth)\n        region.region:SetRegionHeight(iconHeight)\n        newPositions[i] = { x, y }\n    end\nend\n\n\n",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
-					["borderEdge"] = "Square Full White",
+					["anchorFrameFrame"] = "WeakAuras:Anchor: Target Raid Debuffs",
 					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["sort"] = "none",
-					["alpha"] = 1,
+					["space"] = -1,
 					["gridWidth"] = 5,
+					["frameStrata"] = 3,
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
-					["grow"] = "CUSTOM",
+					["selfPoint"] = "BOTTOMLEFT",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
 					["id"] = "Crok Target Raid Debuffs",
-					["selfPoint"] = "BOTTOMLEFT",
-					["frameStrata"] = 3,
-					["anchorFrameType"] = "SELECTFRAME",
-					["space"] = -1,
-					["config"] = {
-					},
-					["stepAngle"] = 15,
-					["uid"] = "AI66z2pKVMv",
-					["stagger"] = 0,
-					["conditions"] = {
-					},
-					["information"] = {
-						["showNilIsFalse"] = true,
-					},
-					["yOffset"] = 0,
-				},
-				["TDebuff: Bleed"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "sILuxvAb0",
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"48564", -- [1]
-									"57393", -- [2]
-									"46855", -- [3]
-									"48566", -- [4]
-								},
-								["matchesShowOn"] = "showAlways",
-								["event"] = "Health",
-								["names"] = {
-								},
-								["useName"] = true,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["combineMode"] = "showHighest",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "target",
-								["debuffType"] = "HARMFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						{
-							["trigger"] = {
-								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
-								["use_unit"] = true,
-							},
-							["untrigger"] = {
-							},
-						}, -- [2]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 4,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
-						}, -- [2]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text_format_s_format"] = "none",
-							["text_text"] = "%p",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "AUTO",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["type"] = "subtext",
-							["text_text_format_p_format"] = "timed",
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["anchorXOffset"] = 0,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_format"] = 0,
-							["text_text_format_p_time_precision"] = 1,
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 4,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [3]
-					},
-					["height"] = 25,
-					["load"] = {
-						["class_and_spec"] = {
-							["multi"] = {
-								[72] = true,
-								[260] = true,
-								[261] = true,
-								[73] = true,
-								[253] = true,
-								[254] = true,
-								[71] = true,
-								[103] = true,
-								[255] = true,
-								[259] = true,
-							},
-						},
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["use_never"] = false,
-						["level_operator"] = {
-							"==", -- [1]
-						},
-						["use_class_and_spec"] = false,
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["level"] = {
-							"80", -- [1]
-						},
-						["use_level"] = true,
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldown"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-							},
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "buffed",
-								["value"] = 0,
-							},
-						}, -- [1]
-					},
-					["parent"] = "Crok Target Raid Debuffs",
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["url"] = "",
-					["config"] = {
-					},
+					["grow"] = "CUSTOM",
 					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "TDebuff: Bleed",
-					["icon"] = true,
-					["useCooldownModRate"] = true,
-					["width"] = 42,
-					["zoom"] = 0.3,
-					["uid"] = "ZhozYGDl)Y1",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["preferToUpdate"] = false,
-					["displayIcon"] = "",
+					["anchorFrameType"] = "SELECTFRAME",
+					["sort"] = "none",
+					["borderInset"] = 1,
+					["borderEdge"] = "Square Full White",
+					["sortHybridTable"] = {
+						["TDebuff: Spell Crit Damage"] = false,
+						["TDebuff: Minus Armor"] = false,
+						["TDebuff: 3% crit"] = false,
+						["TDebuff: Spell Hit"] = false,
+						["TDebuff: Spell Damage"] = false,
+						["TDebuff: Bleed"] = false,
+					},
+					["gridType"] = "RD",
+					["conditions"] = {
+					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 					},
@@ -1332,9 +1098,9 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -1353,10 +1119,10 @@ CrokUI:LoadData({
 								["useName"] = true,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
+								["unit"] = "target",
 								["combineMode"] = "showHighest",
 								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "target",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HARMFUL",
 							},
 							["untrigger"] = {
@@ -1365,11 +1131,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
 								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1381,20 +1147,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1407,7 +1173,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1416,7 +1182,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 					},
 					["height"] = 25,
@@ -1452,9 +1218,7 @@ CrokUI:LoadData({
 							},
 						},
 						["use_never"] = false,
-						["level_operator"] = {
-							"==", -- [1]
-						},
+						["use_level"] = true,
 						["use_class_and_spec"] = false,
 						["spec"] = {
 							["multi"] = {
@@ -1463,7 +1227,9 @@ CrokUI:LoadData({
 						["level"] = {
 							"80", -- [1]
 						},
-						["use_level"] = true,
+						["level_operator"] = {
+							"==", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
 							},
@@ -1471,15 +1237,36 @@ CrokUI:LoadData({
 					},
 					["useAdjustededMax"] = false,
 					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
 					},
-					["cooldown"] = false,
 					["useAdjustededMin"] = false,
 					["regionType"] = "icon",
+					["displayIcon"] = "",
+					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["url"] = "",
+					["uid"] = "wHx9tyiuFET",
+					["zoom"] = 0.3,
+					["width"] = 42,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "TDebuff: Spell Damage",
+					["icon"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["parent"] = "Crok Target Raid Debuffs",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1495,37 +1282,250 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["parent"] = "Crok Target Raid Debuffs",
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+				},
+				["TDebuff: Bleed"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "sILuxvAb0",
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"48564", -- [1]
+									"57393", -- [2]
+									"46855", -- [3]
+									"48566", -- [4]
+								},
+								["matchesShowOn"] = "showAlways",
+								["event"] = "Health",
+								["names"] = {
+								},
+								["useName"] = true,
+								["spellIds"] = {
+								},
+								["unit"] = "target",
+								["combineMode"] = "showHighest",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HARMFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						{
+							["trigger"] = {
+								["type"] = "unit",
+								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [2]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 4,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["type"] = "subborder",
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text_format_s_format"] = "none",
+							["text_text"] = "%p",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "AUTO",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["type"] = "subtext",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_text_format_p_time_dynamic_threshold"] = 4,
+							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 15,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+						}, -- [3]
+					},
+					["height"] = 25,
+					["load"] = {
+						["class_and_spec"] = {
+							["multi"] = {
+								[72] = true,
+								[260] = true,
+								[261] = true,
+								[73] = true,
+								[253] = true,
+								[254] = true,
+								[71] = true,
+								[259] = true,
+								[255] = true,
+								[103] = true,
+							},
+						},
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["use_never"] = false,
+						["use_level"] = true,
+						["use_class_and_spec"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["level_operator"] = {
+							"==", -- [1]
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["displayIcon"] = "",
+					["preferToUpdate"] = false,
+					["selfPoint"] = "CENTER",
+					["url"] = "",
+					["uid"] = "ZhozYGDl)Y1",
+					["zoom"] = 0.3,
+					["width"] = 42,
+					["useCooldownModRate"] = true,
+					["cooldownTextDisabled"] = false,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "TDebuff: Bleed",
+					["icon"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
-					["url"] = "",
-					["config"] = {
+					["parent"] = "Crok Target Raid Debuffs",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+							},
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "buffed",
+								["value"] = 0,
+							},
+						}, -- [1]
 					},
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "TDebuff: Spell Damage",
-					["icon"] = true,
-					["useCooldownModRate"] = true,
-					["width"] = 42,
-					["zoom"] = 0.3,
-					["uid"] = "wHx9tyiuFET",
-					["inverse"] = false,
-					["selfPoint"] = "CENTER",
-					["preferToUpdate"] = false,
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["xOffset"] = 0,
 				},
 			},
-			["name"] = "Target Raid Debuffs",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

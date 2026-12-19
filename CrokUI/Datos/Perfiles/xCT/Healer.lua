@@ -2,7 +2,7 @@
 CrokUI:LoadData({
 		["path"] = "Perfiles/xCT/Healer.lua",
 		["key"] = "xCT",
-		["source"] = "MerfinUI (Healer) (1080) v8.04",
+		["name"] = "Healer",
 		["kind"] = "profile",
 		["data"] = {
 			["xCTSavedDB"] = {
@@ -54,9 +54,9 @@ CrokUI:LoadData({
 					},
 					["dbVersion"] = "4.6.1",
 					["megaDamage"] = {
-						["millionSymbol"] = "|cffFF0000M|r ",
-						["billionSymbol"] = "|cffFF0000G|r ",
 						["thousandSymbol"] = "|cffFF8000K|r ",
+						["billionSymbol"] = "|cffFF0000G|r ",
+						["millionSymbol"] = "|cffFF0000M|r ",
 					},
 					["spellFilter"] = {
 						["listHealing"] = {
@@ -75,19 +75,19 @@ CrokUI:LoadData({
 							["Trade Goods"] = {
 								["Other"] = false,
 								["Elemental"] = false,
-								["Enchanting"] = false,
+								["Weapon Enchantment"] = false,
 								["Jewelcrafting"] = false,
-								["Meat"] = false,
-								["Materials"] = false,
+								["Metal & Stone"] = false,
+								["Parts"] = false,
 								["Devices"] = false,
 								["Leather"] = false,
 								["Armor Enchantment"] = false,
-								["Explosives"] = false,
+								["Materials"] = false,
 								["Herb"] = false,
 								["Cloth"] = false,
-								["Parts"] = false,
-								["Metal & Stone"] = false,
-								["Weapon Enchantment"] = false,
+								["Explosives"] = false,
+								["Meat"] = false,
+								["Enchanting"] = false,
 							},
 							["Arma"] = {
 								["Armas de asta"] = false,
@@ -105,8 +105,8 @@ CrokUI:LoadData({
 								["Armas de puño"] = false,
 								["Bastones"] = false,
 								["Hachas de una mano"] = false,
-								["Hachas de dos manos"] = false,
 								["Mazas de una mano"] = false,
+								["Hachas de dos manos"] = false,
 							},
 							["Recipe"] = {
 								["Inscription"] = false,
@@ -116,10 +116,10 @@ CrokUI:LoadData({
 								["Book"] = false,
 								["Cooking"] = false,
 								["Jewelcrafting"] = false,
-								["Fishing"] = false,
+								["Tailoring"] = false,
 								["Engineering"] = false,
 								["Leatherworking"] = false,
-								["Tailoring"] = false,
+								["Fishing"] = false,
 								["Enchanting"] = false,
 							},
 							["Armadura"] = {
@@ -130,9 +130,9 @@ CrokUI:LoadData({
 								["Ídolos"] = false,
 								["Tela"] = false,
 								["Malla"] = false,
-								["Sigilo"] = false,
-								["Tótems"] = false,
 								["Tratados"] = false,
+								["Tótems"] = false,
+								["Sigilo"] = false,
 							},
 							["Receta"] = {
 								["Ingeniería"] = false,
@@ -140,13 +140,13 @@ CrokUI:LoadData({
 								["Sastrería"] = false,
 								["Joyería"] = false,
 								["Cocina"] = false,
+								["Peletería"] = false,
+								["Herrería"] = false,
 								["Alquimia"] = false,
 								["Libro"] = false,
-								["Primeros auxilios"] = false,
-								["Herrería"] = false,
 								["Pesca"] = false,
 								["Inscripción"] = false,
-								["Peletería"] = false,
+								["Primeros auxilios"] = false,
 							},
 							["Armor"] = {
 								["Totems"] = false,
@@ -157,8 +157,8 @@ CrokUI:LoadData({
 								["Idols"] = false,
 								["Cloth"] = false,
 								["Plate"] = false,
-								["Mail"] = false,
 								["Sigils"] = false,
+								["Mail"] = false,
 							},
 							["Carcaj"] = {
 								["Bolsa de munición"] = false,
@@ -178,128 +178,6 @@ CrokUI:LoadData({
 								["Inscription Bag"] = false,
 								["Enchanting Bag"] = false,
 							},
-							["Proyectil"] = {
-								["Bala"] = false,
-								["Flecha"] = false,
-							},
-							["Objeto comerciable"] = {
-								["Cuero"] = false,
-								["Elemental"] = false,
-								["Encantamiento de armaduras"] = false,
-								["Encantamiento"] = false,
-								["Hierbas"] = false,
-								["Joyería"] = false,
-								["Piezas"] = false,
-								["Encantamiento de armas"] = false,
-								["Explosivos"] = false,
-								["Instrumentos"] = false,
-								["Tela"] = false,
-								["Materiales"] = false,
-								["Carne"] = false,
-								["Otros"] = false,
-								["Metal y piedra"] = false,
-							},
-							["Contenedor"] = {
-								["Bolsa de minería"] = false,
-								["Bolsa de almas"] = false,
-								["Bolsa de hierbas"] = false,
-								["Bolsa"] = false,
-								["Bolsa de ingeniería"] = false,
-								["Bolsa de encantamiento"] = false,
-								["Bolsa de gemas"] = false,
-								["Bolsa de inscripción"] = false,
-								["Bolsa de peletería"] = false,
-							},
-							["Glifo"] = {
-								["Guerrero"] = false,
-								["Brujo"] = false,
-								["Pícaro"] = false,
-								["Druida"] = false,
-								["Caballero de la Muerte"] = false,
-								["Chamán"] = false,
-								["Cazador"] = false,
-								["Mago"] = false,
-								["Paladín"] = false,
-								["Sacerdote"] = false,
-							},
-							["Consumible"] = {
-								["Mejora de objetos"] = false,
-								["Elixir"] = false,
-								["Frasco"] = false,
-								["Pergamino"] = false,
-								["Poción"] = false,
-								["Comida y bebida"] = false,
-								["Otros"] = false,
-								["Venda"] = false,
-							},
-							["Miscelánea"] = {
-								["Mascota"] = false,
-								["Montura"] = false,
-								["Otros"] = false,
-								["Chatarra"] = false,
-								["Vacaciones"] = false,
-								["Componente"] = false,
-							},
-							["Miscellaneous"] = {
-								["Other"] = false,
-								["Reagent"] = false,
-								["Mount"] = false,
-								["Junk"] = false,
-								["Pet"] = false,
-								["Holiday"] = false,
-							},
-							["Misión"] = {
-								["Misión"] = false,
-							},
-							["Consumable"] = {
-								["Other"] = false,
-								["Elixir"] = false,
-								["Bandage"] = false,
-								["Food & Drink"] = false,
-								["Scroll"] = false,
-								["Flask"] = false,
-								["Item Enhancement"] = false,
-								["Potion"] = false,
-							},
-							["version"] = 1,
-							["Gem"] = {
-								["Simple"] = false,
-								["Blue"] = false,
-								["Meta"] = false,
-								["Prismatic"] = false,
-								["Purple"] = false,
-								["Green"] = false,
-								["Yellow"] = false,
-								["Orange"] = false,
-								["Red"] = false,
-							},
-							["Projectile"] = {
-								["Arrow"] = false,
-								["Bullet"] = false,
-							},
-							["Gema"] = {
-								["Simple"] = false,
-								["Meta"] = false,
-								["Rojo"] = false,
-								["Centelleante"] = false,
-								["Amarillo"] = false,
-								["Azul"] = false,
-								["Morado"] = false,
-								["Naranja"] = false,
-								["Verde"] = false,
-							},
-							["Glyph"] = {
-								["Warrior"] = false,
-								["Paladin"] = false,
-								["Shaman"] = false,
-								["Rogue"] = false,
-								["Mage"] = false,
-								["Druid"] = false,
-								["Death Knight"] = false,
-								["Hunter"] = false,
-								["Priest"] = false,
-								["Warlock"] = false,
-							},
 							["Weapon"] = {
 								["One-Handed Axes"] = false,
 								["One-Handed Swords"] = false,
@@ -311,13 +189,135 @@ CrokUI:LoadData({
 								["Two-Handed Swords"] = false,
 								["Miscellaneous"] = false,
 								["Thrown"] = false,
-								["Two-Handed Maces"] = false,
+								["Daggers"] = false,
 								["Guns"] = false,
 								["Fist Weapons"] = false,
 								["Fishing Poles"] = false,
 								["Wands"] = false,
-								["Daggers"] = false,
+								["Two-Handed Maces"] = false,
 								["Two-Handed Axes"] = false,
+							},
+							["Objeto comerciable"] = {
+								["Cuero"] = false,
+								["Elemental"] = false,
+								["Encantamiento de armaduras"] = false,
+								["Metal y piedra"] = false,
+								["Hierbas"] = false,
+								["Joyería"] = false,
+								["Piezas"] = false,
+								["Otros"] = false,
+								["Explosivos"] = false,
+								["Instrumentos"] = false,
+								["Tela"] = false,
+								["Materiales"] = false,
+								["Carne"] = false,
+								["Encantamiento de armas"] = false,
+								["Encantamiento"] = false,
+							},
+							["Contenedor"] = {
+								["Bolsa de minería"] = false,
+								["Bolsa de almas"] = false,
+								["Bolsa de hierbas"] = false,
+								["Bolsa"] = false,
+								["Bolsa de ingeniería"] = false,
+								["Bolsa de encantamiento"] = false,
+								["Bolsa de gemas"] = false,
+								["Bolsa de peletería"] = false,
+								["Bolsa de inscripción"] = false,
+							},
+							["Miscellaneous"] = {
+								["Other"] = false,
+								["Reagent"] = false,
+								["Mount"] = false,
+								["Holiday"] = false,
+								["Junk"] = false,
+								["Pet"] = false,
+							},
+							["Projectile"] = {
+								["Bullet"] = false,
+								["Arrow"] = false,
+							},
+							["Miscelánea"] = {
+								["Mascota"] = false,
+								["Componente"] = false,
+								["Vacaciones"] = false,
+								["Montura"] = false,
+								["Otros"] = false,
+								["Chatarra"] = false,
+							},
+							["Glifo"] = {
+								["Guerrero"] = false,
+								["Brujo"] = false,
+								["Pícaro"] = false,
+								["Druida"] = false,
+								["Caballero de la Muerte"] = false,
+								["Chamán"] = false,
+								["Cazador"] = false,
+								["Sacerdote"] = false,
+								["Paladín"] = false,
+								["Mago"] = false,
+							},
+							["Gem"] = {
+								["Simple"] = false,
+								["Blue"] = false,
+								["Meta"] = false,
+								["Prismatic"] = false,
+								["Purple"] = false,
+								["Green"] = false,
+								["Yellow"] = false,
+								["Orange"] = false,
+								["Red"] = false,
+							},
+							["Consumable"] = {
+								["Other"] = false,
+								["Elixir"] = false,
+								["Bandage"] = false,
+								["Potion"] = false,
+								["Scroll"] = false,
+								["Flask"] = false,
+								["Item Enhancement"] = false,
+								["Food & Drink"] = false,
+							},
+							["version"] = 1,
+							["Misión"] = {
+								["Misión"] = false,
+							},
+							["Consumible"] = {
+								["Mejora de objetos"] = false,
+								["Elixir"] = false,
+								["Venda"] = false,
+								["Pergamino"] = false,
+								["Poción"] = false,
+								["Comida y bebida"] = false,
+								["Otros"] = false,
+								["Frasco"] = false,
+							},
+							["Gema"] = {
+								["Simple"] = false,
+								["Meta"] = false,
+								["Rojo"] = false,
+								["Centelleante"] = false,
+								["Verde"] = false,
+								["Naranja"] = false,
+								["Morado"] = false,
+								["Azul"] = false,
+								["Amarillo"] = false,
+							},
+							["Glyph"] = {
+								["Warrior"] = false,
+								["Paladin"] = false,
+								["Shaman"] = false,
+								["Rogue"] = false,
+								["Mage"] = false,
+								["Druid"] = false,
+								["Death Knight"] = false,
+								["Hunter"] = false,
+								["Warlock"] = false,
+								["Priest"] = false,
+							},
+							["Proyectil"] = {
+								["Bala"] = false,
+								["Flecha"] = false,
 							},
 						},
 						["mergePet"] = true,
@@ -345,14 +345,17 @@ CrokUI:LoadData({
 								["class"] = "ITEM",
 								["desc"] = "Unchained Magic (Sindragosa)",
 							},
-							[980] = {
+							[172] = {
 								["enabled"] = false,
 							},
 							[20153] = {
 								["enabled"] = false,
 							},
-							[348] = {
-								["enabled"] = false,
+							[57965] = {
+								["enabled"] = true,
+								["class"] = "ROGUE",
+								["prep"] = 0,
+								["interval"] = 3,
 							},
 							[56350] = {
 								["enabled"] = true,
@@ -367,19 +370,6 @@ CrokUI:LoadData({
 								["prep"] = 0,
 								["interval"] = 0.5,
 							},
-							[71829] = {
-								["enabled"] = true,
-								["prep"] = 0,
-								["interval"] = 0.5,
-								["class"] = "ITEM",
-								["desc"] = "Arctic Cold (Valithria trash Mind controlled mob)",
-							},
-							[57970] = {
-								["enabled"] = true,
-								["class"] = "ROGUE",
-								["prep"] = 0,
-								["interval"] = 3,
-							},
 							[71904] = {
 								["enabled"] = true,
 								["prep"] = 0,
@@ -387,13 +377,23 @@ CrokUI:LoadData({
 								["class"] = "ITEM",
 								["desc"] = "Chaos Bane (Shadowmourne)",
 							},
-							[57965] = {
+							[57970] = {
 								["enabled"] = true,
 								["class"] = "ROGUE",
 								["prep"] = 0,
 								["interval"] = 3,
 							},
-							[172] = {
+							[71829] = {
+								["enabled"] = true,
+								["prep"] = 0,
+								["interval"] = 0.5,
+								["class"] = "ITEM",
+								["desc"] = "Arctic Cold (Valithria trash Mind controlled mob)",
+							},
+							[980] = {
+								["enabled"] = false,
+							},
+							[348] = {
 								["enabled"] = false,
 							},
 						},
@@ -407,43 +407,47 @@ CrokUI:LoadData({
 							["Y"] = 300,
 							["font"] = "Merfin Font 1",
 							["colors"] = {
-								["auras"] = {
+								["dispells"] = {
 									["colors"] = {
-										["debuffsGained"] = {
+										["dispellBuffs"] = {
+											["color"] = {
+												0, -- [1]
+												1, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["dispellStolen"] = {
+											["color"] = {
+												0.31, -- [1]
+												0.71, -- [2]
+												1, -- [3]
+											},
+										},
+										["dispellDebuffs"] = {
+											["color"] = {
+												1, -- [1]
+												0, -- [2]
+												0.5, -- [3]
+											},
+										},
+									},
+								},
+								["lowResources"] = {
+									["colors"] = {
+										["lowResourcesMana"] = {
 											["color"] = {
 												1, -- [1]
 												0.1, -- [2]
 												0.1, -- [3]
 											},
 										},
-										["buffsFaded"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-										["buffsGained"] = {
+										["lowResourcesHealth"] = {
 											["color"] = {
 												1, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
+												0.1, -- [2]
+												0.1, -- [3]
 											},
 										},
-										["debuffsFaded"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-									},
-								},
-								["killingBlow"] = {
-									["color"] = {
-										0.2, -- [1]
-										1, -- [2]
-										0.2, -- [3]
 									},
 								},
 								["combat"] = {
@@ -489,22 +493,11 @@ CrokUI:LoadData({
 										},
 									},
 								},
-								["lowResources"] = {
-									["colors"] = {
-										["lowResourcesMana"] = {
-											["color"] = {
-												1, -- [1]
-												0.1, -- [2]
-												0.1, -- [3]
-											},
-										},
-										["lowResourcesHealth"] = {
-											["color"] = {
-												1, -- [1]
-												0.1, -- [2]
-												0.1, -- [3]
-											},
-										},
+								["killingBlow"] = {
+									["color"] = {
+										0.2, -- [1]
+										1, -- [2]
+										0.2, -- [3]
 									},
 								},
 								["honorGains"] = {
@@ -514,37 +507,44 @@ CrokUI:LoadData({
 										1, -- [3]
 									},
 								},
-								["dispells"] = {
+								["auras"] = {
 									["colors"] = {
-										["dispellBuffs"] = {
+										["debuffsGained"] = {
 											["color"] = {
-												0, -- [1]
-												1, -- [2]
+												1, -- [1]
+												0.1, -- [2]
+												0.1, -- [3]
+											},
+										},
+										["buffsFaded"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
 												0.5, -- [3]
 											},
 										},
-										["dispellStolen"] = {
-											["color"] = {
-												0.31, -- [1]
-												0.71, -- [2]
-												1, -- [3]
-											},
-										},
-										["dispellDebuffs"] = {
+										["buffsGained"] = {
 											["color"] = {
 												1, -- [1]
-												0, -- [2]
+												0.5, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["debuffsFaded"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
 												0.5, -- [3]
 											},
 										},
 									},
 								},
 							},
-							["showDebuffs"] = false,
-							["showHonorGains"] = false,
-							["showInterrupts"] = false,
-							["showLowManaHealth"] = false,
 							["showPartyKills"] = false,
+							["showHonorGains"] = false,
+							["showLowManaHealth"] = false,
+							["showInterrupts"] = false,
+							["showDebuffs"] = false,
 						},
 						["power"] = {
 							["enabledFrame"] = false,
@@ -573,16 +573,16 @@ CrokUI:LoadData({
 							["insertText"] = "top",
 							["iconsSize"] = 20,
 							["fontSize"] = 14,
-							["enableOverhealing"] = false,
+							["fontShadowOffsetX"] = 1,
 							["Width"] = 167,
-							["Y"] = -365,
+							["enableOverhealing"] = false,
 							["X"] = 368,
 							["colors"] = {
-								["genericDamage"] = {
+								["misstypesOut"] = {
 									["color"] = {
-										1, -- [1]
-										0.82, -- [2]
-										0, -- [3]
+										0.5, -- [1]
+										0.5, -- [2]
+										0.5, -- [3]
 									},
 								},
 								["spellSchools"] = {
@@ -608,10 +608,10 @@ CrokUI:LoadData({
 												1, -- [3]
 											},
 										},
-										["SpellSchool_Fire"] = {
+										["SpellSchool_Physical"] = {
 											["color"] = {
 												1, -- [1]
-												0.5, -- [2]
+												1, -- [2]
 												0, -- [3]
 											},
 										},
@@ -629,10 +629,10 @@ CrokUI:LoadData({
 												0.5, -- [3]
 											},
 										},
-										["SpellSchool_Physical"] = {
+										["SpellSchool_Fire"] = {
 											["color"] = {
 												1, -- [1]
-												1, -- [2]
+												0.5, -- [2]
 												0, -- [3]
 											},
 										},
@@ -640,10 +640,10 @@ CrokUI:LoadData({
 								},
 								["healingSpells"] = {
 									["colors"] = {
-										["healingOut"] = {
+										["healingOutPeriodic"] = {
 											["color"] = {
 												0.1, -- [1]
-												0.75, -- [2]
+												0.5, -- [2]
 												0.1, -- [3]
 											},
 										},
@@ -654,30 +654,31 @@ CrokUI:LoadData({
 												1, -- [3]
 											},
 										},
-										["healingOutPeriodic"] = {
+										["healingOut"] = {
 											["color"] = {
 												0.1, -- [1]
-												0.5, -- [2]
+												0.75, -- [2]
 												0.1, -- [3]
 											},
 										},
 									},
 								},
-								["misstypesOut"] = {
+								["genericDamage"] = {
 									["color"] = {
-										0.5, -- [1]
-										0.5, -- [2]
-										0.5, -- [3]
+										1, -- [1]
+										0.82, -- [2]
+										0, -- [3]
 									},
 								},
 							},
-							["font"] = "Merfin Font 1",
-							["Height"] = 128,
 							["enableFontShadow"] = false,
-							["fontShadowOffsetX"] = 1,
+							["Height"] = 128,
+							["font"] = "Merfin Font 1",
+							["Y"] = -365,
 							["fontShadowOffsetY"] = -1,
 						},
 						["critical"] = {
+							["secondaryFrame"] = 2,
 							["colors"] = {
 								["genericDamageCritical"] = {
 									["color"] = {
@@ -698,7 +699,6 @@ CrokUI:LoadData({
 									},
 								},
 							},
-							["secondaryFrame"] = 2,
 							["enabledFrame"] = false,
 						},
 						["procs"] = {
@@ -727,8 +727,8 @@ CrokUI:LoadData({
 							["Y"] = 226,
 							["X"] = 5,
 							["enabledFrame"] = false,
-							["enableFontShadow"] = false,
 							["font"] = "Merfin Font 1",
+							["enableFontShadow"] = false,
 						},
 						["healing"] = {
 							["Y"] = 213,
@@ -764,10 +764,10 @@ CrokUI:LoadData({
 								},
 							},
 							["enabledFrame"] = false,
-							["enableRealmNames"] = false,
-							["font"] = "Merfin Font 1",
-							["fontSize"] = 13,
 							["secondaryFrame"] = 4,
+							["fontSize"] = 13,
+							["font"] = "Merfin Font 1",
+							["enableRealmNames"] = false,
 						},
 						["damage"] = {
 							["Y"] = -333,
@@ -789,42 +789,7 @@ CrokUI:LoadData({
 												0.5, -- [3]
 											},
 										},
-										["missTypeDodge"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-										["missTypeDeflect"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-										["missTypeParry"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-										["missTypeEvade"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-										["missTypeResist"] = {
-											["color"] = {
-												0.5, -- [1]
-												0.5, -- [2]
-												0.5, -- [3]
-											},
-										},
-										["missTypeAbsorb"] = {
+										["missTypeMiss"] = {
 											["color"] = {
 												0.5, -- [1]
 												0.5, -- [2]
@@ -838,7 +803,42 @@ CrokUI:LoadData({
 												0.5, -- [3]
 											},
 										},
-										["missTypeMiss"] = {
+										["missTypeParry"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["missTypeResist"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["missTypeEvade"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["missTypeAbsorb"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["missTypeDodge"] = {
+											["color"] = {
+												0.5, -- [1]
+												0.5, -- [2]
+												0.5, -- [3]
+											},
+										},
+										["missTypeDeflect"] = {
 											["color"] = {
 												0.5, -- [1]
 												0.5, -- [2]
@@ -885,5 +885,5 @@ CrokUI:LoadData({
 				},
 			},
 		},
-		["name"] = "Healer",
+		["source"] = "MerfinUI (Healer) (1080) v8.04",
 })

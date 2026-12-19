@@ -4,6 +4,7 @@ CrokUI:LoadData({
 		["cat"] = "general",
 		["entry"] = {
 			["root"] = "Crok: Raid Buffs HUD",
+			["name"] = "Raid Buff Hud",
 			["displays"] = {
 				["HUD: MP5"] = {
 					["iconSource"] = 0,
@@ -21,10 +22,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -41,14 +42,14 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -60,20 +61,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -86,7 +87,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -95,30 +96,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
 							["text_text"] = "MP5",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -128,17 +129,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 11,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -155,9 +156,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -167,15 +168,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -198,15 +199,15 @@ CrokUI:LoadData({
 						},
 						["use_class"] = false,
 						["use_zoneIds"] = false,
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
@@ -214,14 +215,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_SealOfWisdom",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "VL)7hR8r(9R",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: MP5",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -241,41 +270,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: MP5",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "VL)7hR8r(9R",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_SealOfWisdom",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["HUD: AP"] = {
 					["iconSource"] = 0,
@@ -293,10 +294,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -313,14 +314,14 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -332,20 +333,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -358,7 +359,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -367,30 +368,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
 							["text_text"] = "AP",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -400,17 +401,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -427,9 +428,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -439,15 +440,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -462,23 +463,23 @@ CrokUI:LoadData({
 								["DEATHKNIGHT"] = true,
 								["WARRIOR"] = true,
 								["PALADIN"] = true,
-								["HUNTER"] = true,
+								["SHAMAN"] = true,
 								["DRUID"] = true,
 								["ROGUE"] = true,
-								["SHAMAN"] = true,
+								["HUNTER"] = true,
 							},
 						},
 						["use_class"] = false,
 						["use_zoneIds"] = false,
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
@@ -486,14 +487,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_FistOfJustice",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "peXTuZXjk4e",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: AP",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -513,41 +542,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: AP",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "peXTuZXjk4e",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_FistOfJustice",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["HUD: Intellect"] = {
 					["iconSource"] = 0,
@@ -565,11 +566,11 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
 							["do_custom"] = false,
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -586,14 +587,14 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -605,20 +606,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -631,7 +632,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -640,30 +641,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
 							["text_text"] = "Int",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -673,17 +674,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -700,9 +701,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -712,15 +713,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -742,15 +743,15 @@ CrokUI:LoadData({
 						},
 						["use_class"] = false,
 						["use_zoneIds"] = false,
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
@@ -758,14 +759,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_MagicalSentry",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "Gqvby8taPYf",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Intellect",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -785,41 +814,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Intellect",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "Gqvby8taPYf",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_MagicalSentry",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["HUD: Tailoring Spec: Spellweave"] = {
 					["iconSource"] = -1,
@@ -837,10 +838,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -855,14 +856,14 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -874,20 +875,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -900,7 +901,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -909,30 +910,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
 							["text_text"] = "tailor",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -942,17 +943,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 11,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -969,9 +970,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -981,15 +982,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -1022,14 +1023,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "oGe(J7rrduM",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Tailoring Spec: Spellweave",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1049,41 +1078,13 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Tailoring Spec: Spellweave",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "oGe(J7rrduM",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
 				["HUD: Flask"] = {
 					["iconSource"] = -1,
@@ -1101,13 +1102,13 @@ CrokUI:LoadData({
 							["custom"] = "",
 							["do_custom"] = false,
 						},
+						["init"] = {
+							["custom"] = "",
+							["do_custom"] = false,
+						},
 						["finish"] = {
 							["hide_all_glows"] = false,
 							["custom"] = "\n\n",
-							["do_custom"] = false,
-						},
-						["init"] = {
-							["custom"] = "",
 							["do_custom"] = false,
 						},
 					},
@@ -1131,9 +1132,9 @@ CrokUI:LoadData({
 								["spellIds"] = {
 								},
 								["useName"] = true,
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -1147,20 +1148,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1173,7 +1174,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1182,7 +1183,7 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1199,9 +1200,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_precision"] = 1,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_color"] = {
 								0.82745098039216, -- [1]
 								0.82745098039216, -- [2]
@@ -1209,17 +1210,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_shadowYOffset"] = 0,
 							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
+							["text_shadowYOffset"] = 0,
 							["text_visible"] = true,
-							["text_text_format_c_format"] = "none",
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_format"] = "none",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1236,9 +1237,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1248,38 +1249,38 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
 					["load"] = {
-						["use_level"] = true,
-						["class"] = {
+						["use_zoneIds"] = false,
+						["spec"] = {
 							["multi"] = {
 							},
 						},
-						["use_zoneIds"] = false,
+						["use_level"] = true,
 						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["class"] = {
 							["multi"] = {
 							},
 						},
 						["level_operator"] = {
 							"==", -- [1]
-						},
-						["level"] = {
-							"80", -- [1]
-						},
-						["spec"] = {
-							["multi"] = {
-							},
 						},
 						["size"] = {
 							["multi"] = {
@@ -1290,291 +1291,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = true,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-								{
-									["value"] = 0.5,
-									["property"] = "alpha",
-								}, -- [2]
-							},
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "buffed",
-								["value"] = 0,
-							},
-						}, -- [1]
-					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
-					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = false,
-					["cooldownTextDisabled"] = true,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Flask",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "QXh2oRZGgEv",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\INV_Alchemy_EndlessFlask_04",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["xOffset"] = 0,
-				},
-				["HUD: Agility/Strength"] = {
-					["iconSource"] = -1,
-					["wagoID"] = "sILuxvAb0",
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-						},
-						["finish"] = {
-						},
-						["init"] = {
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"57623", -- [1]
-									"25527", -- [2]
-								},
-								["matchesShowOn"] = "showAlways",
-								["event"] = "Health",
-								["names"] = {
-								},
-								["useName"] = true,
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["combineMode"] = "showHighest",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "player",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = false,
-					["animation"] = {
-						["start"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 4,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
-						}, -- [2]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "agi/str",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "TOP",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
-							["type"] = "subtext",
-							["anchorXOffset"] = 0,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_mod_rate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_format"] = 1,
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 11,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [3]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "%p",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "BOTTOM",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
-							["type"] = "subtext",
-							["anchorXOffset"] = 0,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_mod_rate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_format"] = 0,
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 3,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [4]
-					},
-					["height"] = 39,
-					["load"] = {
-						["use_level"] = true,
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["use_never"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["level_operator"] = {
-							"==", -- [1]
-						},
-						["level"] = {
-							"80", -- [1]
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["cooldown"] = false,
-					["preferToUpdate"] = false,
-					["icon"] = true,
-					["url"] = "",
-					["parent"] = "Crok: Raid Buffs HUD",
-					["config"] = {
-					},
-					["alpha"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["zoom"] = 0.3,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Agility/Strength",
-					["frameStrata"] = 1,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["cooldownTextDisabled"] = false,
-					["uid"] = "8zGxrBUSsNE",
-					["inverse"] = false,
+					["displayIcon"] = "Interface\\Icons\\INV_Alchemy_EndlessFlask_04",
 					["selfPoint"] = "CENTER",
 					["progressSource"] = {
 						-1, -- [1]
 						"", -- [2]
 					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "QXh2oRZGgEv",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = true,
+					["auto"] = false,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Flask",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1594,12 +1346,15 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["information"] = {
-						["showNilIsFalse"] = true,
+					["cooldown"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["xOffset"] = 0,
 				},
-				["HUD: Kings"] = {
+				["HUD: Stamina"] = {
 					["iconSource"] = 0,
 					["wagoID"] = "aF3ucJjJ7",
 					["authorOptions"] = {
@@ -1615,10 +1370,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -1626,23 +1381,23 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "aura2",
 								["auranames"] = {
-									"25898", -- [1]
-									"20217", -- [2]
-									"72586", -- [3]
+									"48162", -- [1]
+									"48161", -- [2]
+									"72590", -- [3]
 								},
 								["matchesShowOn"] = "showAlways",
 								["event"] = "Health",
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -1654,20 +1409,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -1680,7 +1435,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -1689,30 +1444,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
-							["text_text"] = "Kings",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text"] = "%c",
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -1722,17 +1477,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -1749,9 +1504,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -1761,38 +1516,48 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
 					["load"] = {
 						["use_level"] = true,
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["use_zoneIds"] = false,
 						["talent"] = {
 							["multi"] = {
 							},
 						},
-						["level_operator"] = {
-							"==", -- [1]
+						["class"] = {
+							["multi"] = {
+								["DEATHKNIGHT"] = true,
+								["WARRIOR"] = true,
+								["PALADIN"] = true,
+								["MAGE"] = true,
+								["WARLOCK"] = true,
+								["SHAMAN"] = true,
+								["DRUID"] = true,
+								["ROGUE"] = true,
+								["HUNTER"] = true,
+							},
+						},
+						["use_class"] = false,
+						["use_zoneIds"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
@@ -1800,14 +1565,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_WordFortitude",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "H1uncJT(n(s",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Stamina",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "function()\n    return SPELL_STAT3_NAME    \nend",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -1827,41 +1620,284 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Kings",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "urWqO9NXCjc",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+				},
+				["HUD: Spirit"] = {
+					["iconSource"] = 0,
+					["wagoID"] = "aF3ucJjJ7",
+					["authorOptions"] = {
 					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Magic_MageArmor",
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+							["custom"] = "\n\n",
+							["do_custom"] = false,
+						},
+						["init"] = {
+							["custom"] = "",
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"48073", -- [1]
+									"32999", -- [2]
+								},
+								["matchesShowOn"] = "showAlways",
+								["event"] = "Health",
+								["names"] = {
+								},
+								["useName"] = true,
+								["useExactSpellId"] = false,
+								["spellIds"] = {
+								},
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 4,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["type"] = "subborder",
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "%c",
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 0,
+							["text_color"] = {
+								0.82745098039216, -- [1]
+								0.82745098039216, -- [2]
+								0.82745098039216, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
+							["anchor_point"] = "INNER_BOTTOM",
+							["text_fontSize"] = 13,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+						}, -- [3]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "%p",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "BOTTOM",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["type"] = "subtext",
+							["text_text_format_p_time_dynamic_threshold"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_text_format_p_time_mod_rate"] = true,
+							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 15,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+						}, -- [4]
+					},
+					["height"] = 39,
+					["load"] = {
+						["use_level"] = true,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["class"] = {
+							["multi"] = {
+								["HUNTER"] = true,
+								["WARLOCK"] = true,
+								["PALADIN"] = true,
+								["MAGE"] = true,
+								["DRUID"] = true,
+								["SHAMAN"] = true,
+							},
+						},
+						["use_class"] = false,
+						["use_spellknown"] = false,
+						["use_zoneIds"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["level_operator"] = {
+							"==", -- [1]
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["xOffset"] = 0,
+					["source"] = "import",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
 						["ignoreOptionsEventErrors"] = true,
 					},
-					["xOffset"] = 0,
+					["displayIcon"] = "Interface\\Icons\\Spell_Holy_DivineSpirit",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "20tsQzNR4V)",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Spirit",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "function()\n    return SPELL_STAT5_NAME    \nend",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+								{
+									["value"] = 0.5,
+									["property"] = "alpha",
+								}, -- [2]
+							},
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "buffed",
+								["value"] = 0,
+							},
+						}, -- [1]
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 				},
 				["Crok: Raid Buffs HUD"] = {
 					["arcLength"] = 360,
@@ -1898,15 +1934,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -1915,7 +1951,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -1925,50 +1961,36 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
 					["align"] = "CENTER",
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 					["desc"] = "",
 					["rotation"] = 0,
 					["useLimit"] = false,
 					["fullCircle"] = true,
 					["subRegions"] = {
 					},
-					["gridType"] = "LD",
-					["sortHybridTable"] = {
-						["HUD: MP5"] = false,
-						["HUD: AP"] = false,
-						["HUD: Intellect"] = false,
-						["HUD: Flask"] = false,
-						["HUD: Tailoring Spec: Spellweave"] = false,
-						["HUD: Agility/Strength"] = false,
-						["HUD: Kings"] = false,
-						["HUD: Mark"] = false,
-						["HUD: Food"] = false,
-						["HUD: Tailoring Spec: Shadoweave"] = false,
-						["HUD: Spirit"] = false,
-						["HUD: Stamina"] = false,
-						["HUD: Tailoring Spec: Moon"] = false,
-					},
+					["stagger"] = 0,
+					["uid"] = "peZ0EwJwcX3",
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -1980,586 +2002,65 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
 					},
-					["anchorFrameFrame"] = "WeakAuras:Anchor: Raid Buff HUD",
+					["stepAngle"] = 15,
 					["backdropColor"] = {
 						1, -- [1]
 						1, -- [2]
 						1, -- [3]
 						0.5, -- [4]
 					},
-					["borderInset"] = 1,
+					["config"] = {
+					},
 					["animate"] = false,
 					["customGrow"] = "function(newPositions, activeRegions)\n    local resolution = Merfin.GetProfileResolution()\n    \n    local spacing, sizes, maxIconsPerRow, maxIcons\n    \n    if resolution == 'QUAD_HD' then\n        spacing        = -1\n        sizes          = { w = 38, h = 35 }\n        maxIconsPerRow = 6\n        maxIcons       = 20\n    elseif resolution == 'FULL_HD' then\n        spacing        = -1\n        sizes          = { w = 36, h = 33 }\n        maxIconsPerRow = 5\n        maxIcons       = 20\n    else\n        -- fallback\n        spacing        = -1\n        sizes          = { w = 41, h = 41 }\n        maxIconsPerRow = 5\n        maxIcons       = 20\n    end\n    \n    local totalIcons = math.min(#activeRegions, maxIcons)\n    \n    for i, region in ipairs(activeRegions) do\n        if i > maxIcons then\n            break\n        end\n        \n        local row = math.floor((i - 1) / maxIconsPerRow)\n        local col = (i - 1) % maxIconsPerRow\n        \n        local x = -col * (sizes.w + spacing)\n        local y = -row * (sizes.h + spacing)\n        \n        region.region:SetRegionWidth(sizes.w)\n        region.region:SetRegionHeight(sizes.h)\n        newPositions[i] = {x, y}\n    end\nend",
 					["scale"] = 1,
 					["centerType"] = "LR",
 					["border"] = false,
-					["borderEdge"] = "Square Full White",
+					["anchorFrameFrame"] = "WeakAuras:Anchor: Raid Buff HUD",
 					["regionType"] = "dynamicgroup",
 					["borderSize"] = 2,
 					["limit"] = 5,
-					["sort"] = "none",
-					["alpha"] = 1,
+					["space"] = 2,
 					["gridWidth"] = 6,
+					["frameStrata"] = 2,
 					["anchorFrameParent"] = false,
 					["constantFactor"] = "RADIUS",
-					["grow"] = "CUSTOM",
+					["selfPoint"] = "TOPRIGHT",
 					["borderOffset"] = 4,
 					["radius"] = 200,
 					["tocversion"] = 30300,
 					["id"] = "Crok: Raid Buffs HUD",
-					["selfPoint"] = "TOPRIGHT",
-					["frameStrata"] = 2,
+					["grow"] = "CUSTOM",
+					["alpha"] = 1,
 					["anchorFrameType"] = "SELECTFRAME",
-					["space"] = 2,
-					["config"] = {
+					["sort"] = "none",
+					["borderInset"] = 1,
+					["borderEdge"] = "Square Full White",
+					["sortHybridTable"] = {
+						["HUD: MP5"] = false,
+						["HUD: AP"] = false,
+						["HUD: Intellect"] = false,
+						["HUD: Flask"] = false,
+						["HUD: Tailoring Spec: Spellweave"] = false,
+						["HUD: Stamina"] = false,
+						["HUD: Spirit"] = false,
+						["HUD: Tailoring Spec: Shadoweave"] = false,
+						["HUD: Food"] = false,
+						["HUD: Mark"] = false,
+						["HUD: Kings"] = false,
+						["HUD: Agility/Strength"] = false,
+						["HUD: Tailoring Spec: Moon"] = false,
 					},
-					["stepAngle"] = 15,
-					["uid"] = "peZ0EwJwcX3",
-					["stagger"] = 0,
+					["gridType"] = "LD",
 					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
-					},
-					["yOffset"] = 0,
-				},
-				["HUD: Mark"] = {
-					["iconSource"] = 0,
-					["wagoID"] = "aF3ucJjJ7",
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-							["custom"] = "\n\n",
-							["do_custom"] = false,
-						},
-						["finish"] = {
-						},
-						["init"] = {
-							["custom"] = "",
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"72588", -- [1]
-									"48469", -- [2]
-									"48470", -- [3]
-								},
-								["matchesShowOn"] = "showAlways",
-								["event"] = "Health",
-								["names"] = {
-								},
-								["useName"] = true,
-								["auraspellids"] = {
-								},
-								["spellIds"] = {
-								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "player",
-								["useExactSpellId"] = false,
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 4,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
-						}, -- [2]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "Mark",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_text_format_c_pad_mode"] = "left",
-							["text_selfPoint"] = "BOTTOM",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
-							["text_text_format_c_abbreviate_max"] = 5,
-							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["type"] = "subtext",
-							["text_anchorXOffset"] = 0,
-							["text_color"] = {
-								0.82745098039216, -- [1]
-								0.82745098039216, -- [2]
-								0.82745098039216, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
-							["anchor_point"] = "INNER_BOTTOM",
-							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
-						}, -- [3]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "%p",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "BOTTOM",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
-							["type"] = "subtext",
-							["anchorXOffset"] = 0,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_mod_rate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_format"] = 1,
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [4]
-					},
-					["height"] = 39,
-					["load"] = {
-						["use_level"] = true,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["multi"] = {
-								["DEATHKNIGHT"] = true,
-								["WARRIOR"] = true,
-								["PALADIN"] = true,
-								["MAGE"] = true,
-								["PRIEST"] = true,
-								["WARLOCK"] = true,
-								["HUNTER"] = true,
-								["ROGUE"] = true,
-								["SHAMAN"] = true,
-							},
-						},
-						["use_class"] = false,
-						["use_zoneIds"] = false,
-						["level_operator"] = {
-							"==", -- [1]
-						},
-						["level"] = {
-							"80", -- [1]
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["source"] = "import",
-					["cooldown"] = false,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-								{
-									["value"] = 0.5,
-									["property"] = "alpha",
-								}, -- [2]
-							},
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "buffed",
-								["value"] = 0,
-							},
-						}, -- [1]
-					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
-					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Mark",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "aLZDS8agtqX",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Nature_Regeneration",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
-				},
-				["HUD: Food"] = {
-					["iconSource"] = 0,
-					["wagoID"] = "aF3ucJjJ7",
-					["authorOptions"] = {
-					},
-					["adjustedMax"] = "",
-					["adjustedMin"] = "",
-					["yOffset"] = 0,
-					["anchorPoint"] = "CENTER",
-					["cooldownSwipe"] = true,
-					["cooldownEdge"] = false,
-					["actions"] = {
-						["start"] = {
-							["custom"] = "",
-							["do_custom"] = false,
-						},
-						["finish"] = {
-							["hide_all_glows"] = false,
-							["custom"] = "\n\n",
-							["do_custom"] = false,
-						},
-						["init"] = {
-							["custom"] = "",
-							["do_custom"] = false,
-						},
-					},
-					["triggers"] = {
-						{
-							["trigger"] = {
-								["type"] = "aura2",
-								["auranames"] = {
-									"57107", -- [1]
-								},
-								["matchesShowOn"] = "showAlways",
-								["event"] = "Health",
-								["names"] = {
-								},
-								["spellIds"] = {
-								},
-								["useName"] = true,
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
-								["unit"] = "player",
-								["debuffType"] = "HELPFUL",
-							},
-							["untrigger"] = {
-							},
-						}, -- [1]
-						["disjunctive"] = "all",
-						["customTriggerLogic"] = "",
-						["activeTriggerMode"] = -10,
-					},
-					["internalVersion"] = 90,
-					["keepAspectRatio"] = true,
-					["animation"] = {
-						["start"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["main"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-						["finish"] = {
-							["duration_type"] = "seconds",
-							["type"] = "none",
-							["easeStrength"] = 3,
-							["easeType"] = "none",
-						},
-					},
-					["desaturate"] = false,
-					["version"] = 4,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-						{
-							["border_offset"] = 0,
-							["border_size"] = 1,
-							["border_color"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["border_visible"] = true,
-							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
-						}, -- [2]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "Food",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "BOTTOM",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_time_format"] = 0,
-							["type"] = "subtext",
-							["anchorXOffset"] = 0,
-							["text_color"] = {
-								0.82745098039216, -- [1]
-								0.82745098039216, -- [2]
-								0.82745098039216, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_shadowYOffset"] = 0,
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_name_format"] = "none",
-							["text_text_format_p_format"] = "timed",
-							["anchor_point"] = "INNER_BOTTOM",
-							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
-						}, -- [3]
-						{
-							["text_shadowXOffset"] = 0,
-							["text_text"] = "%p",
-							["text_shadowColor"] = {
-								0, -- [1]
-								0, -- [2]
-								0, -- [3]
-								1, -- [4]
-							},
-							["text_selfPoint"] = "BOTTOM",
-							["text_automaticWidth"] = "Auto",
-							["text_fixedWidth"] = 64,
-							["anchorYOffset"] = 0,
-							["text_justify"] = "CENTER",
-							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
-							["type"] = "subtext",
-							["anchorXOffset"] = 0,
-							["text_color"] = {
-								1, -- [1]
-								1, -- [2]
-								1, -- [3]
-								1, -- [4]
-							},
-							["text_font"] = "Merfin Font 1",
-							["text_text_format_p_time_mod_rate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
-							["text_text_format_p_time_format"] = 1,
-							["anchor_point"] = "CENTER",
-							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
-						}, -- [4]
-					},
-					["height"] = 39,
-					["load"] = {
-						["use_level"] = true,
-						["class"] = {
-							["multi"] = {
-							},
-						},
-						["use_zoneIds"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["level_operator"] = {
-							"==", -- [1]
-						},
-						["level"] = {
-							"80", -- [1]
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-								["ten"] = true,
-								["twentyfive"] = true,
-								["twenty"] = true,
-							},
-						},
-					},
-					["useAdjustededMax"] = false,
-					["source"] = "import",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
-					["cooldown"] = false,
-					["conditions"] = {
-						{
-							["changes"] = {
-								{
-									["value"] = true,
-									["property"] = "desaturate",
-								}, -- [1]
-								{
-									["value"] = 0.5,
-									["property"] = "alpha",
-								}, -- [2]
-							},
-							["check"] = {
-								["trigger"] = 1,
-								["variable"] = "buffed",
-								["value"] = 0,
-							},
-						}, -- [1]
-					},
-					["parent"] = "Crok: Raid Buffs HUD",
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["preferToUpdate"] = false,
-					["url"] = "",
-					["config"] = {
-					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["anchorFrameParent"] = false,
-					["frameStrata"] = 1,
-					["icon"] = true,
-					["cooldownTextDisabled"] = false,
-					["auto"] = false,
-					["tocversion"] = 30300,
-					["id"] = "HUD: Food",
-					["semver"] = "1.0.3",
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["zoom"] = 0.3,
-					["uid"] = "y8sWOedDr3B",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\INV_Misc_Food_01",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
 					},
 					["xOffset"] = 0,
 				},
@@ -2579,10 +2080,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -2597,14 +2098,14 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -2616,20 +2117,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2642,7 +2143,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2651,30 +2152,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
 							["text_text"] = "tailor",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -2684,17 +2185,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 11,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2711,9 +2212,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2723,15 +2224,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -2764,14 +2265,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "XTIyBPxGVdi",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Tailoring Spec: Shadoweave",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -2791,43 +2320,15 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Tailoring Spec: Shadoweave",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "XTIyBPxGVdi",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
-				["HUD: Spirit"] = {
+				["HUD: Food"] = {
 					["iconSource"] = 0,
 					["wagoID"] = "aF3ucJjJ7",
 					["authorOptions"] = {
@@ -2840,13 +2341,17 @@ CrokUI:LoadData({
 					["cooldownEdge"] = false,
 					["actions"] = {
 						["start"] = {
-							["custom"] = "\n\n",
+							["custom"] = "",
 							["do_custom"] = false,
-						},
-						["finish"] = {
 						},
 						["init"] = {
 							["custom"] = "",
+							["do_custom"] = false,
+						},
+						["finish"] = {
+							["hide_all_glows"] = false,
+							["custom"] = "\n\n",
+							["do_custom"] = false,
 						},
 					},
 					["triggers"] = {
@@ -2854,47 +2359,45 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "aura2",
 								["auranames"] = {
-									"48073", -- [1]
-									"32999", -- [2]
+									"57107", -- [1]
 								},
 								["matchesShowOn"] = "showAlways",
 								["event"] = "Health",
 								["names"] = {
 								},
-								["useName"] = true,
-								["auraspellids"] = {
-								},
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
+								["useName"] = true,
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
 						}, -- [1]
+						["disjunctive"] = "all",
+						["customTriggerLogic"] = "",
 						["activeTriggerMode"] = -10,
 					},
 					["internalVersion"] = 90,
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -2907,7 +2410,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -2916,32 +2419,26 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
-							["text_text"] = "%c",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text"] = "Food",
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
 							["anchorYOffset"] = 0,
-							["text_text_format_c_abbreviate_max"] = 5,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_precision"] = 1,
 							["type"] = "subtext",
-							["text_anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_color"] = {
 								0.82745098039216, -- [1]
 								0.82745098039216, -- [2]
@@ -2949,17 +2446,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
+							["text_anchorYOffset"] = 0,
 							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_format"] = "timed",
+							["text_text_format_name_format"] = "none",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -2976,9 +2473,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -2988,61 +2485,83 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
 					["load"] = {
+						["use_zoneIds"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
 						["use_level"] = true,
 						["talent"] = {
 							["multi"] = {
 							},
 						},
-						["class"] = {
-							["multi"] = {
-								["HUNTER"] = true,
-								["WARLOCK"] = true,
-								["PALADIN"] = true,
-								["MAGE"] = true,
-								["DRUID"] = true,
-								["SHAMAN"] = true,
-							},
-						},
-						["use_class"] = false,
-						["use_spellknown"] = false,
-						["use_zoneIds"] = false,
-						["level_operator"] = {
-							"==", -- [1]
-						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
+						["class"] = {
 							["multi"] = {
 							},
 						},
+						["level_operator"] = {
+							"==", -- [1]
+						},
 						["size"] = {
 							["multi"] = {
+								["ten"] = true,
+								["twentyfive"] = true,
+								["twenty"] = true,
 							},
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
 					["source"] = "import",
-					["cooldown"] = false,
+					["xOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "Interface\\Icons\\INV_Misc_Food_01",
+					["selfPoint"] = "CENTER",
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["url"] = "",
+					["uid"] = "y8sWOedDr3B",
+					["zoom"] = 0.3,
+					["width"] = 39,
+					["anchorFrameParent"] = false,
+					["useCooldownModRate"] = true,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = false,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Food",
+					["icon"] = true,
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["parent"] = "Crok: Raid Buffs HUD",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -3062,43 +2581,15 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "function()\n    return SPELL_STAT5_NAME    \nend",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Spirit",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "20tsQzNR4V)",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_DivineSpirit",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
-				["HUD: Stamina"] = {
+				["HUD: Mark"] = {
 					["iconSource"] = 0,
 					["wagoID"] = "aF3ucJjJ7",
 					["authorOptions"] = {
@@ -3114,10 +2605,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -3125,23 +2616,23 @@ CrokUI:LoadData({
 							["trigger"] = {
 								["type"] = "aura2",
 								["auranames"] = {
-									"48162", -- [1]
-									"48161", -- [2]
-									"72590", -- [3]
+									"72588", -- [1]
+									"48469", -- [2]
+									"48470", -- [3]
 								},
 								["matchesShowOn"] = "showAlways",
 								["event"] = "Health",
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -3153,20 +2644,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -3179,7 +2670,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3188,30 +2679,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
-							["text_text"] = "%c",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text"] = "Mark",
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -3221,17 +2712,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 13,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -3248,9 +2739,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -3260,15 +2751,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -3284,24 +2775,24 @@ CrokUI:LoadData({
 								["WARRIOR"] = true,
 								["PALADIN"] = true,
 								["MAGE"] = true,
+								["PRIEST"] = true,
 								["WARLOCK"] = true,
-								["HUNTER"] = true,
-								["DRUID"] = true,
-								["ROGUE"] = true,
 								["SHAMAN"] = true,
+								["ROGUE"] = true,
+								["HUNTER"] = true,
 							},
 						},
 						["use_class"] = false,
 						["use_zoneIds"] = false,
-						["level_operator"] = {
-							"==", -- [1]
+						["spec"] = {
+							["multi"] = {
+							},
 						},
 						["level"] = {
 							"80", -- [1]
 						},
-						["spec"] = {
-							["multi"] = {
-							},
+						["level_operator"] = {
+							"==", -- [1]
 						},
 						["size"] = {
 							["multi"] = {
@@ -3309,14 +2800,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "Interface\\Icons\\Spell_Nature_Regeneration",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "aLZDS8agtqX",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Mark",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -3336,41 +2855,523 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "function()\n    return SPELL_STAT3_NAME    \nend",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Stamina",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "H1uncJT(n(s",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
+				},
+				["HUD: Kings"] = {
+					["iconSource"] = 0,
+					["wagoID"] = "aF3ucJjJ7",
+					["authorOptions"] = {
 					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "Interface\\Icons\\Spell_Holy_WordFortitude",
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+							["custom"] = "\n\n",
+							["do_custom"] = false,
+						},
+						["init"] = {
+							["custom"] = "",
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"25898", -- [1]
+									"20217", -- [2]
+									"72586", -- [3]
+								},
+								["matchesShowOn"] = "showAlways",
+								["event"] = "Health",
+								["names"] = {
+								},
+								["useName"] = true,
+								["useExactSpellId"] = false,
+								["spellIds"] = {
+								},
+								["unit"] = "player",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = true,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 4,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["type"] = "subborder",
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "Kings",
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
+							["type"] = "subtext",
+							["text_anchorXOffset"] = 0,
+							["text_color"] = {
+								0.82745098039216, -- [1]
+								0.82745098039216, -- [2]
+								0.82745098039216, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_wordWrap"] = "WordWrap",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
+							["anchor_point"] = "INNER_BOTTOM",
+							["text_fontSize"] = 13,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
+						}, -- [3]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "%p",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "BOTTOM",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["type"] = "subtext",
+							["text_text_format_p_time_dynamic_threshold"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_text_format_p_time_mod_rate"] = true,
+							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 15,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+						}, -- [4]
+					},
+					["height"] = 39,
+					["load"] = {
+						["use_zoneIds"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["use_level"] = true,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["level_operator"] = {
+							"==", -- [1]
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["xOffset"] = 0,
+					["source"] = "import",
 					["information"] = {
 						["showNilIsFalse"] = true,
 						["forceEvents"] = false,
 						["ignoreOptionsEventErrors"] = true,
 					},
+					["displayIcon"] = "Interface\\Icons\\Spell_Magic_MageArmor",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "urWqO9NXCjc",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Kings",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+								{
+									["value"] = 0.5,
+									["property"] = "alpha",
+								}, -- [2]
+							},
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "buffed",
+								["value"] = 0,
+							},
+						}, -- [1]
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
+				},
+				["HUD: Agility/Strength"] = {
+					["iconSource"] = -1,
+					["wagoID"] = "sILuxvAb0",
+					["authorOptions"] = {
+					},
+					["adjustedMax"] = "",
+					["adjustedMin"] = "",
+					["yOffset"] = 0,
+					["anchorPoint"] = "CENTER",
+					["cooldownSwipe"] = true,
+					["cooldownEdge"] = false,
+					["actions"] = {
+						["start"] = {
+						},
+						["init"] = {
+						},
+						["finish"] = {
+						},
+					},
+					["triggers"] = {
+						{
+							["trigger"] = {
+								["type"] = "aura2",
+								["auranames"] = {
+									"57623", -- [1]
+									"25527", -- [2]
+								},
+								["matchesShowOn"] = "showAlways",
+								["event"] = "Health",
+								["names"] = {
+								},
+								["useName"] = true,
+								["spellIds"] = {
+								},
+								["unit"] = "player",
+								["combineMode"] = "showHighest",
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["debuffType"] = "HELPFUL",
+							},
+							["untrigger"] = {
+							},
+						}, -- [1]
+						["activeTriggerMode"] = -10,
+					},
+					["internalVersion"] = 90,
+					["keepAspectRatio"] = false,
+					["animation"] = {
+						["start"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["main"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+						["finish"] = {
+							["type"] = "none",
+							["duration_type"] = "seconds",
+							["easeStrength"] = 3,
+							["easeType"] = "none",
+						},
+					},
+					["desaturate"] = false,
+					["version"] = 4,
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+						{
+							["border_offset"] = 0,
+							["type"] = "subborder",
+							["border_color"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["border_visible"] = true,
+							["border_edge"] = "Square Full White",
+							["border_size"] = 1,
+						}, -- [2]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "agi/str",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "TOP",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["type"] = "subtext",
+							["text_text_format_p_time_dynamic_threshold"] = 0,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_text_format_p_time_mod_rate"] = true,
+							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 11,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+						}, -- [3]
+						{
+							["text_shadowXOffset"] = 0,
+							["text_text"] = "%p",
+							["text_shadowColor"] = {
+								0, -- [1]
+								0, -- [2]
+								0, -- [3]
+								1, -- [4]
+							},
+							["text_selfPoint"] = "BOTTOM",
+							["text_automaticWidth"] = "Auto",
+							["text_fixedWidth"] = 64,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
+							["rotateText"] = "NONE",
+							["text_text_format_p_time_legacy_floor"] = false,
+							["type"] = "subtext",
+							["text_text_format_p_time_dynamic_threshold"] = 3,
+							["text_color"] = {
+								1, -- [1]
+								1, -- [2]
+								1, -- [3]
+								1, -- [4]
+							},
+							["text_font"] = "Merfin Font 1",
+							["text_text_format_p_time_mod_rate"] = true,
+							["text_shadowYOffset"] = 0,
+							["text_visible"] = true,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_time_format"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["anchor_point"] = "CENTER",
+							["text_fontSize"] = 15,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
+						}, -- [4]
+					},
+					["height"] = 39,
+					["load"] = {
+						["use_never"] = false,
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["use_level"] = true,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["level"] = {
+							"80", -- [1]
+						},
+						["class"] = {
+							["multi"] = {
+							},
+						},
+						["level_operator"] = {
+							"==", -- [1]
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["useAdjustededMax"] = false,
+					["source"] = "import",
 					["xOffset"] = 0,
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["information"] = {
+						["showNilIsFalse"] = true,
+					},
+					["preferToUpdate"] = false,
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["selfPoint"] = "CENTER",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["uid"] = "8zGxrBUSsNE",
+					["cooldownTextDisabled"] = false,
+					["width"] = 39,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["tocversion"] = 30300,
+					["id"] = "HUD: Agility/Strength",
+					["useCooldownModRate"] = true,
+					["alpha"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["url"] = "",
+					["icon"] = true,
+					["conditions"] = {
+						{
+							["changes"] = {
+								{
+									["value"] = true,
+									["property"] = "desaturate",
+								}, -- [1]
+								{
+									["value"] = 0.5,
+									["property"] = "alpha",
+								}, -- [2]
+							},
+							["check"] = {
+								["trigger"] = 1,
+								["variable"] = "buffed",
+								["value"] = 0,
+							},
+						}, -- [1]
+					},
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 				},
 				["HUD: Tailoring Spec: Moon"] = {
 					["iconSource"] = -1,
@@ -3388,10 +3389,10 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "",
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -3406,14 +3407,14 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["useName"] = true,
-								["auraspellids"] = {
-								},
+								["useExactSpellId"] = false,
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
 								["unit"] = "player",
-								["useExactSpellId"] = false,
+								["subeventSuffix"] = "_CAST_START",
+								["subeventPrefix"] = "SPELL",
+								["auraspellids"] = {
+								},
 								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
@@ -3425,20 +3426,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = true,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -3451,7 +3452,7 @@ CrokUI:LoadData({
 						}, -- [1]
 						{
 							["border_offset"] = 0,
-							["border_size"] = 1,
+							["type"] = "subborder",
 							["border_color"] = {
 								0, -- [1]
 								0, -- [2]
@@ -3460,30 +3461,30 @@ CrokUI:LoadData({
 							},
 							["border_visible"] = true,
 							["border_edge"] = "Square Full White",
-							["type"] = "subborder",
+							["border_size"] = 1,
 						}, -- [2]
 						{
 							["text_shadowXOffset"] = 0,
 							["text_text"] = "tailor",
-							["text_text_format_p_time_format"] = 0,
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_precision"] = 1,
+							["text_text_format_p_time_dynamic_threshold"] = 60,
 							["text_shadowColor"] = {
 								0, -- [1]
 								0, -- [2]
 								0, -- [3]
 								1, -- [4]
 							},
-							["text_text_format_c_pad_mode"] = "left",
 							["text_selfPoint"] = "BOTTOM",
+							["text_text_format_c_pad_mode"] = "left",
 							["text_automaticWidth"] = "Auto",
 							["text_fixedWidth"] = 64,
-							["text_justify"] = "CENTER",
-							["anchorYOffset"] = 0,
 							["text_text_format_c_abbreviate_max"] = 5,
+							["anchorYOffset"] = 0,
+							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_c_format"] = "string",
-							["text_anchorYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
+							["text_text_format_p_format"] = "timed",
+							["text_text_format_c_pad_max"] = 8,
+							["text_visible"] = true,
 							["type"] = "subtext",
 							["text_anchorXOffset"] = 0,
 							["text_color"] = {
@@ -3493,17 +3494,17 @@ CrokUI:LoadData({
 								1, -- [4]
 							},
 							["text_font"] = "Merfin Font 1",
-							["text_text_format_c_abbreviate"] = true,
-							["text_shadowYOffset"] = 0,
-							["text_text_format_c_pad"] = false,
 							["text_wordWrap"] = "WordWrap",
-							["text_visible"] = true,
-							["text_text_format_c_pad_max"] = 8,
-							["text_text_format_p_format"] = "timed",
+							["text_anchorYOffset"] = 0,
+							["text_text_format_c_pad"] = false,
+							["text_text_format_c_abbreviate"] = true,
+							["text_fontType"] = "OUTLINE",
+							["text_shadowYOffset"] = 0,
+							["text_text_format_c_format"] = "string",
 							["anchor_point"] = "INNER_BOTTOM",
 							["text_fontSize"] = 11,
-							["text_text_format_p_time_dynamic_threshold"] = 60,
-							["text_text_format_p_time_precision"] = 1,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_time_format"] = 0,
 						}, -- [3]
 						{
 							["text_shadowXOffset"] = 0,
@@ -3520,9 +3521,9 @@ CrokUI:LoadData({
 							["anchorYOffset"] = 0,
 							["text_justify"] = "CENTER",
 							["rotateText"] = "NONE",
-							["text_text_format_p_format"] = "timed",
+							["text_text_format_p_time_legacy_floor"] = false,
 							["type"] = "subtext",
-							["anchorXOffset"] = 0,
+							["text_text_format_p_time_dynamic_threshold"] = 0,
 							["text_color"] = {
 								1, -- [1]
 								1, -- [2]
@@ -3532,15 +3533,15 @@ CrokUI:LoadData({
 							["text_font"] = "Merfin Font 1",
 							["text_text_format_p_time_mod_rate"] = true,
 							["text_shadowYOffset"] = 0,
-							["text_fontType"] = "OUTLINE",
-							["text_wordWrap"] = "WordWrap",
 							["text_visible"] = true,
-							["text_text_format_p_time_precision"] = 1,
+							["text_wordWrap"] = "WordWrap",
+							["text_fontType"] = "OUTLINE",
 							["text_text_format_p_time_format"] = 1,
+							["text_text_format_p_time_precision"] = 1,
 							["anchor_point"] = "CENTER",
 							["text_fontSize"] = 15,
-							["text_text_format_p_time_dynamic_threshold"] = 0,
-							["text_text_format_p_time_legacy_floor"] = false,
+							["anchorXOffset"] = 0,
+							["text_text_format_p_format"] = "timed",
 						}, -- [4]
 					},
 					["height"] = 39,
@@ -3573,14 +3574,42 @@ CrokUI:LoadData({
 						},
 					},
 					["useAdjustededMax"] = false,
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["xOffset"] = 0,
 					["source"] = "import",
-					["cooldown"] = false,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["forceEvents"] = false,
+						["ignoreOptionsEventErrors"] = true,
+					},
+					["displayIcon"] = "",
+					["selfPoint"] = "CENTER",
+					["progressSource"] = {
+						-1, -- [1]
+						"", -- [2]
+					},
+					["useAdjustededMin"] = false,
+					["regionType"] = "icon",
+					["icon"] = true,
+					["uid"] = "lcj73DvrhGs",
+					["parent"] = "Crok: Raid Buffs HUD",
+					["width"] = 39,
+					["useCooldownModRate"] = true,
+					["anchorFrameParent"] = false,
+					["zoom"] = 0.3,
+					["semver"] = "1.0.3",
+					["cooldownTextDisabled"] = false,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "HUD: Tailoring Spec: Moon",
+					["url"] = "",
+					["alpha"] = 0.9,
+					["anchorFrameType"] = "SCREEN",
+					["frameStrata"] = 1,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["preferToUpdate"] = false,
+					["customText"] = "",
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -3600,44 +3629,15 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["customText"] = "",
-					["preferToUpdate"] = false,
-					["useAdjustededMin"] = false,
-					["regionType"] = "icon",
-					["icon"] = true,
-					["config"] = {
+					["cooldown"] = false,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
 					},
-					["alpha"] = 0.9,
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["anchorFrameParent"] = false,
-					["url"] = "",
-					["auto"] = true,
-					["cooldownTextDisabled"] = false,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "HUD: Tailoring Spec: Moon",
-					["zoom"] = 0.3,
-					["useCooldownModRate"] = true,
-					["width"] = 39,
-					["parent"] = "Crok: Raid Buffs HUD",
-					["uid"] = "lcj73DvrhGs",
-					["inverse"] = false,
-					["progressSource"] = {
-						-1, -- [1]
-						"", -- [2]
-					},
-					["selfPoint"] = "CENTER",
-					["displayIcon"] = "",
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["forceEvents"] = false,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["xOffset"] = 0,
 				},
 			},
-			["name"] = "Raid Buff Hud",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

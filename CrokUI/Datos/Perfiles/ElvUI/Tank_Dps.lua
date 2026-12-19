@@ -2,7 +2,7 @@
 CrokUI:LoadData({
 		["path"] = "Perfiles/ElvUI/Tank_Dps.lua",
 		["key"] = "ElvUI",
-		["source"] = "Tank/Dps",
+		["name"] = "Tank/Dps",
 		["kind"] = "profile",
 		["data"] = {
 			["ElvDB"] = {
@@ -12,27 +12,27 @@ CrokUI:LoadData({
 						["zoneFont"] = "Expressway",
 						["zoneFontSize"] = 11,
 						["Offline"] = {
-							["classIcon"] = true,
+							["lastSeen"] = false,
 							["colorizeNameOnly"] = true,
 							["level"] = true,
-							["lastSeen"] = false,
+							["classIcon"] = true,
 						},
-						["nameFont"] = "Expressway",
 						["Online"] = {
 							["levelText"] = false,
 							["colorizeNameOnly"] = true,
 							["enhancedZone"] = true,
-							["enhancedName"] = true,
-							["classText"] = false,
 							["classIcon"] = true,
+							["classText"] = false,
+							["enhancedName"] = true,
 						},
+						["nameFont"] = "Expressway",
 					},
 					["currentTutorial"] = 1,
 					["general"] = {
 						["totems"] = {
-							["growthDirection"] = "HORIZONTAL",
-							["size"] = 29,
 							["spacing"] = 2,
+							["size"] = 29,
+							["growthDirection"] = "HORIZONTAL",
 						},
 						["fontSize"] = 11,
 						["interruptAnnounce"] = "RAID_ONLY",
@@ -54,13 +54,13 @@ CrokUI:LoadData({
 						["bottomPanel"] = false,
 						["valuecolor"] = {
 							["a"] = 1,
-							["r"] = 0.9882352941176471,
-							["g"] = 0.4745098039215686,
 							["b"] = 0.1686274509803922,
+							["g"] = 0.4745098039215686,
+							["r"] = 0.9882352941176471,
 						},
 						["reminder"] = {
-							["fontOutline"] = "NONE",
 							["font"] = "Expressway",
+							["fontOutline"] = "NONE",
 						},
 						["loginmessage"] = false,
 						["threat"] = {
@@ -90,8 +90,8 @@ CrokUI:LoadData({
 						},
 						["blizzard"] = {
 							["errorFrame"] = {
-								["fontSize"] = 14,
 								["font"] = "AvantGarde LT Bold",
+								["fontSize"] = 14,
 							},
 						},
 						["tooltip"] = {
@@ -99,8 +99,8 @@ CrokUI:LoadData({
 								["checkAchievements"] = true,
 								["tiers"] = {
 									["ICC"] = true,
-									["ToC"] = true,
 									["Ulduar"] = true,
+									["ToC"] = true,
 									["RS"] = true,
 								},
 								["checkPlayer"] = true,
@@ -110,12 +110,12 @@ CrokUI:LoadData({
 						["minimap"] = {
 							["location"] = true,
 							["buttonGrabber"] = {
-								["mouseover"] = true,
-								["buttonsPerRow"] = 6,
 								["insideMinimap"] = {
 									["enable"] = false,
 									["position"] = "RIGHT",
 								},
+								["buttonsPerRow"] = 6,
+								["mouseover"] = true,
 								["buttonSize"] = 21,
 							},
 						},
@@ -128,8 +128,8 @@ CrokUI:LoadData({
 							["fontSize"] = 14,
 							["itemlevel"] = {
 								["xOffset"] = 0,
-								["yOffset"] = 2,
 								["position"] = "BOTTOM",
+								["yOffset"] = 2,
 							},
 						},
 						["unitframe"] = {
@@ -152,27 +152,30 @@ CrokUI:LoadData({
 								},
 							},
 						},
+						["character"] = {
+							["animations"] = true,
+							["characterBackground"] = true,
+							["petBackground"] = true,
+							["companionBackground"] = true,
+							["inspectBackground"] = true,
+						},
 						["nameplates"] = {
 							["classCache"] = true,
-							["npc"] = {
-								["font"] = "AvantGarde LT Medium",
-								["fontSize"] = 9,
-							},
 							["guild"] = {
-								["font"] = "Expressway",
 								["fontSize"] = 12,
+								["font"] = "Expressway",
+							},
+							["npc"] = {
+								["fontSize"] = 9,
+								["font"] = "AvantGarde LT Medium",
 							},
 							["chatBubbles"] = true,
 						},
-						["watchframe"] = {
-							["city"] = "NONE",
-							["party"] = "NONE",
-						},
 						["interruptTracker"] = {
-							["size"] = 45,
 							["text"] = {
 								["font"] = "AvantGarde LT Medium",
 							},
+							["size"] = 45,
 						},
 						["loseControl"] = {
 							["iconSize"] = 70,
@@ -180,35 +183,32 @@ CrokUI:LoadData({
 							["compactMode"] = true,
 							["Snare"] = true,
 						},
-						["character"] = {
-							["characterBackground"] = true,
-							["inspectBackground"] = true,
-							["companionBackground"] = true,
-							["petBackground"] = true,
-							["animations"] = true,
+						["watchframe"] = {
+							["city"] = "NONE",
+							["party"] = "NONE",
 						},
 					},
 					["addOnSkins"] = {
 						["dbmBarHeight"] = 26,
 						["dbmBarTextYOffset"] = 7,
-						["dbmIconXOffset"] = 0,
+						["skadaTemplateGloss"] = true,
 						["dbmTemplate"] = "NoBackdrop",
 						["dbmFont"] = "Naowh",
 						["dbmFontSize"] = 13,
 						["embed"] = {
 							["leftWindowWidth"] = 204,
 						},
-						["skadaTemplateGloss"] = true,
+						["dbmIconXOffset"] = 0,
 					},
 					["hideTutorial"] = 1,
 					["MUI"] = {
 						["general"] = {
 							["profileSettings"] = {
-								["media"] = {
-									["texture"] = "Blizzard",
-								},
 								["actionbars"] = {
 									["showMouseover"] = false,
+								},
+								["media"] = {
+									["texture"] = "Blizzard",
 								},
 							},
 						},
@@ -228,86 +228,85 @@ CrokUI:LoadData({
 					},
 					["Extras"] = {
 						["nameplates"] = {
-							["NameLevel"] = {
-								["ENEMY_NPC"] = {
-									["Name"] = {
-										["enabled"] = false,
-										["customColor"] = false,
-										["xOffset"] = 0,
-										["color"] = {
-											1, -- [1]
-											1, -- [2]
-											1, -- [3]
+							["ClassificationIcons"] = {
+								["Players"] = {
+									["affiliations"] = {
+										["FRIENDLY_PLAYER"] = {
+											["classes"] = {
+												["HUNTER"] = {
+													["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+												},
+												["WARRIOR"] = {
+													["texture"] = "Interface\\Icons\\inv_sword_27",
+												},
+												["PALADIN"] = {
+													["texture"] = "Interface\\Icons\\inv_hammer_01",
+												},
+												["MAGE"] = {
+													["texture"] = "Interface\\Icons\\inv_staff_13",
+												},
+												["PRIEST"] = {
+													["texture"] = "Interface\\Icons\\inv_staff_30",
+												},
+												["WARLOCK"] = {
+													["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+												},
+												["DRUID"] = {
+													["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+												},
+												["SHAMAN"] = {
+													["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
+												},
+												["ROGUE"] = {
+													["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+												},
+											},
 										},
-										["reactionColor"] = false,
-										["yOffset"] = 0,
-									},
-									["Level"] = {
-										["enabled"] = false,
-										["customColor"] = false,
-										["xOffset"] = 0,
-										["color"] = {
-											1, -- [1]
-											1, -- [2]
-											1, -- [3]
+										["ENEMY_PLAYER"] = {
+											["classes"] = {
+												["DEATHKNIGHT"] = {
+													["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+												},
+												["WARRIOR"] = {
+													["texture"] = "Interface\\Icons\\inv_sword_27",
+												},
+												["PALADIN"] = {
+													["texture"] = "Interface\\Icons\\inv_hammer_01",
+												},
+												["MAGE"] = {
+													["texture"] = "Interface\\Icons\\inv_staff_13",
+												},
+												["PRIEST"] = {
+													["texture"] = "Interface\\Icons\\inv_staff_30",
+												},
+												["WARLOCK"] = {
+													["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+												},
+												["HUNTER"] = {
+													["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+												},
+												["DRUID"] = {
+													["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+												},
+												["SHAMAN"] = {
+													["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
+												},
+												["ROGUE"] = {
+													["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+												},
+											},
+											["frameLevel"] = 100,
+											["height"] = 24,
+											["points"] = {
+												["relativeTo"] = "RIGHT",
+												["point"] = "LEFT",
+												["parent"] = "ElvUF_Target",
+												["xOffset"] = -12,
+												["yOffset"] = 0,
+											},
+											["backdrop"] = false,
+											["width"] = 24,
 										},
-										["reactionColor"] = false,
-										["classColor"] = false,
-										["yOffset"] = 0,
-									},
-								},
-								["ENEMY_PLAYER"] = {
-									["Name"] = {
-										["enabled"] = false,
-										["customColor"] = false,
-										["xOffset"] = 0,
-										["color"] = {
-											1, -- [1]
-											1, -- [2]
-											1, -- [3]
-										},
-										["reactionColor"] = false,
-										["yOffset"] = 0,
-									},
-									["Level"] = {
-										["enabled"] = false,
-										["customColor"] = false,
-										["xOffset"] = 0,
-										["color"] = {
-											1, -- [1]
-											1, -- [2]
-											1, -- [3]
-										},
-										["reactionColor"] = false,
-										["classColor"] = false,
-										["yOffset"] = 0,
-									},
-								},
-								["FRIENDLY_NPC"] = {
-									["Name"] = {
-										["enabled"] = false,
-										["customColor"] = false,
-										["xOffset"] = 0,
-										["color"] = {
-											1, -- [1]
-											1, -- [2]
-											1, -- [3]
-										},
-										["reactionColor"] = false,
-										["yOffset"] = 0,
-									},
-									["Level"] = {
-										["enabled"] = false,
-										["customColor"] = false,
-										["xOffset"] = 0,
-										["color"] = {
-											1, -- [1]
-											1, -- [2]
-											1, -- [3]
-										},
-										["reactionColor"] = false,
-										["classColor"] = false,
-										["yOffset"] = 0,
 									},
 								},
 							},
@@ -336,8 +335,6 @@ CrokUI:LoadData({
 											["spellList"] = {
 											},
 											["selected"] = "GLOBAL",
-											["filterList"] = {
-											},
 											["special"] = {
 												["shadow"] = false,
 												["color"] = {
@@ -355,6 +352,8 @@ CrokUI:LoadData({
 												["border"] = false,
 												["size"] = 3,
 											},
+											["filterList"] = {
+											},
 										},
 									},
 								},
@@ -364,165 +363,6 @@ CrokUI:LoadData({
 									["enabled"] = false,
 									["highlightedSpells"] = {
 									},
-									["cooldownFill"] = {
-										["enabled"] = false,
-										["direction"] = "LEFT",
-										["reversed"] = false,
-									},
-									["spellList"] = {
-										[6789] = 120,
-										[7744] = 120,
-										[54706] = 40,
-										[49376] = 28,
-										[1856] = 120,
-										[64382] = 90,
-										[53480] = 60,
-										[16190] = 180,
-										[50285] = 40,
-										[51722] = 60,
-										[11113] = 15,
-										[11876] = 120,
-										[53476] = 30,
-										[7812] = 60,
-										[49039] = 120,
-										[53517] = 180,
-										[50516] = 17,
-										[20589] = 90,
-										[5211] = 50,
-										[26090] = 30,
-										[33395] = 25,
-										[22812] = 60,
-										[33831] = 180,
-										[5277] = 180,
-										[49206] = 180,
-										[46924] = 75,
-										[11129] = 120,
-										[54785] = 45,
-										[49222] = 60,
-										[30823] = 60,
-										[17877] = 15,
-										[64044] = 90,
-										[23989] = 180,
-										[6552] = 10,
-										[14185] = 300,
-										[32182] = 300,
-										[47476] = 60,
-										[50274] = 12,
-										[30283] = 20,
-										[20252] = 20,
-										[5730] = 20,
-										[51052] = 120,
-										[3045] = 180,
-										[42950] = 20,
-										[60970] = 30,
-										[50433] = 10,
-										[1766] = 10,
-										[6940] = 96,
-										[50318] = 60,
-										[47528] = 10,
-										[12042] = 106,
-										[29166] = 180,
-										[871] = 120,
-										[49576] = 25,
-										[19647] = 24,
-										[49203] = 60,
-										[5484] = 32,
-										[59752] = 120,
-										[48707] = 45,
-										[31224] = 70,
-										[50541] = 60,
-										[51533] = 120,
-										[57994] = 5,
-										[53426] = 180,
-										[61685] = 25,
-										[44572] = 30,
-										[15487] = 45,
-										[2825] = 300,
-										[50271] = 10,
-										[2094] = 120,
-										[32379] = 10,
-										[48505] = 60,
-										[61336] = 180,
-										[20066] = 60,
-										[12043] = 90,
-										[2983] = 60,
-										[53478] = 360,
-										[26297] = 180,
-										[72] = 12,
-										[10890] = 23,
-										[31935] = 15,
-										[19574] = 90,
-										[31821] = 120,
-										[20594] = 120,
-										[10278] = 180,
-										[12975] = 180,
-										[51514] = 35,
-										[51490] = 35,
-										[33206] = 180,
-										[4167] = 40,
-										[50613] = 120,
-										[23920] = 9,
-										[31661] = 17,
-										[11958] = 384,
-										[10308] = 40,
-										[47585] = 75,
-										[642] = 300,
-										[55709] = 480,
-										[45438] = 300,
-										[12472] = 144,
-										[10060] = 120,
-										[66] = 132,
-										[53201] = 60,
-										[34490] = 20,
-										[53351] = 10,
-										[2484] = 15,
-										[100] = 15,
-										[676] = 60,
-										[8177] = 14,
-										[19503] = 30,
-										[16166] = 180,
-										[48792] = 180,
-										[1044] = 25,
-										[53271] = 35,
-										[19386] = 54,
-										[12809] = 30,
-										[19263] = 120,
-										[16979] = 14,
-										[48020] = 26,
-										[58984] = 120,
-										[46968] = 17,
-										[11732] = 120,
-										[2139] = 24,
-										[36554] = 24,
-										[42292] = 120,
-										[50245] = 40,
-										[50519] = 60,
-									},
-									["text"] = {
-										["enabled"] = false,
-										["font"] = "Expressway",
-										["flag"] = "OUTLINE",
-										["yOffset"] = 0,
-										["xOffset"] = 0,
-										["size"] = 12,
-									},
-									["icons"] = {
-										["perRow"] = 3,
-										["direction"] = "TOP",
-										["trinketOnTop"] = false,
-										["sorting"] = "durationAsc",
-										["maxRows"] = 2,
-										["spacing"] = 4,
-										["borderCustomColor"] = {
-											0, -- [1]
-											0, -- [2]
-											0, -- [3]
-										},
-										["animateFadeOut"] = false,
-										["throttle"] = 0.05,
-										["borderColor"] = false,
-										["size"] = 26,
-									},
 									["header"] = {
 										["relativeTo"] = "LEFT",
 										["point"] = "RIGHT",
@@ -530,87 +370,247 @@ CrokUI:LoadData({
 										["level"] = 35,
 										["yOffset"] = 0,
 									},
+									["cooldownFill"] = {
+										["enabled"] = false,
+										["direction"] = "LEFT",
+										["reversed"] = false,
+									},
+									["text"] = {
+										["enabled"] = false,
+										["font"] = "Expressway",
+										["flag"] = "OUTLINE",
+										["size"] = 12,
+										["xOffset"] = 0,
+										["yOffset"] = 0,
+									},
+									["icons"] = {
+										["perRow"] = 3,
+										["direction"] = "TOP",
+										["trinketOnTop"] = false,
+										["size"] = 26,
+										["maxRows"] = 2,
+										["borderColor"] = false,
+										["spacing"] = 4,
+										["throttle"] = 0.05,
+										["animateFadeOut"] = false,
+										["borderCustomColor"] = {
+											0, -- [1]
+											0, -- [2]
+											0, -- [3]
+										},
+										["sorting"] = "durationAsc",
+									},
+									["spellList"] = {
+										[6789] = 120,
+										[50519] = 60,
+										[54706] = 40,
+										[49376] = 28,
+										[7744] = 120,
+										[50285] = 40,
+										[42292] = 120,
+										[16190] = 180,
+										[64382] = 90,
+										[36554] = 24,
+										[11113] = 15,
+										[11876] = 120,
+										[53476] = 30,
+										[53480] = 60,
+										[49039] = 120,
+										[30823] = 60,
+										[14185] = 300,
+										[20589] = 90,
+										[51722] = 60,
+										[46968] = 17,
+										[5730] = 20,
+										[48020] = 26,
+										[33831] = 180,
+										[5277] = 180,
+										[49206] = 180,
+										[46924] = 75,
+										[11129] = 120,
+										[16979] = 14,
+										[49222] = 60,
+										[19647] = 24,
+										[12809] = 30,
+										[19386] = 54,
+										[53271] = 35,
+										[6552] = 10,
+										[50516] = 17,
+										[32182] = 300,
+										[47476] = 60,
+										[26090] = 30,
+										[30283] = 20,
+										[20252] = 20,
+										[33395] = 25,
+										[51052] = 120,
+										[53426] = 180,
+										[48792] = 180,
+										[60970] = 30,
+										[50433] = 10,
+										[1766] = 10,
+										[6940] = 96,
+										[50318] = 60,
+										[22812] = 60,
+										[12042] = 106,
+										[29166] = 180,
+										[871] = 120,
+										[49576] = 25,
+										[53517] = 180,
+										[49203] = 60,
+										[5484] = 32,
+										[59752] = 120,
+										[17877] = 15,
+										[61685] = 25,
+										[44572] = 30,
+										[15487] = 45,
+										[57994] = 5,
+										[3045] = 180,
+										[31224] = 70,
+										[2825] = 300,
+										[23989] = 180,
+										[61336] = 180,
+										[50271] = 10,
+										[2094] = 120,
+										[32379] = 10,
+										[48505] = 60,
+										[50541] = 60,
+										[20066] = 60,
+										[12043] = 90,
+										[53351] = 10,
+										[53478] = 360,
+										[26297] = 180,
+										[72] = 12,
+										[34490] = 20,
+										[53201] = 60,
+										[19574] = 90,
+										[66] = 132,
+										[20594] = 120,
+										[10278] = 180,
+										[11958] = 384,
+										[10308] = 40,
+										[51490] = 35,
+										[33206] = 180,
+										[4167] = 40,
+										[50613] = 120,
+										[55709] = 480,
+										[31661] = 17,
+										[51514] = 35,
+										[12975] = 180,
+										[23920] = 9,
+										[642] = 300,
+										[47585] = 75,
+										[45438] = 300,
+										[12472] = 144,
+										[10060] = 120,
+										[31821] = 120,
+										[31935] = 15,
+										[10890] = 23,
+										[2983] = 60,
+										[2484] = 15,
+										[100] = 15,
+										[676] = 60,
+										[8177] = 14,
+										[19503] = 30,
+										[16166] = 180,
+										[42950] = 20,
+										[1044] = 25,
+										[51533] = 120,
+										[64044] = 90,
+										[48707] = 45,
+										[19263] = 120,
+										[54785] = 45,
+										[47528] = 10,
+										[58984] = 120,
+										[50274] = 12,
+										[11732] = 120,
+										[2139] = 24,
+										[5211] = 50,
+										[7812] = 60,
+										[50245] = 40,
+										[1856] = 120,
+									},
 								},
 							},
-							["ClassificationIcons"] = {
-								["Players"] = {
-									["affiliations"] = {
-										["FRIENDLY_PLAYER"] = {
-											["classes"] = {
-												["HUNTER"] = {
-													["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-												},
-												["WARRIOR"] = {
-													["texture"] = "Interface\\Icons\\inv_sword_27",
-												},
-												["PALADIN"] = {
-													["texture"] = "Interface\\Icons\\inv_hammer_01",
-												},
-												["MAGE"] = {
-													["texture"] = "Interface\\Icons\\inv_staff_13",
-												},
-												["PRIEST"] = {
-													["texture"] = "Interface\\Icons\\inv_staff_30",
-												},
-												["WARLOCK"] = {
-													["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-												},
-												["DRUID"] = {
-													["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
-												},
-												["ROGUE"] = {
-													["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-												},
-												["SHAMAN"] = {
-													["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-												},
-											},
+							["NameLevel"] = {
+								["ENEMY_NPC"] = {
+									["Name"] = {
+										["enabled"] = false,
+										["yOffset"] = 0,
+										["xOffset"] = 0,
+										["reactionColor"] = false,
+										["color"] = {
+											1, -- [1]
+											1, -- [2]
+											1, -- [3]
 										},
-										["ENEMY_PLAYER"] = {
-											["classes"] = {
-												["DEATHKNIGHT"] = {
-													["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
-												},
-												["WARRIOR"] = {
-													["texture"] = "Interface\\Icons\\inv_sword_27",
-												},
-												["PALADIN"] = {
-													["texture"] = "Interface\\Icons\\inv_hammer_01",
-												},
-												["MAGE"] = {
-													["texture"] = "Interface\\Icons\\inv_staff_13",
-												},
-												["PRIEST"] = {
-													["texture"] = "Interface\\Icons\\inv_staff_30",
-												},
-												["WARLOCK"] = {
-													["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-												},
-												["ROGUE"] = {
-													["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-												},
-												["DRUID"] = {
-													["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
-												},
-												["SHAMAN"] = {
-													["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-												},
-												["HUNTER"] = {
-													["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-												},
-											},
-											["frameLevel"] = 100,
-											["height"] = 24,
-											["points"] = {
-												["relativeTo"] = "RIGHT",
-												["point"] = "LEFT",
-												["parent"] = "ElvUF_Target",
-												["xOffset"] = -12,
-												["yOffset"] = 0,
-											},
-											["backdrop"] = false,
-											["width"] = 24,
+										["customColor"] = false,
+									},
+									["Level"] = {
+										["enabled"] = false,
+										["yOffset"] = 0,
+										["classColor"] = false,
+										["xOffset"] = 0,
+										["reactionColor"] = false,
+										["color"] = {
+											1, -- [1]
+											1, -- [2]
+											1, -- [3]
 										},
+										["customColor"] = false,
+									},
+								},
+								["ENEMY_PLAYER"] = {
+									["Name"] = {
+										["enabled"] = false,
+										["yOffset"] = 0,
+										["xOffset"] = 0,
+										["reactionColor"] = false,
+										["color"] = {
+											1, -- [1]
+											1, -- [2]
+											1, -- [3]
+										},
+										["customColor"] = false,
+									},
+									["Level"] = {
+										["enabled"] = false,
+										["yOffset"] = 0,
+										["classColor"] = false,
+										["xOffset"] = 0,
+										["reactionColor"] = false,
+										["color"] = {
+											1, -- [1]
+											1, -- [2]
+											1, -- [3]
+										},
+										["customColor"] = false,
+									},
+								},
+								["FRIENDLY_NPC"] = {
+									["Name"] = {
+										["enabled"] = false,
+										["yOffset"] = 0,
+										["xOffset"] = 0,
+										["reactionColor"] = false,
+										["color"] = {
+											1, -- [1]
+											1, -- [2]
+											1, -- [3]
+										},
+										["customColor"] = false,
+									},
+									["Level"] = {
+										["enabled"] = false,
+										["yOffset"] = 0,
+										["classColor"] = false,
+										["xOffset"] = 0,
+										["reactionColor"] = false,
+										["color"] = {
+											1, -- [1]
+											1, -- [2]
+											1, -- [3]
+										},
+										["customColor"] = false,
 									},
 								},
 							},
@@ -630,6 +630,9 @@ CrokUI:LoadData({
 											["selectedSection"] = 1,
 											["sections"] = {
 												{
+													["ignoreList"] = {
+													},
+													["collectionMethod"] = "",
 													["title"] = {
 														["enabled"] = false,
 														["relativeTo"] = "TOPLEFT",
@@ -646,10 +649,18 @@ CrokUI:LoadData({
 														["xOffset"] = 0,
 														["size"] = 13,
 													},
-													["collectionMethod"] = "",
-													["ignoreList"] = {
-													},
 													["sortMethod"] = "",
+													["icon"] = {
+														["enabled"] = false,
+														["relativeTo"] = "BOTTOMLEFT",
+														["point"] = "BOTTOMRIGHT",
+														["texture"] = "Interface\\Icons\\INV_Potion_93",
+														["xOffset"] = 0,
+														["yOffset"] = 0,
+														["toText"] = true,
+														["size"] = 16,
+													},
+													["length"] = 999,
 													["minimize"] = {
 														["enabled"] = false,
 														["lineColor"] = {
@@ -658,17 +669,6 @@ CrokUI:LoadData({
 															1, -- [3]
 															0.5, -- [4]
 														},
-													},
-													["length"] = 999,
-													["icon"] = {
-														["enabled"] = false,
-														["relativeTo"] = "BOTTOMLEFT",
-														["point"] = "BOTTOMRIGHT",
-														["size"] = 16,
-														["xOffset"] = 0,
-														["toText"] = true,
-														["yOffset"] = 0,
-														["texture"] = "Interface\\Icons\\INV_Potion_93",
 													},
 													["yOffset"] = 0,
 												}, -- [1]
@@ -691,9 +691,9 @@ CrokUI:LoadData({
 														["YELL"] = true,
 														["BATTLEGROUND"] = false,
 														["RAID"] = false,
-														["ALL"] = false,
-														["SAY"] = false,
 														["OTHER"] = false,
+														["SAY"] = false,
+														["ALL"] = false,
 														["WHISPER"] = false,
 													},
 												}, -- [1]
@@ -701,92 +701,92 @@ CrokUI:LoadData({
 										}, -- [1]
 										nil, -- [2]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [3]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [4]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [5]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [6]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [7]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [8]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [9]
 										{
+											["selectedRule"] = 1,
 											["rules"] = {
 												{
 													["terms"] = "",
-													["blacklist"] = true,
 													["types"] = {
 													},
+													["blacklist"] = true,
 												}, -- [1]
 											},
-											["selectedRule"] = 1,
 										}, -- [10]
 									},
 								},
@@ -798,10 +798,10 @@ CrokUI:LoadData({
 									["target"] = {
 										["enabled"] = false,
 										["spellnamePoint"] = "LEFT",
-										["barWidth"] = 0,
-										["iconXoffset"] = 8,
+										["spelltimePoint"] = "RIGHT",
+										["spellnameYOffset"] = 0,
 										["spelltimeYOffset"] = 0,
-										["spellnameRelativeTo"] = "LEFT",
+										["iconXoffset"] = 8,
 										["bounce"] = true,
 										["spelltimeHide"] = false,
 										["spelltimeXOffset"] = 0,
@@ -810,16 +810,16 @@ CrokUI:LoadData({
 										["bounceFlipStartPos"] = false,
 										["spelltimeRelativeTo"] = "RIGHT",
 										["iconSize"] = 24,
-										["spellnameYOffset"] = 0,
-										["spelltimePoint"] = "RIGHT",
+										["spellnameRelativeTo"] = "LEFT",
+										["barWidth"] = 0,
 									},
 									["pet"] = {
 										["enabled"] = false,
 										["spellnamePoint"] = "LEFT",
-										["barWidth"] = 0,
-										["iconXoffset"] = 8,
+										["spelltimePoint"] = "RIGHT",
+										["spellnameYOffset"] = 0,
 										["spelltimeYOffset"] = 0,
-										["spellnameRelativeTo"] = "LEFT",
+										["iconXoffset"] = 8,
 										["bounce"] = true,
 										["spelltimeHide"] = false,
 										["spelltimeXOffset"] = 0,
@@ -828,16 +828,16 @@ CrokUI:LoadData({
 										["bounceFlipStartPos"] = false,
 										["spelltimeRelativeTo"] = "RIGHT",
 										["iconSize"] = 24,
-										["spellnameYOffset"] = 0,
-										["spelltimePoint"] = "RIGHT",
+										["spellnameRelativeTo"] = "LEFT",
+										["barWidth"] = 0,
 									},
 									["focus"] = {
 										["enabled"] = false,
 										["spellnamePoint"] = "LEFT",
-										["barWidth"] = 0,
-										["iconXoffset"] = 8,
+										["spelltimePoint"] = "RIGHT",
+										["spellnameYOffset"] = 0,
 										["spelltimeYOffset"] = 0,
-										["spellnameRelativeTo"] = "LEFT",
+										["iconXoffset"] = 8,
 										["bounce"] = true,
 										["spelltimeHide"] = false,
 										["spelltimeXOffset"] = 0,
@@ -846,8 +846,8 @@ CrokUI:LoadData({
 										["bounceFlipStartPos"] = false,
 										["spelltimeRelativeTo"] = "RIGHT",
 										["iconSize"] = 24,
-										["spellnameYOffset"] = 0,
-										["spelltimePoint"] = "RIGHT",
+										["spellnameRelativeTo"] = "LEFT",
+										["barWidth"] = 0,
 									},
 								},
 							},
@@ -868,38 +868,38 @@ CrokUI:LoadData({
 										["flags"] = {
 											["BLOCK"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 0.75,
 												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 											["ABSORB"] = {
 												["customAnimation"] = "",
+												["animationsByFlag"] = false,
 												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["GLANCING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["RESIST"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["CRUSHING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 1.25,
-												["animationsByFlag"] = false,
 												["animation"] = "fountain",
 											},
 											["CRITICAL"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 1.25,
 												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["RESIST"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
+												["animation"] = "fountain",
+											},
+											["CRUSHING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["GLANCING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 										},
@@ -971,7 +971,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["BUFF"] = {
+											["PARRY"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -982,7 +982,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["DEBUFF"] = {
+											["RESIST"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1048,7 +1048,7 @@ CrokUI:LoadData({
 													240, -- [3]
 												},
 											},
-											["RESIST"] = {
+											["DEBUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1070,7 +1070,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["PARRY"] = {
+											["BUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1082,8 +1082,7 @@ CrokUI:LoadData({
 												},
 											},
 										},
-										["blacklist"] = {
-										},
+										["textY"] = 24,
 										["school"] = {
 											{
 												179, -- [1]
@@ -1158,20 +1157,21 @@ CrokUI:LoadData({
 												128, -- [2]
 												255, -- [3]
 											},
-											[28] = {
-												153, -- [1]
-												212, -- [2]
-												111, -- [3]
-											},
 											[0] = {
 												255, -- [1]
 												255, -- [2]
 												255, -- [3]
 											},
+											[28] = {
+												153, -- [1]
+												212, -- [2]
+												111, -- [3]
+											},
 										},
 										["iconPosition"] = "before",
 										["textRelativeTo"] = "TOP",
-										["textY"] = 24,
+										["blacklist"] = {
+										},
 									},
 									["raid40"] = {
 										["fontSize"] = 18,
@@ -1188,38 +1188,38 @@ CrokUI:LoadData({
 										["flags"] = {
 											["BLOCK"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 0.75,
 												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 											["ABSORB"] = {
 												["customAnimation"] = "",
+												["animationsByFlag"] = false,
 												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["GLANCING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["RESIST"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["CRUSHING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 1.25,
-												["animationsByFlag"] = false,
 												["animation"] = "fountain",
 											},
 											["CRITICAL"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 1.25,
 												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["RESIST"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
+												["animation"] = "fountain",
+											},
+											["CRUSHING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["GLANCING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 										},
@@ -1291,7 +1291,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["BUFF"] = {
+											["PARRY"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1302,7 +1302,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["DEBUFF"] = {
+											["RESIST"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1368,7 +1368,7 @@ CrokUI:LoadData({
 													240, -- [3]
 												},
 											},
-											["RESIST"] = {
+											["DEBUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1390,7 +1390,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["PARRY"] = {
+											["BUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1402,8 +1402,7 @@ CrokUI:LoadData({
 												},
 											},
 										},
-										["blacklist"] = {
-										},
+										["textY"] = 24,
 										["school"] = {
 											{
 												179, -- [1]
@@ -1478,20 +1477,21 @@ CrokUI:LoadData({
 												128, -- [2]
 												255, -- [3]
 											},
-											[28] = {
-												153, -- [1]
-												212, -- [2]
-												111, -- [3]
-											},
 											[0] = {
 												255, -- [1]
 												255, -- [2]
 												255, -- [3]
 											},
+											[28] = {
+												153, -- [1]
+												212, -- [2]
+												111, -- [3]
+											},
 										},
 										["iconPosition"] = "before",
 										["textRelativeTo"] = "TOP",
-										["textY"] = 24,
+										["blacklist"] = {
+										},
 									},
 									["focus"] = {
 										["fontSize"] = 18,
@@ -1508,38 +1508,38 @@ CrokUI:LoadData({
 										["flags"] = {
 											["BLOCK"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 0.75,
 												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 											["ABSORB"] = {
 												["customAnimation"] = "",
+												["animationsByFlag"] = false,
 												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["GLANCING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["RESIST"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["CRUSHING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 1.25,
-												["animationsByFlag"] = false,
 												["animation"] = "fountain",
 											},
 											["CRITICAL"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 1.25,
 												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["RESIST"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
+												["animation"] = "fountain",
+											},
+											["CRUSHING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["GLANCING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 										},
@@ -1611,7 +1611,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["BUFF"] = {
+											["PARRY"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1622,7 +1622,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["DEBUFF"] = {
+											["RESIST"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1688,7 +1688,7 @@ CrokUI:LoadData({
 													240, -- [3]
 												},
 											},
-											["RESIST"] = {
+											["DEBUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1710,7 +1710,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["PARRY"] = {
+											["BUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1722,8 +1722,7 @@ CrokUI:LoadData({
 												},
 											},
 										},
-										["blacklist"] = {
-										},
+										["textY"] = 24,
 										["school"] = {
 											{
 												179, -- [1]
@@ -1798,20 +1797,21 @@ CrokUI:LoadData({
 												128, -- [2]
 												255, -- [3]
 											},
-											[28] = {
-												153, -- [1]
-												212, -- [2]
-												111, -- [3]
-											},
 											[0] = {
 												255, -- [1]
 												255, -- [2]
 												255, -- [3]
 											},
+											[28] = {
+												153, -- [1]
+												212, -- [2]
+												111, -- [3]
+											},
 										},
 										["iconPosition"] = "before",
 										["textRelativeTo"] = "TOP",
-										["textY"] = 24,
+										["blacklist"] = {
+										},
 									},
 									["target"] = {
 										["fontSize"] = 18,
@@ -1828,38 +1828,38 @@ CrokUI:LoadData({
 										["flags"] = {
 											["BLOCK"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 0.75,
 												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 											["ABSORB"] = {
 												["customAnimation"] = "",
+												["animationsByFlag"] = false,
 												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["GLANCING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["RESIST"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["CRUSHING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 1.25,
-												["animationsByFlag"] = false,
 												["animation"] = "fountain",
 											},
 											["CRITICAL"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 1.25,
 												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["RESIST"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
+												["animation"] = "fountain",
+											},
+											["CRUSHING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["GLANCING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 										},
@@ -1931,7 +1931,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["BUFF"] = {
+											["PARRY"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -1942,7 +1942,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["DEBUFF"] = {
+											["RESIST"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2008,7 +2008,7 @@ CrokUI:LoadData({
 													240, -- [3]
 												},
 											},
-											["RESIST"] = {
+											["DEBUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2030,7 +2030,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["PARRY"] = {
+											["BUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2042,8 +2042,7 @@ CrokUI:LoadData({
 												},
 											},
 										},
-										["blacklist"] = {
-										},
+										["textY"] = 24,
 										["school"] = {
 											{
 												179, -- [1]
@@ -2118,20 +2117,21 @@ CrokUI:LoadData({
 												128, -- [2]
 												255, -- [3]
 											},
-											[28] = {
-												153, -- [1]
-												212, -- [2]
-												111, -- [3]
-											},
 											[0] = {
 												255, -- [1]
 												255, -- [2]
 												255, -- [3]
 											},
+											[28] = {
+												153, -- [1]
+												212, -- [2]
+												111, -- [3]
+											},
 										},
 										["iconPosition"] = "before",
 										["textRelativeTo"] = "TOP",
-										["textY"] = 24,
+										["blacklist"] = {
+										},
 									},
 									["raid"] = {
 										["fontSize"] = 18,
@@ -2148,38 +2148,38 @@ CrokUI:LoadData({
 										["flags"] = {
 											["BLOCK"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 0.75,
 												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 											["ABSORB"] = {
 												["customAnimation"] = "",
+												["animationsByFlag"] = false,
 												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["GLANCING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["RESIST"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["CRUSHING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 1.25,
-												["animationsByFlag"] = false,
 												["animation"] = "fountain",
 											},
 											["CRITICAL"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 1.25,
 												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["RESIST"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
+												["animation"] = "fountain",
+											},
+											["CRUSHING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["GLANCING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 										},
@@ -2251,7 +2251,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["BUFF"] = {
+											["PARRY"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2262,7 +2262,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["DEBUFF"] = {
+											["RESIST"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2328,7 +2328,7 @@ CrokUI:LoadData({
 													240, -- [3]
 												},
 											},
-											["RESIST"] = {
+											["DEBUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2350,7 +2350,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["PARRY"] = {
+											["BUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2362,8 +2362,7 @@ CrokUI:LoadData({
 												},
 											},
 										},
-										["blacklist"] = {
-										},
+										["textY"] = 24,
 										["school"] = {
 											{
 												179, -- [1]
@@ -2438,20 +2437,21 @@ CrokUI:LoadData({
 												128, -- [2]
 												255, -- [3]
 											},
-											[28] = {
-												153, -- [1]
-												212, -- [2]
-												111, -- [3]
-											},
 											[0] = {
 												255, -- [1]
 												255, -- [2]
 												255, -- [3]
 											},
+											[28] = {
+												153, -- [1]
+												212, -- [2]
+												111, -- [3]
+											},
 										},
 										["iconPosition"] = "before",
 										["textRelativeTo"] = "TOP",
-										["textY"] = 24,
+										["blacklist"] = {
+										},
 									},
 									["arena"] = {
 										["fontSize"] = 18,
@@ -2468,38 +2468,38 @@ CrokUI:LoadData({
 										["flags"] = {
 											["BLOCK"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 0.75,
 												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 											["ABSORB"] = {
 												["customAnimation"] = "",
+												["animationsByFlag"] = false,
 												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["GLANCING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["RESIST"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 0.75,
-												["animationsByFlag"] = false,
-												["animation"] = "fountain",
-											},
-											["CRUSHING"] = {
-												["customAnimation"] = "",
-												["fontMult"] = 1.25,
-												["animationsByFlag"] = false,
 												["animation"] = "fountain",
 											},
 											["CRITICAL"] = {
 												["customAnimation"] = "",
-												["fontMult"] = 1.25,
 												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["RESIST"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
+												["animation"] = "fountain",
+											},
+											["CRUSHING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 1.25,
+												["animation"] = "fountain",
+											},
+											["GLANCING"] = {
+												["customAnimation"] = "",
+												["animationsByFlag"] = false,
+												["fontMult"] = 0.75,
 												["animation"] = "fountain",
 											},
 										},
@@ -2571,7 +2571,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["BUFF"] = {
+											["PARRY"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2582,7 +2582,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["DEBUFF"] = {
+											["RESIST"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2648,7 +2648,7 @@ CrokUI:LoadData({
 													240, -- [3]
 												},
 											},
-											["RESIST"] = {
+											["DEBUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2670,7 +2670,7 @@ CrokUI:LoadData({
 													255, -- [3]
 												},
 											},
-											["PARRY"] = {
+											["BUFF"] = {
 												["tryToColorBySchool"] = false,
 												["disabled"] = false,
 												["animation"] = "fountain",
@@ -2682,8 +2682,7 @@ CrokUI:LoadData({
 												},
 											},
 										},
-										["blacklist"] = {
-										},
+										["textY"] = 24,
 										["school"] = {
 											{
 												179, -- [1]
@@ -2758,3683 +2757,177 @@ CrokUI:LoadData({
 												128, -- [2]
 												255, -- [3]
 											},
-											[28] = {
-												153, -- [1]
-												212, -- [2]
-												111, -- [3]
-											},
 											[0] = {
 												255, -- [1]
 												255, -- [2]
 												255, -- [3]
 											},
+											[28] = {
+												153, -- [1]
+												212, -- [2]
+												111, -- [3]
+											},
 										},
 										["iconPosition"] = "before",
 										["textRelativeTo"] = "TOP",
-										["textY"] = 24,
+										["blacklist"] = {
+										},
 									},
 								},
 							},
-							["ColorFilter"] = {
+							["DRTracker"] = {
 								["units"] = {
-									["tank"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
+									["target"] = {
+										["strengthIndicator"] = {
+											["colors"] = {
+												["neutral"] = {
+													0.85, -- [1]
+													0.77, -- [2]
+													0.36, -- [3]
 												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
 											},
 										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["targettargettarget"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["partytarget"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["party"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["raid40"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["focus"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["assisttarget"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["raid"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["tanktarget"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["focustarget"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["pet"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["partypet"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["targettarget"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
 									},
 									["player"] = {
-										["statusbars"] = {
-											["Castbar"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Power"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-									},
-									["pettarget"] = {
 										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
+										["relativeTo"] = "BOTTOMLEFT",
+										["typeBorders"] = false,
+										["growthDir"] = "RIGHT",
+										["iconsLimit"] = 3,
+										["yOffset"] = -36,
+										["point"] = "TOPLEFT",
+										["spacing"] = 4,
+										["iconSize"] = 24,
+										["noCdNumbers"] = false,
+										["strengthIndicator"] = {
+											["text"] = {
 												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["font"] = "Expressway",
+												["point"] = "TOP",
+												["y"] = -4,
+												["flag"] = "OUTLINE",
+												["relativeTo"] = "BOTTOM",
+												["x"] = 0,
+												["size"] = 12,
 											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
+											["colors"] = {
+												["good"] = {
+													0.29, -- [1]
+													0.6800000000000001, -- [2]
+													0.29, -- [3]
 												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["bad"] = {
+													0.78, -- [1]
+													0.25, -- [2]
+													0.25, -- [3]
+												},
+												["neutral"] = {
+													0.85, -- [1]
+													0.77, -- [2]
+													0.36, -- [3]
+												},
 											},
-											["Castbar"] = {
+											["box"] = {
 												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["point"] = "TOPLEFT",
+												["size"] = 12,
 											},
 										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["raidpet"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["boss"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
+										["xOffset"] = -4,
 									},
 									["arena"] = {
 										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
+										["relativeTo"] = "BOTTOMLEFT",
+										["typeBorders"] = false,
+										["growthDir"] = "RIGHT",
+										["iconsLimit"] = 3,
+										["yOffset"] = -36,
+										["point"] = "TOPLEFT",
+										["spacing"] = 4,
+										["iconSize"] = 24,
+										["noCdNumbers"] = false,
+										["strengthIndicator"] = {
+											["text"] = {
 												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["font"] = "Expressway",
+												["point"] = "TOP",
+												["y"] = -4,
+												["flag"] = "OUTLINE",
+												["relativeTo"] = "BOTTOM",
+												["x"] = 0,
+												["size"] = 12,
 											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
+											["colors"] = {
+												["good"] = {
+													0.29, -- [1]
+													0.6800000000000001, -- [2]
+													0.29, -- [3]
 												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["bad"] = {
+													0.78, -- [1]
+													0.25, -- [2]
+													0.25, -- [3]
+												},
+												["neutral"] = {
+													0.85, -- [1]
+													0.77, -- [2]
+													0.36, -- [3]
+												},
 											},
-											["Castbar"] = {
+											["box"] = {
 												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["point"] = "TOPLEFT",
+												["size"] = 12,
 											},
 										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
+										["xOffset"] = -4,
 									},
-									["assist"] = {
+									["focus"] = {
 										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Health"] = {
+										["relativeTo"] = "BOTTOMLEFT",
+										["typeBorders"] = false,
+										["growthDir"] = "RIGHT",
+										["iconsLimit"] = 3,
+										["yOffset"] = -36,
+										["point"] = "TOPLEFT",
+										["spacing"] = 4,
+										["iconSize"] = 24,
+										["noCdNumbers"] = false,
+										["strengthIndicator"] = {
+											["text"] = {
 												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
+												["font"] = "Expressway",
+												["point"] = "TOP",
+												["y"] = -4,
+												["flag"] = "OUTLINE",
+												["relativeTo"] = "BOTTOM",
+												["x"] = 0,
+												["size"] = 12,
+											},
+											["colors"] = {
+												["good"] = {
+													0.29, -- [1]
+													0.6800000000000001, -- [2]
+													0.29, -- [3]
 												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
+												["bad"] = {
+													0.78, -- [1]
+													0.25, -- [2]
+													0.25, -- [3]
+												},
+												["neutral"] = {
+													0.85, -- [1]
+													0.77, -- [2]
+													0.36, -- [3]
+												},
+											},
+											["box"] = {
+												["enabled"] = false,
+												["point"] = "TOPLEFT",
+												["size"] = 12,
 											},
 										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
-									},
-									["target"] = {
-										["enabled"] = false,
-										["selectedBar"] = "Health",
-										["infoPanelBorderAdapt"] = "Health",
-										["statusbars"] = {
-											["Power"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Health"] = {
-												["enabled"] = false,
-												["frequentUpdates"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["name"] = "New Tab",
-														["highlight"] = {
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-															},
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIcon"] = false,
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["size"] = 3,
-															},
-														},
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["conditions"] = "",
-														["enableColors"] = false,
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-											["Castbar"] = {
-												["enabled"] = false,
-												["tabs"] = {
-													{
-														["enabled"] = false,
-														["highlight"] = {
-															["glow"] = {
-																["enabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																	1, -- [4]
-																},
-																["castbarIconSize"] = 3,
-																["castbarIcon"] = false,
-																["size"] = 3,
-															},
-															["borders"] = {
-																["enabled"] = false,
-																["castbarIcon"] = false,
-																["classBarBorderEnabled"] = false,
-																["colors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["infoPanelBorderEnabled"] = false,
-																["overrideMode"] = "NONE",
-																["infoPanelBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["castbarIconColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-																["classBarBorderColors"] = {
-																	1, -- [1]
-																	1, -- [2]
-																	1, -- [3]
-																},
-															},
-														},
-														["name"] = "New Tab",
-														["enableColors"] = false,
-														["conditions"] = "",
-														["colors"] = {
-															1, -- [1]
-															1, -- [2]
-															1, -- [3]
-														},
-														["flash"] = {
-															["enabled"] = false,
-															["colors"] = {
-																1, -- [1]
-																1, -- [2]
-																1, -- [3]
-																1, -- [4]
-															},
-															["speed"] = 0.5,
-														},
-													}, -- [1]
-												},
-												["frequentUpdates"] = false,
-												["events"] = "",
-												["selectedTab"] = 1,
-												["updateThrottle"] = 0.1,
-											},
-										},
-										["glowPriority"] = "Health",
-										["bordersPriority"] = "Health",
-										["classBarBorderAdapt"] = "Health",
+										["xOffset"] = -4,
 									},
 								},
 							},
@@ -6461,26 +2954,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
 												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["direction"] = "TOP",
 												["trinketOnTop"] = false,
-												["sorting"] = "durationAsc",
+												["size"] = 26,
 												["maxRows"] = 2,
+												["borderColor"] = false,
 												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 											},
 										},
 										["raid40"] = {
@@ -6503,26 +2996,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
 												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["direction"] = "TOP",
 												["trinketOnTop"] = false,
-												["sorting"] = "durationAsc",
+												["size"] = 26,
 												["maxRows"] = 2,
+												["borderColor"] = false,
 												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 											},
 										},
 										["focus"] = {
@@ -6545,26 +3038,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
 												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["direction"] = "TOP",
 												["trinketOnTop"] = false,
-												["sorting"] = "durationAsc",
+												["size"] = 26,
 												["maxRows"] = 2,
+												["borderColor"] = false,
 												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 											},
 										},
 										["raid"] = {
@@ -6587,68 +3080,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
 												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["direction"] = "TOP",
 												["trinketOnTop"] = false,
-												["sorting"] = "durationAsc",
+												["size"] = 26,
 												["maxRows"] = 2,
+												["borderColor"] = false,
 												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
-												["size"] = 26,
-											},
-										},
-										["arena"] = {
-											["enabled"] = false,
-											["header"] = {
-												["relativeTo"] = "LEFT",
-												["point"] = "RIGHT",
-												["xOffset"] = -4,
-												["level"] = 35,
-												["strata"] = "LOW",
-												["yOffset"] = 0,
-											},
-											["cooldownFill"] = {
-												["enabled"] = false,
-												["direction"] = "LEFT",
-												["classic"] = false,
-												["reversed"] = false,
-											},
-											["text"] = {
-												["enabled"] = false,
-												["font"] = "Expressway",
-												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
-												["size"] = 12,
-											},
-											["icons"] = {
-												["perRow"] = 3,
-												["direction"] = "TOP",
-												["trinketOnTop"] = false,
 												["sorting"] = "durationAsc",
-												["maxRows"] = 2,
-												["spacing"] = 4,
-												["borderCustomColor"] = {
-													0, -- [1]
-													0, -- [2]
-													0, -- [3]
-												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
-												["size"] = 26,
 											},
 										},
 										["party"] = {
@@ -6671,26 +3122,68 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
 												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["direction"] = "TOP",
 												["trinketOnTop"] = false,
-												["sorting"] = "durationAsc",
+												["size"] = 26,
 												["maxRows"] = 2,
+												["borderColor"] = false,
 												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
+												["sorting"] = "durationAsc",
+											},
+										},
+										["arena"] = {
+											["enabled"] = false,
+											["header"] = {
+												["relativeTo"] = "LEFT",
+												["point"] = "RIGHT",
+												["xOffset"] = -4,
+												["level"] = 35,
+												["strata"] = "LOW",
+												["yOffset"] = 0,
+											},
+											["cooldownFill"] = {
+												["enabled"] = false,
+												["direction"] = "LEFT",
+												["classic"] = false,
+												["reversed"] = false,
+											},
+											["text"] = {
+												["enabled"] = false,
+												["font"] = "Expressway",
+												["flag"] = "OUTLINE",
+												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
+											},
+											["icons"] = {
+												["perRow"] = 3,
+												["direction"] = "TOP",
+												["trinketOnTop"] = false,
 												["size"] = 26,
+												["maxRows"] = 2,
+												["borderColor"] = false,
+												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
+												["borderCustomColor"] = {
+													0, -- [1]
+													0, -- [2]
+													0, -- [3]
+												},
+												["sorting"] = "durationAsc",
 											},
 										},
 									},
@@ -6699,132 +3192,132 @@ CrokUI:LoadData({
 									["selectedSpell"] = "",
 									["spellList"] = {
 										[6789] = 120,
-										[7744] = 120,
+										[50519] = 60,
 										[54706] = 40,
 										[49376] = 28,
-										[1856] = 120,
-										[64382] = 90,
-										[53480] = 60,
-										[16190] = 180,
+										[7744] = 120,
 										[50285] = 40,
-										[51722] = 60,
+										[42292] = 120,
+										[16190] = 180,
+										[64382] = 90,
+										[36554] = 24,
 										[11113] = 15,
 										[11876] = 120,
 										[53476] = 30,
-										[7812] = 60,
+										[53480] = 60,
 										[49039] = 120,
-										[53517] = 180,
-										[50516] = 17,
+										[30823] = 60,
+										[14185] = 300,
 										[20589] = 90,
-										[5211] = 50,
-										[26090] = 30,
-										[33395] = 25,
-										[22812] = 60,
+										[51722] = 60,
+										[46968] = 17,
+										[5730] = 20,
+										[48020] = 26,
 										[33831] = 180,
 										[5277] = 180,
 										[49206] = 180,
 										[46924] = 75,
 										[11129] = 120,
-										[54785] = 45,
+										[16979] = 14,
 										[49222] = 60,
-										[30823] = 60,
-										[17877] = 15,
-										[64044] = 90,
-										[23989] = 180,
+										[19647] = 24,
+										[12809] = 30,
+										[19386] = 54,
+										[53271] = 35,
 										[6552] = 10,
-										[14185] = 300,
+										[50516] = 17,
 										[32182] = 300,
 										[47476] = 60,
-										[50274] = 12,
+										[26090] = 30,
 										[30283] = 20,
 										[20252] = 20,
-										[5730] = 20,
+										[33395] = 25,
 										[51052] = 120,
-										[3045] = 180,
-										[42950] = 20,
+										[53426] = 180,
+										[48792] = 180,
 										[60970] = 30,
 										[50433] = 10,
 										[1766] = 10,
 										[6940] = 96,
 										[50318] = 60,
-										[47528] = 10,
+										[22812] = 60,
 										[12042] = 106,
 										[29166] = 180,
 										[871] = 120,
 										[49576] = 25,
-										[19647] = 24,
+										[53517] = 180,
 										[49203] = 60,
 										[5484] = 32,
 										[59752] = 120,
-										[48707] = 45,
-										[31224] = 70,
-										[50541] = 60,
-										[51533] = 120,
-										[57994] = 5,
-										[53426] = 180,
+										[17877] = 15,
 										[61685] = 25,
 										[44572] = 30,
 										[15487] = 45,
+										[57994] = 5,
+										[3045] = 180,
+										[31224] = 70,
 										[2825] = 300,
+										[23989] = 180,
+										[61336] = 180,
 										[50271] = 10,
 										[2094] = 120,
 										[32379] = 10,
 										[48505] = 60,
-										[61336] = 180,
+										[50541] = 60,
 										[20066] = 60,
 										[12043] = 90,
-										[2983] = 60,
+										[53351] = 10,
 										[53478] = 360,
 										[26297] = 180,
 										[72] = 12,
-										[10890] = 23,
-										[31935] = 15,
+										[34490] = 20,
+										[53201] = 60,
 										[19574] = 90,
-										[31821] = 120,
+										[66] = 132,
 										[20594] = 120,
 										[10278] = 180,
-										[12975] = 180,
-										[51514] = 35,
+										[11958] = 384,
+										[10308] = 40,
 										[51490] = 35,
 										[33206] = 180,
 										[4167] = 40,
 										[50613] = 120,
-										[23920] = 9,
-										[31661] = 17,
-										[11958] = 384,
-										[10308] = 40,
-										[47585] = 75,
-										[642] = 300,
 										[55709] = 480,
+										[31661] = 17,
+										[51514] = 35,
+										[12975] = 180,
+										[23920] = 9,
+										[642] = 300,
+										[47585] = 75,
 										[45438] = 300,
 										[12472] = 144,
 										[10060] = 120,
-										[66] = 132,
-										[53201] = 60,
-										[34490] = 20,
-										[53351] = 10,
+										[31821] = 120,
+										[31935] = 15,
+										[10890] = 23,
+										[2983] = 60,
 										[2484] = 15,
 										[100] = 15,
 										[676] = 60,
 										[8177] = 14,
 										[19503] = 30,
 										[16166] = 180,
-										[48792] = 180,
+										[42950] = 20,
 										[1044] = 25,
-										[53271] = 35,
-										[19386] = 54,
-										[12809] = 30,
+										[51533] = 120,
+										[64044] = 90,
+										[48707] = 45,
 										[19263] = 120,
-										[16979] = 14,
-										[48020] = 26,
+										[54785] = 45,
+										[47528] = 10,
 										[58984] = 120,
-										[46968] = 17,
+										[50274] = 12,
 										[11732] = 120,
 										[2139] = 24,
-										[36554] = 24,
-										[42292] = 120,
+										[5211] = 50,
+										[7812] = 60,
 										[50245] = 40,
-										[50519] = 60,
+										[1856] = 120,
 									},
 									["highlightedSpells"] = {
 									},
@@ -6849,26 +3342,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["size"] = 12,
-												["xOffset"] = 0,
 												["yOffset"] = 0,
+												["xOffset"] = 0,
+												["size"] = 12,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["animateFadeOut"] = false,
 												["trinketOnTop"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 												["maxRows"] = 2,
-												["spacing"] = 4,
-												["borderColor"] = false,
-												["throttle"] = 0.05,
-												["direction"] = "TOP",
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["sorting"] = "durationAsc",
+												["spacing"] = 4,
+												["direction"] = "TOP",
+												["throttle"] = 0.05,
+												["borderColor"] = false,
+												["size"] = 26,
 											},
 										},
 										["raid40"] = {
@@ -6891,26 +3384,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["size"] = 12,
-												["xOffset"] = 0,
 												["yOffset"] = 0,
+												["xOffset"] = 0,
+												["size"] = 12,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["animateFadeOut"] = false,
 												["trinketOnTop"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 												["maxRows"] = 2,
-												["spacing"] = 4,
-												["borderColor"] = false,
-												["throttle"] = 0.05,
-												["direction"] = "TOP",
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["sorting"] = "durationAsc",
+												["spacing"] = 4,
+												["direction"] = "TOP",
+												["throttle"] = 0.05,
+												["borderColor"] = false,
+												["size"] = 26,
 											},
 										},
 										["focus"] = {
@@ -6933,26 +3426,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["size"] = 12,
-												["xOffset"] = 0,
 												["yOffset"] = 0,
+												["xOffset"] = 0,
+												["size"] = 12,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["animateFadeOut"] = false,
 												["trinketOnTop"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 												["maxRows"] = 2,
-												["spacing"] = 4,
-												["borderColor"] = false,
-												["throttle"] = 0.05,
-												["direction"] = "TOP",
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["sorting"] = "durationAsc",
+												["spacing"] = 4,
+												["direction"] = "TOP",
+												["throttle"] = 0.05,
+												["borderColor"] = false,
+												["size"] = 26,
 											},
 										},
 										["target"] = {
@@ -6975,26 +3468,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["yOffset"] = 0,
-												["xOffset"] = 0,
 												["size"] = 12,
+												["xOffset"] = 0,
+												["yOffset"] = 0,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["direction"] = "TOP",
 												["trinketOnTop"] = false,
-												["sorting"] = "durationAsc",
+												["size"] = 26,
 												["maxRows"] = 2,
+												["borderColor"] = false,
 												["spacing"] = 4,
+												["throttle"] = 0.05,
+												["animateFadeOut"] = false,
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["animateFadeOut"] = false,
-												["throttle"] = 0.05,
-												["borderColor"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 											},
 										},
 										["raid"] = {
@@ -7017,68 +3510,26 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["size"] = 12,
-												["xOffset"] = 0,
 												["yOffset"] = 0,
+												["xOffset"] = 0,
+												["size"] = 12,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["animateFadeOut"] = false,
 												["trinketOnTop"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 												["maxRows"] = 2,
-												["spacing"] = 4,
-												["borderColor"] = false,
-												["throttle"] = 0.05,
-												["direction"] = "TOP",
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
-												["sorting"] = "durationAsc",
-											},
-										},
-										["party"] = {
-											["enabled"] = false,
-											["header"] = {
-												["relativeTo"] = "LEFT",
-												["point"] = "RIGHT",
-												["xOffset"] = -4,
-												["level"] = 35,
-												["strata"] = "LOW",
-												["yOffset"] = 0,
-											},
-											["cooldownFill"] = {
-												["enabled"] = false,
-												["direction"] = "LEFT",
-												["classic"] = false,
-												["reversed"] = false,
-											},
-											["text"] = {
-												["enabled"] = false,
-												["font"] = "Expressway",
-												["flag"] = "OUTLINE",
-												["size"] = 12,
-												["xOffset"] = 0,
-												["yOffset"] = 0,
-											},
-											["icons"] = {
-												["perRow"] = 3,
-												["animateFadeOut"] = false,
-												["trinketOnTop"] = false,
-												["size"] = 26,
-												["maxRows"] = 2,
 												["spacing"] = 4,
-												["borderColor"] = false,
-												["throttle"] = 0.05,
 												["direction"] = "TOP",
-												["borderCustomColor"] = {
-													0, -- [1]
-													0, -- [2]
-													0, -- [3]
-												},
-												["sorting"] = "durationAsc",
+												["throttle"] = 0.05,
+												["borderColor"] = false,
+												["size"] = 26,
 											},
 										},
 										["arena"] = {
@@ -7101,26 +3552,68 @@ CrokUI:LoadData({
 												["enabled"] = false,
 												["font"] = "Expressway",
 												["flag"] = "OUTLINE",
-												["size"] = 12,
-												["xOffset"] = 0,
 												["yOffset"] = 0,
+												["xOffset"] = 0,
+												["size"] = 12,
 											},
 											["icons"] = {
 												["perRow"] = 3,
 												["animateFadeOut"] = false,
 												["trinketOnTop"] = false,
-												["size"] = 26,
+												["sorting"] = "durationAsc",
 												["maxRows"] = 2,
-												["spacing"] = 4,
-												["borderColor"] = false,
-												["throttle"] = 0.05,
-												["direction"] = "TOP",
 												["borderCustomColor"] = {
 													0, -- [1]
 													0, -- [2]
 													0, -- [3]
 												},
+												["spacing"] = 4,
+												["direction"] = "TOP",
+												["throttle"] = 0.05,
+												["borderColor"] = false,
+												["size"] = 26,
+											},
+										},
+										["party"] = {
+											["enabled"] = false,
+											["header"] = {
+												["relativeTo"] = "LEFT",
+												["point"] = "RIGHT",
+												["xOffset"] = -4,
+												["level"] = 35,
+												["strata"] = "LOW",
+												["yOffset"] = 0,
+											},
+											["cooldownFill"] = {
+												["enabled"] = false,
+												["direction"] = "LEFT",
+												["classic"] = false,
+												["reversed"] = false,
+											},
+											["text"] = {
+												["enabled"] = false,
+												["font"] = "Expressway",
+												["flag"] = "OUTLINE",
+												["yOffset"] = 0,
+												["xOffset"] = 0,
+												["size"] = 12,
+											},
+											["icons"] = {
+												["perRow"] = 3,
+												["animateFadeOut"] = false,
+												["trinketOnTop"] = false,
 												["sorting"] = "durationAsc",
+												["maxRows"] = 2,
+												["borderCustomColor"] = {
+													0, -- [1]
+													0, -- [2]
+													0, -- [3]
+												},
+												["spacing"] = 4,
+												["direction"] = "TOP",
+												["throttle"] = 0.05,
+												["borderColor"] = false,
+												["size"] = 26,
 											},
 										},
 									},
@@ -7130,7 +3623,7 @@ CrokUI:LoadData({
 								["units"] = {
 									["tank"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7138,10 +3631,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7149,10 +3642,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7160,10 +3653,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7171,10 +3664,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7182,7 +3675,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -7192,7 +3685,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7200,11 +3693,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7212,10 +3716,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -7223,72 +3778,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7296,13 +3789,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["targettargettarget"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7310,10 +3803,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7321,10 +3814,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7332,10 +3825,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7343,10 +3836,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7354,7 +3847,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -7364,7 +3857,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7372,11 +3865,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7384,10 +3888,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -7395,72 +3950,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7468,13 +3961,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["partytarget"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7482,10 +3975,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7493,10 +3986,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7504,10 +3997,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7515,10 +4008,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7526,7 +4019,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -7536,7 +4029,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7544,11 +4037,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7556,10 +4060,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -7567,72 +4122,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7640,13 +4133,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["party"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7654,10 +4147,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7665,10 +4158,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7676,10 +4169,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7687,10 +4180,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7698,7 +4191,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -7708,7 +4201,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7716,11 +4209,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7728,10 +4232,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -7739,72 +4294,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7812,13 +4305,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["raid40"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7826,10 +4319,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7837,10 +4330,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7848,10 +4341,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7859,10 +4352,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7870,7 +4363,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -7880,7 +4373,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7888,11 +4381,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7900,10 +4404,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -7911,72 +4466,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7984,13 +4477,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["focus"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -7998,10 +4491,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8009,10 +4502,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8020,10 +4513,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8031,10 +4524,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8042,7 +4535,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -8052,7 +4545,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8060,11 +4553,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8072,10 +4576,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -8083,72 +4638,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8156,13 +4649,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["assisttarget"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8170,10 +4663,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8181,10 +4674,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8192,10 +4685,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8203,10 +4696,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8214,7 +4707,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -8224,7 +4717,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8232,11 +4725,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8244,10 +4748,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -8255,72 +4810,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8328,13 +4821,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["raid"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8342,10 +4835,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8353,10 +4846,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8364,10 +4857,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8375,10 +4868,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8386,7 +4879,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -8396,7 +4889,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8404,11 +4897,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8416,10 +4920,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -8427,72 +4982,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8500,13 +4993,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["tanktarget"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8514,10 +5007,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8525,10 +5018,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8536,10 +5029,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8547,10 +5040,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8558,7 +5051,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -8568,7 +5061,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8576,11 +5069,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8588,10 +5092,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -8599,72 +5154,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8672,13 +5165,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["focustarget"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8686,10 +5179,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8697,10 +5190,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8708,10 +5201,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8719,10 +5212,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8730,7 +5223,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -8740,7 +5233,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8748,11 +5241,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8760,10 +5264,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -8771,72 +5326,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8844,13 +5337,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["pettarget"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8858,10 +5351,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8869,10 +5362,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8880,10 +5373,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8891,10 +5384,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8902,7 +5395,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -8912,7 +5405,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8920,11 +5413,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -8932,10 +5436,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -8943,72 +5498,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9016,13 +5509,13 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
 										},
 										["enableNPCs"] = false,
 									},
 									["player"] = {
 										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9030,10 +5523,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9041,10 +5534,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_sword_27",
 										},
 										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9052,10 +5545,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
 										},
 										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9063,10 +5556,10 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
 										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9074,7 +5567,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
 										["enableClasses"] = false,
 										["points"] = {
@@ -9084,7 +5577,7 @@ CrokUI:LoadData({
 											["yOffset"] = 0,
 										},
 										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9092,11 +5585,22 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
 										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0,
@@ -9104,10 +5608,61 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["flipIndicator"] = false,
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
-										["elite"] = {
+										["frameLevel"] = 65,
+										["ROGUE"] = {
 											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
 											["colorByType"] = false,
 											["texCoords"] = {
 												["top"] = 0.5,
@@ -9115,773 +5670,174 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
 											["flipIndicator"] = false,
 										},
 										["rareelite"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
 											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableNPCs"] = false,
-									},
-									["boss"] = {
-										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableClasses"] = false,
-										["points"] = {
-											["xOffset"] = -12,
-											["relativeTo"] = "RIGHT",
-											["point"] = "LEFT",
-											["yOffset"] = 0,
-										},
-										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["elite"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0.5,
-												["right"] = 0.5,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableNPCs"] = false,
-									},
-									["targettarget"] = {
-										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableClasses"] = false,
-										["points"] = {
-											["xOffset"] = -12,
-											["relativeTo"] = "RIGHT",
-											["point"] = "LEFT",
-											["yOffset"] = 0,
-										},
-										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["elite"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0.5,
-												["right"] = 0.5,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableNPCs"] = false,
-									},
-									["arena"] = {
-										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableClasses"] = false,
-										["points"] = {
-											["xOffset"] = -12,
-											["relativeTo"] = "RIGHT",
-											["point"] = "LEFT",
-											["yOffset"] = 0,
-										},
-										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["elite"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0.5,
-												["right"] = 0.5,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableNPCs"] = false,
-									},
-									["assist"] = {
-										["HUNTER"] = {
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARRIOR"] = {
-											["texture"] = "Interface\\Icons\\inv_sword_27",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PALADIN"] = {
-											["texture"] = "Interface\\Icons\\inv_hammer_01",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["MAGE"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_13",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rare"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enableClasses"] = false,
-										["points"] = {
-											["xOffset"] = -12,
-											["relativeTo"] = "RIGHT",
-											["point"] = "LEFT",
-											["yOffset"] = 0,
-										},
-										["DRUID"] = {
-											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["enabled"] = false,
-										["DEATHKNIGHT"] = {
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["elite"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0.5,
-												["right"] = 0.5,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\WorldMap\\Skull_64",
-										},
-										["frameLevel"] = 65,
-										["ROGUE"] = {
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["backdrop"] = false,
-										["selectedEnemyType"] = "elite",
-										["frameRotation"] = 0,
-										["width"] = 24,
-										["frameStrata"] = "LOW",
-										["worldboss"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["WARLOCK"] = {
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["PRIEST"] = {
-											["texture"] = "Interface\\Icons\\inv_staff_30",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["height"] = 24,
-										["SHAMAN"] = {
-											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
-										},
-										["rareelite"] = {
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["flipIndicator"] = false,
 										},
 										["enableNPCs"] = false,
 									},
 									["target"] = {
 										["DEATHKNIGHT"] = {
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["WARRIOR"] = {
+											["texture"] = "Interface\\Icons\\inv_sword_27",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["PALADIN"] = {
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["MAGE"] = {
+											["texture"] = "Interface\\Icons\\inv_staff_13",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["SHAMAN"] = {
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["rare"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["elite"] = {
+											["texCoords"] = {
+												["top"] = 0.5,
+												["right"] = 0.5,
+											},
+										},
+										["HUNTER"] = {
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["WARLOCK"] = {
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["DRUID"] = {
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["PRIEST"] = {
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["worldboss"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["rareelite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["ROGUE"] = {
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+									},
+									["assist"] = {
+										["HUNTER"] = {
 											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
@@ -9890,7 +5846,7 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
 										},
 										["WARRIOR"] = {
 											["flipIndicator"] = false,
@@ -9925,17 +5881,6 @@ CrokUI:LoadData({
 											},
 											["texture"] = "Interface\\Icons\\inv_staff_13",
 										},
-										["ROGUE"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
-										},
 										["rare"] = {
 											["flipIndicator"] = false,
 											["colorByType"] = false,
@@ -9947,55 +5892,12 @@ CrokUI:LoadData({
 											},
 											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
 										},
-										["elite"] = {
-											["texCoords"] = {
-												["top"] = 0.5,
-												["right"] = 0.5,
-											},
-										},
-										["HUNTER"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
-										},
-										["WARLOCK"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
-										},
-										["worldboss"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\WorldMap\\Skull_64Red",
-										},
-										["PRIEST"] = {
-											["flipIndicator"] = false,
-											["colorByType"] = false,
-											["texCoords"] = {
-												["top"] = 0,
-												["right"] = 1,
-												["left"] = 0,
-												["bottom"] = 1,
-											},
-											["texture"] = "Interface\\Icons\\inv_staff_30",
+										["enableClasses"] = false,
+										["points"] = {
+											["xOffset"] = -12,
+											["relativeTo"] = "RIGHT",
+											["point"] = "LEFT",
+											["yOffset"] = 0,
 										},
 										["DRUID"] = {
 											["flipIndicator"] = false,
@@ -10008,7 +5910,7 @@ CrokUI:LoadData({
 											},
 											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
 										},
-										["rareelite"] = {
+										["DEATHKNIGHT"] = {
 											["flipIndicator"] = false,
 											["colorByType"] = false,
 											["texCoords"] = {
@@ -10017,8 +5919,9 @@ CrokUI:LoadData({
 												["left"] = 0,
 												["bottom"] = 1,
 											},
-											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
 										},
+										["enabled"] = false,
 										["SHAMAN"] = {
 											["flipIndicator"] = false,
 											["colorByType"] = false,
@@ -10030,52 +5933,4257 @@ CrokUI:LoadData({
 											},
 											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
 										},
+										["frameLevel"] = 65,
+										["ROGUE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0.5,
+												["right"] = 0.5,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["rareelite"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+										},
+										["enableNPCs"] = false,
+									},
+									["arena"] = {
+										["HUNTER"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+										},
+										["WARRIOR"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_sword_27",
+										},
+										["PALADIN"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
+										},
+										["MAGE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_13",
+										},
+										["rare"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+										},
+										["enableClasses"] = false,
+										["points"] = {
+											["xOffset"] = -12,
+											["relativeTo"] = "RIGHT",
+											["point"] = "LEFT",
+											["yOffset"] = 0,
+										},
+										["DRUID"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										},
+										["enabled"] = false,
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
+										},
+										["frameLevel"] = 65,
+										["ROGUE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0.5,
+												["right"] = 0.5,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["rareelite"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+										},
+										["enableNPCs"] = false,
+									},
+									["targettarget"] = {
+										["HUNTER"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+										},
+										["WARRIOR"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_sword_27",
+										},
+										["PALADIN"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
+										},
+										["MAGE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_13",
+										},
+										["rare"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+										},
+										["enableClasses"] = false,
+										["points"] = {
+											["xOffset"] = -12,
+											["relativeTo"] = "RIGHT",
+											["point"] = "LEFT",
+											["yOffset"] = 0,
+										},
+										["DRUID"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										},
+										["enabled"] = false,
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
+										},
+										["frameLevel"] = 65,
+										["ROGUE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0.5,
+												["right"] = 0.5,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["rareelite"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+										},
+										["enableNPCs"] = false,
+									},
+									["boss"] = {
+										["HUNTER"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_weapon_bow_07",
+										},
+										["WARRIOR"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_sword_27",
+										},
+										["PALADIN"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_hammer_01",
+										},
+										["MAGE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_13",
+										},
+										["rare"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Grey",
+										},
+										["enableClasses"] = false,
+										["points"] = {
+											["xOffset"] = -12,
+											["relativeTo"] = "RIGHT",
+											["point"] = "LEFT",
+											["yOffset"] = 0,
+										},
+										["DRUID"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_misc_monsterclaw_04",
+										},
+										["DEATHKNIGHT"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_deathknight_classicon",
+										},
+										["enabled"] = false,
+										["SHAMAN"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_jewelry_talisman_04",
+										},
+										["frameLevel"] = 65,
+										["ROGUE"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_throwingknife_04",
+										},
+										["PRIEST"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\inv_staff_30",
+										},
+										["WARLOCK"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\Icons\\spell_nature_drowsy",
+										},
+										["backdrop"] = false,
+										["width"] = 24,
+										["worldboss"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Red",
+										},
+										["frameStrata"] = "LOW",
+										["selectedEnemyType"] = "elite",
+										["frameRotation"] = 0,
+										["height"] = 24,
+										["elite"] = {
+											["texture"] = "Interface\\WorldMap\\Skull_64",
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0.5,
+												["right"] = 0.5,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["flipIndicator"] = false,
+										},
+										["rareelite"] = {
+											["flipIndicator"] = false,
+											["colorByType"] = false,
+											["texCoords"] = {
+												["top"] = 0,
+												["right"] = 1,
+												["left"] = 0,
+												["bottom"] = 1,
+											},
+											["texture"] = "Interface\\WorldMap\\Skull_64Purple",
+										},
+										["enableNPCs"] = false,
 									},
 								},
 							},
-							["AurasUF"] = {
-								["Highlights"] = {
-									["types"] = {
-										["ENEMY"] = {
-											["enabled"] = false,
-											["global"] = {
-												["shadow"] = false,
-												["color"] = {
-													0.9300000000000001, -- [1]
-													0.91, -- [2]
-													0.55, -- [3]
-													1, -- [4]
+							["ColorFilter"] = {
+								["units"] = {
+									["tank"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
 												},
-												["shadowColor"] = {
-													0.9300000000000001, -- [1]
-													0.91, -- [2]
-													0.55, -- [3]
-													1, -- [4]
-												},
-												["border"] = false,
-												["size"] = 3,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
 											},
-											["spellList"] = {
-											},
-											["selected"] = "GLOBAL",
-											["filterList"] = {
-											},
-											["special"] = {
-												["shadow"] = false,
-												["color"] = {
-													0.9300000000000001, -- [1]
-													0.91, -- [2]
-													0.55, -- [3]
-													1, -- [4]
+										},
+									},
+									["targettargettarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
 												},
-												["shadowColor"] = {
-													0.9300000000000001, -- [1]
-													0.91, -- [2]
-													0.55, -- [3]
-													1, -- [4]
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
 												},
-												["border"] = false,
-												["size"] = 3,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["partytarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["party"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["raid40"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["focus"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["assisttarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["raid"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["tanktarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["focustarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["pet"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["partypet"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["target"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["player"] = {
+										["statusbars"] = {
+											["Power"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Castbar"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["assist"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["raidpet"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["boss"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["arena"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["pettarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+										},
+									},
+									["targettarget"] = {
+										["enabled"] = false,
+										["selectedBar"] = "Health",
+										["infoPanelBorderAdapt"] = "Health",
+										["classBarBorderAdapt"] = "Health",
+										["glowPriority"] = "Health",
+										["bordersPriority"] = "Health",
+										["statusbars"] = {
+											["Castbar"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Health"] = {
+												["enabled"] = false,
+												["frequentUpdates"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["name"] = "New Tab",
+														["highlight"] = {
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["size"] = 3,
+															},
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+															},
+														},
+														["enableColors"] = false,
+														["conditions"] = "",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
+											},
+											["Power"] = {
+												["enabled"] = false,
+												["tabs"] = {
+													{
+														["enabled"] = false,
+														["highlight"] = {
+															["borders"] = {
+																["enabled"] = false,
+																["castbarIcon"] = false,
+																["classBarBorderEnabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["classBarBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["overrideMode"] = "NONE",
+																["infoPanelBorderColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																},
+																["infoPanelBorderEnabled"] = false,
+															},
+															["glow"] = {
+																["enabled"] = false,
+																["colors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["castbarIconSize"] = 3,
+																["castbarIcon"] = false,
+																["castbarIconColors"] = {
+																	1, -- [1]
+																	1, -- [2]
+																	1, -- [3]
+																	1, -- [4]
+																},
+																["size"] = 3,
+															},
+														},
+														["name"] = "New Tab",
+														["colors"] = {
+															1, -- [1]
+															1, -- [2]
+															1, -- [3]
+														},
+														["conditions"] = "",
+														["enableColors"] = false,
+														["flash"] = {
+															["enabled"] = false,
+															["colors"] = {
+																1, -- [1]
+																1, -- [2]
+																1, -- [3]
+																1, -- [4]
+															},
+															["speed"] = 0.5,
+														},
+													}, -- [1]
+												},
+												["frequentUpdates"] = false,
+												["events"] = "",
+												["selectedTab"] = 1,
+												["updateThrottle"] = 0.1,
 											},
 										},
 									},
@@ -10132,11 +10240,11 @@ CrokUI:LoadData({
 											["toHealth"] = false,
 											["xOffset"] = 0,
 										},
-										["pettarget"] = {
+										["target"] = {
 											["toHealth"] = false,
 											["xOffset"] = 0,
 										},
-										["targettarget"] = {
+										["assist"] = {
 											["toHealth"] = false,
 											["xOffset"] = 0,
 										},
@@ -10152,11 +10260,11 @@ CrokUI:LoadData({
 											["toHealth"] = false,
 											["xOffset"] = 0,
 										},
-										["assist"] = {
+										["targettarget"] = {
 											["toHealth"] = false,
 											["xOffset"] = 0,
 										},
-										["target"] = {
+										["pettarget"] = {
 											["toHealth"] = false,
 											["xOffset"] = 0,
 										},
@@ -10164,194 +10272,86 @@ CrokUI:LoadData({
 								},
 								["DetachPower"] = {
 									["units"] = {
+										["raid"] = {
+											["enabled"] = true,
+											["relativeTo"] = "BOTTOM",
+											["point"] = "TOP",
+											["xOffset"] = 0,
+											["yOffset"] = -4,
+											["width"] = 0,
+										},
 										["boss"] = {
 											["enabled"] = true,
 											["relativeTo"] = "BOTTOM",
 											["point"] = "TOP",
 											["xOffset"] = 0,
-											["width"] = 0,
 											["yOffset"] = -4,
-										},
-										["arena"] = {
-											["enabled"] = true,
-											["relativeTo"] = "BOTTOM",
-											["point"] = "TOP",
-											["xOffset"] = 0,
 											["width"] = 0,
-											["yOffset"] = -4,
 										},
 										["raid40"] = {
 											["enabled"] = true,
 											["relativeTo"] = "BOTTOM",
 											["point"] = "TOP",
 											["xOffset"] = 0,
-											["width"] = 0,
 											["yOffset"] = -4,
+											["width"] = 0,
 										},
-										["raid"] = {
+										["arena"] = {
 											["enabled"] = true,
 											["relativeTo"] = "BOTTOM",
 											["point"] = "TOP",
 											["xOffset"] = 0,
-											["width"] = 0,
 											["yOffset"] = -4,
+											["width"] = 0,
 										},
 									},
 								},
 							},
-							["DRTracker"] = {
-								["units"] = {
-									["target"] = {
-										["strengthIndicator"] = {
-											["colors"] = {
-												["neutral"] = {
-													0.85, -- [1]
-													0.77, -- [2]
-													0.36, -- [3]
+							["AurasUF"] = {
+								["Highlights"] = {
+									["types"] = {
+										["ENEMY"] = {
+											["enabled"] = false,
+											["global"] = {
+												["shadow"] = false,
+												["color"] = {
+													0.9300000000000001, -- [1]
+													0.91, -- [2]
+													0.55, -- [3]
+													1, -- [4]
 												},
+												["shadowColor"] = {
+													0.9300000000000001, -- [1]
+													0.91, -- [2]
+													0.55, -- [3]
+													1, -- [4]
+												},
+												["border"] = false,
+												["size"] = 3,
+											},
+											["spellList"] = {
+											},
+											["selected"] = "GLOBAL",
+											["special"] = {
+												["shadow"] = false,
+												["color"] = {
+													0.9300000000000001, -- [1]
+													0.91, -- [2]
+													0.55, -- [3]
+													1, -- [4]
+												},
+												["shadowColor"] = {
+													0.9300000000000001, -- [1]
+													0.91, -- [2]
+													0.55, -- [3]
+													1, -- [4]
+												},
+												["border"] = false,
+												["size"] = 3,
+											},
+											["filterList"] = {
 											},
 										},
-									},
-									["player"] = {
-										["enabled"] = false,
-										["relativeTo"] = "BOTTOMLEFT",
-										["typeBorders"] = false,
-										["growthDir"] = "RIGHT",
-										["iconsLimit"] = 3,
-										["yOffset"] = -36,
-										["xOffset"] = -4,
-										["spacing"] = 4,
-										["iconSize"] = 24,
-										["noCdNumbers"] = false,
-										["strengthIndicator"] = {
-											["text"] = {
-												["enabled"] = false,
-												["font"] = "Expressway",
-												["point"] = "TOP",
-												["y"] = -4,
-												["flag"] = "OUTLINE",
-												["x"] = 0,
-												["relativeTo"] = "BOTTOM",
-												["size"] = 12,
-											},
-											["colors"] = {
-												["good"] = {
-													0.29, -- [1]
-													0.6800000000000001, -- [2]
-													0.29, -- [3]
-												},
-												["bad"] = {
-													0.78, -- [1]
-													0.25, -- [2]
-													0.25, -- [3]
-												},
-												["neutral"] = {
-													0.85, -- [1]
-													0.77, -- [2]
-													0.36, -- [3]
-												},
-											},
-											["box"] = {
-												["enabled"] = false,
-												["point"] = "TOPLEFT",
-												["size"] = 12,
-											},
-										},
-										["point"] = "TOPLEFT",
-									},
-									["arena"] = {
-										["enabled"] = false,
-										["relativeTo"] = "BOTTOMLEFT",
-										["typeBorders"] = false,
-										["growthDir"] = "RIGHT",
-										["iconsLimit"] = 3,
-										["yOffset"] = -36,
-										["xOffset"] = -4,
-										["spacing"] = 4,
-										["iconSize"] = 24,
-										["noCdNumbers"] = false,
-										["strengthIndicator"] = {
-											["text"] = {
-												["enabled"] = false,
-												["font"] = "Expressway",
-												["point"] = "TOP",
-												["y"] = -4,
-												["flag"] = "OUTLINE",
-												["x"] = 0,
-												["relativeTo"] = "BOTTOM",
-												["size"] = 12,
-											},
-											["colors"] = {
-												["good"] = {
-													0.29, -- [1]
-													0.6800000000000001, -- [2]
-													0.29, -- [3]
-												},
-												["bad"] = {
-													0.78, -- [1]
-													0.25, -- [2]
-													0.25, -- [3]
-												},
-												["neutral"] = {
-													0.85, -- [1]
-													0.77, -- [2]
-													0.36, -- [3]
-												},
-											},
-											["box"] = {
-												["enabled"] = false,
-												["point"] = "TOPLEFT",
-												["size"] = 12,
-											},
-										},
-										["point"] = "TOPLEFT",
-									},
-									["focus"] = {
-										["enabled"] = false,
-										["relativeTo"] = "BOTTOMLEFT",
-										["typeBorders"] = false,
-										["growthDir"] = "RIGHT",
-										["iconsLimit"] = 3,
-										["yOffset"] = -36,
-										["xOffset"] = -4,
-										["spacing"] = 4,
-										["iconSize"] = 24,
-										["noCdNumbers"] = false,
-										["strengthIndicator"] = {
-											["text"] = {
-												["enabled"] = false,
-												["font"] = "Expressway",
-												["point"] = "TOP",
-												["y"] = -4,
-												["flag"] = "OUTLINE",
-												["x"] = 0,
-												["relativeTo"] = "BOTTOM",
-												["size"] = 12,
-											},
-											["colors"] = {
-												["good"] = {
-													0.29, -- [1]
-													0.6800000000000001, -- [2]
-													0.29, -- [3]
-												},
-												["bad"] = {
-													0.78, -- [1]
-													0.25, -- [2]
-													0.25, -- [3]
-												},
-												["neutral"] = {
-													0.85, -- [1]
-													0.77, -- [2]
-													0.36, -- [3]
-												},
-											},
-											["box"] = {
-												["enabled"] = false,
-												["point"] = "TOPLEFT",
-												["size"] = 12,
-											},
-										},
-										["point"] = "TOPLEFT",
 									},
 								},
 							},
@@ -10405,47 +10405,68 @@ CrokUI:LoadData({
 						["ElvAB_2"] = "BOTTOM,ElvUIParent,BOTTOM,0,42",
 						["ArenaHeaderMover"] = "TOP,ElvUIParent,TOP,219,-262",
 						["BuffsMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-191,-4",
-						["AlertFrameMover"] = "TOP,ElvUIParent,TOP,308,-509",
+						["TimeManagerFrameMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-325,-251",
 						["ElvUIBagMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-426,289",
-						["ElvUI_RMBarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,423,2",
+						["ElvUF_TargetTargetMover"] = "BOTTOM,ElvUIParent,BOTTOM,244,271",
 						["ElvAB_3"] = "BOTTOM,ElvUIParent,BOTTOM,-269,4",
 						["ElvAB_5"] = "BOTTOM,ElvUIParent,BOTTOM,-316,393",
-						["TotemBarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,548,355",
-						["WatchFrameMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-434,390",
-						["PvPMover"] = "TOP,ElvUIParent,TOP,0,-4",
-						["MirrorTimer2Mover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,4,432",
-						["ElvUF_PlayerAuraMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,324,466",
-						["MicrobarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,485,4",
-						["TargetPortraitMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-551,352",
-						["ElvUF_PlayerMover"] = "BOTTOM,ElvUIParent,BOTTOM,-310,318",
-						["ElvAB_6"] = "BOTTOM,ElvUIParent,BOTTOM,140,5",
-						["ElvAB_10"] = "BOTTOM,ElvUIParent,BOTTOM,0,297",
-						["ElvUF_TankMover"] = "TOPLEFT,ElvUIParent,BOTTOMLEFT,5,571",
-						["BossHeaderMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-480,162",
 						["ElvUF_PetMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,550,281",
-						["ElvUF_TargetTargetMover"] = "BOTTOM,ElvUIParent,BOTTOM,244,271",
+						["WatchFrameMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-434,390",
+						["ElvUF_TankMover"] = "TOPLEFT,ElvUIParent,BOTTOMLEFT,5,571",
+						["MirrorTimer2Mover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,4,432",
+						["ElvAB_6"] = "BOTTOM,ElvUIParent,BOTTOM,140,5",
+						["ElvUF_PlayerMover"] = "BOTTOM,ElvUIParent,BOTTOM,-310,318",
+						["TargetPortraitMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-551,352",
+						["MicrobarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,485,4",
+						["ElvUF_PlayerAuraMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,324,466",
+						["ElvAB_10"] = "BOTTOM,ElvUIParent,BOTTOM,0,297",
+						["PvPMover"] = "TOP,ElvUIParent,TOP,0,-4",
+						["BossHeaderMover"] = "BOTTOMRIGHT,ElvUIParent,BOTTOMRIGHT,-480,162",
+						["ElvUI_RMBarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,423,2",
+						["TotemBarMover"] = "BOTTOMLEFT,ElvUIParent,BOTTOMLEFT,548,355",
 						["ElvUF_PartyMover"] = "TOP,ElvUIParent,TOP,0,-443",
-						["TimeManagerFrameMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-325,-251",
+						["AlertFrameMover"] = "TOP,ElvUIParent,TOP,308,-509",
 						["DebuffsMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-190,-146",
 						["MinimapMover"] = "TOPRIGHT,ElvUIParent,TOPRIGHT,-4,-4",
 					},
-					["auras"] = {
-						["buffs"] = {
-							["countFontSize"] = 11,
-							["size"] = 30,
-							["horizontalSpacing"] = 4,
-							["durationFontSize"] = 11,
+					["chat"] = {
+						["fontSize"] = 11,
+						["tabFontOutline"] = "OUTLINE",
+						["tabFont"] = "Expressway",
+						["historySize"] = 200,
+						["showHistory"] = {
+							["YELL"] = false,
+							["BATTLEGROUND"] = false,
+							["EMOTE"] = false,
+							["SAY"] = false,
+							["CHANNEL"] = false,
+							["PARTY"] = false,
 						},
-						["font"] = "Expressway",
-						["debuffs"] = {
-							["countFontSize"] = 11,
-							["durationFontSize"] = 11,
-							["wrapAfter"] = 10,
-							["verticalSpacing"] = 0,
-							["horizontalSpacing"] = 4,
-							["size"] = 36,
-						},
+						["panelColorConverted"] = true,
 						["fontOutline"] = "OUTLINE",
+						["panelWidthRight"] = 290,
+						["panelBackdrop"] = "LEFT",
+						["customTimeColor"] = {
+							["b"] = 1,
+							["g"] = 1,
+							["r"] = 1,
+						},
+						["numScrollMessages"] = 4,
+						["panelColor"] = {
+							["a"] = 1,
+							["b"] = 0.05882352941176471,
+							["g"] = 0.05882352941176471,
+							["r"] = 0.05882352941176471,
+						},
+						["maxLines"] = 160,
+						["panelHeightRight"] = 260,
+						["font"] = "Expressway",
+						["tabSelectedTextEnabled"] = true,
+						["tabFontSize"] = 11,
+						["timeStampFormat"] = "%H:%M",
+						["panelHeight"] = 250,
+						["tapFontSize"] = 14,
+						["panelWidth"] = 450,
 					},
 					["tooltip"] = {
 						["fontSize"] = 11,
@@ -10461,11 +10482,11 @@ CrokUI:LoadData({
 						["font"] = "Expressway",
 						["fontOutline"] = "OUTLINE",
 						["itemCount"] = "BOTH",
-						["playerTitles"] = false,
 						["visibility"] = {
 							["combat"] = true,
 							["actionbars"] = "ALT",
 						},
+						["playerTitles"] = false,
 						["smallTextFontSize"] = 11,
 					},
 					["pz"] = {
@@ -10478,102 +10499,285 @@ CrokUI:LoadData({
 							["enable"] = false,
 						},
 					},
-					["bags"] = {
-						["countFontSize"] = 11,
-						["itemLevelFont"] = "Expressway",
-						["split"] = {
-							["player"] = true,
+					["databars"] = {
+						["petExperience"] = {
+							["textFormat"] = "REM",
+							["font"] = "AvantGarde LT Bold",
+							["hideAtMaxLevel"] = false,
+							["enable"] = false,
+							["height"] = 10,
+							["orientation"] = "HORIZONTAL",
+							["textSize"] = 10,
+							["width"] = 418,
 						},
-						["currencyFormat"] = "ICON",
-						["bagSize"] = 31,
-						["itemLevelFontSize"] = 11,
-						["sortInverted"] = false,
-						["bagWidth"] = 333,
-						["countFont"] = "Expressway",
-						["itemLevel"] = false,
-						["vendorGrays"] = {
-							["interval"] = 0.1,
-							["details"] = true,
-							["enable"] = true,
+						["experience"] = {
+							["textFormat"] = "CURMAX",
+							["enable"] = false,
+							["width"] = 396,
+							["questXP"] = {
+								["tooltip"] = false,
+								["color"] = {
+									["a"] = 0.81000000238419,
+								},
+								["questCompletedOnly"] = true,
+								["showBubbles"] = true,
+								["enable"] = false,
+							},
+							["font"] = "Expressway",
+							["hideAtMaxLevel"] = false,
+							["fontOutline"] = "OUTLINE",
+							["height"] = 27,
+							["showBubbles"] = true,
+							["textSize"] = 15,
+							["orientation"] = "HORIZONTAL",
 						},
-						["countFontOutline"] = "OUTLINE",
-						["bankSize"] = 28,
-						["bankWidth"] = 467,
-						["itemLevelFontOutline"] = "OUTLINE",
-						["moneyFormat"] = "FULL",
-						["colors"] = {
-							["items"] = {
-								["questItem"] = {
-									["g"] = 0.10196078431373,
-									["b"] = 0.10196078431373,
+						["reputation"] = {
+							["font"] = "AvantGarde LT Bold",
+							["textFormat"] = "REM",
+							["orientation"] = "HORIZONTAL",
+							["height"] = 10,
+							["textSize"] = 10,
+							["width"] = 418,
+						},
+					},
+					["CustomTweaks"] = {
+						["CastbarFont"] = {
+							["Player"] = {
+								["text"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+								["duration"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontSize"] = 15,
+									["fontOutline"] = "OUTLINE",
+								},
+							},
+							["Focus"] = {
+								["text"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+								["duration"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+							},
+							["Target"] = {
+								["text"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+								["duration"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+							},
+							["Arena"] = {
+								["text"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+								["duration"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+							},
+							["Pet"] = {
+								["text"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+								["duration"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+							},
+							["Boss"] = {
+								["text"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
+								},
+								["duration"] = {
+									["font"] = "AvantGarde LT Medium",
+									["fontOutline"] = "OUTLINE",
 								},
 							},
 						},
-						["cooldown"] = {
-							["fonts"] = {
-								["font"] = "AvantGarde LT Bold",
-							},
+						["PowerBarTexture"] = {
+							["powerstatusbar"] = "Melli",
 						},
-						["junkIcon"] = true,
+						["RaidControl"] = {
+							["hide"] = true,
+						},
+						["ChatMaxLines"] = {
+							["MaxLines"] = 700,
+						},
+						["AuraIconSpacing"] = {
+							["spacing"] = 6,
+						},
 					},
 					["unitframe"] = {
 						["targetOnMouseDown"] = true,
 						["fontSize"] = 14,
 						["units"] = {
-							["pet"] = {
+							["player"] = {
 								["debuffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
+									["countFontSize"] = 14,
+									["sizeOverride"] = 27,
+									["yOffset"] = 1,
 									["clickThrough"] = true,
+									["enable"] = false,
+									["countFont"] = "AvantGarde LT Bold",
+									["perrow"] = 3,
+									["countFontOutline"] = "NONE",
+								},
+								["portrait"] = {
+									["overlayAlpha"] = 1,
+									["fullOverlay"] = true,
+									["enable"] = true,
+									["width"] = 60,
+								},
+								["raidRoleIcons"] = {
+									["enable"] = false,
+								},
+								["classbar"] = {
+									["additionalPowerText"] = false,
+									["detachedWidth"] = 330,
+									["height"] = 7,
+									["enable"] = false,
+									["fill"] = "spaced",
+								},
+								["aurabar"] = {
+									["enable"] = false,
+								},
+								["RestIcon"] = {
+									["xOffset"] = -8,
+									["texture"] = "RESTING",
+									["enable"] = false,
+									["yOffset"] = -8,
 								},
 								["power"] = {
-									["height"] = 6,
-									["xOffset"] = 0,
-									["width"] = "spaced",
+									["detachFromFrame"] = true,
+									["strataAndLevel"] = {
+										["frameStrata"] = "HIGH",
+									},
+									["enable"] = false,
+									["attachTextTo"] = "Power",
+									["text_format"] = "",
+									["detachedWidth"] = 260,
 								},
 								["customTexts"] = {
-									["PetName"] = {
+									["Nombre de Jugador"] = {
 										["attachTextTo"] = "Health",
 										["enable"] = true,
-										["text_format"] = "[name:veryshort]",
-										["yOffset"] = 0,
+										["text_format"] = "[name:medium]",
+										["yOffset"] = 11,
 										["font"] = "Expressway",
 										["justifyH"] = "LEFT",
 										["fontOutline"] = "OUTLINE",
 										["xOffset"] = 0,
-										["size"] = 15,
+										["size"] = 14,
 									},
-									["PetHealth"] = {
+									["Mana de Jugador"] = {
 										["attachTextTo"] = "Health",
-										["enable"] = false,
-										["text_format"] = "[perhp]%",
-										["yOffset"] = 10,
-										["font"] = "AvantGarde LT Bold",
+										["enable"] = true,
+										["text_format"] = "||cff0070de[power:percent]",
+										["yOffset"] = -8,
+										["font"] = "Expressway",
+										["justifyH"] = "LEFT",
+										["fontOutline"] = "OUTLINE",
+										["xOffset"] = 0,
+										["size"] = 14,
+									},
+									["Salud Actual"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = true,
+										["text_format"] = "[health:current] ",
+										["yOffset"] = -8,
+										["font"] = "Expressway",
 										["justifyH"] = "RIGHT",
 										["fontOutline"] = "OUTLINE",
 										["xOffset"] = 0,
 										["size"] = 14,
 									},
+									["Porcentaje de Salud Actual"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = true,
+										["text_format"] = "[health:percent]",
+										["yOffset"] = 11,
+										["font"] = "Expressway",
+										["justifyH"] = "RIGHT",
+										["fontOutline"] = "OUTLINE",
+										["xOffset"] = 0,
+										["size"] = 13,
+									},
 								},
-								["width"] = 100,
-								["happiness"] = {
-									["enable"] = true,
-									["width"] = 5,
+								["raidicon"] = {
+									["attachTo"] = "CENTER",
+									["yOffset"] = 16,
+									["size"] = 27,
+								},
+								["disableMouseoverGlow"] = true,
+								["width"] = 200,
+								["CombatIcon"] = {
+									["enable"] = false,
+									["customTexture"] = "Interface\\Media\\Textures\\Combat.blp",
+									["size"] = 22,
+								},
+								["swingbar"] = {
+									["backdropColor"] = {
+										["b"] = 0.24313725490196,
+										["g"] = 0.24313725490196,
+										["r"] = 0.24313725490196,
+									},
+									["color"] = {
+										["b"] = 1,
+										["g"] = 0.49803921568627,
+										["r"] = 0.35686274509804,
+									},
+									["spacing"] = 1,
+									["enable"] = false,
+									["text"] = {
+										["enable"] = false,
+										["font"] = "AvantGarde LT Medium",
+										["fontOutline"] = "NONE",
+									},
+									["height"] = 3,
+									["width"] = 330,
 								},
 								["health"] = {
 									["frequentUpdates"] = true,
-								},
-								["height"] = 30,
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["name"] = {
 									["text_format"] = "",
 								},
+								["pvpIcon"] = {
+									["scale"] = 0.99,
+									["anchorPoint"] = "LEFT",
+									["xOffset"] = -15,
+								},
+								["height"] = 35,
+								["buffs"] = {
+									["countFontSize"] = 13,
+									["countFont"] = "AvantGarde LT Bold",
+									["yOffset"] = 16,
+									["attachTo"] = "HEALTH",
+									["clickThrough"] = true,
+									["perrow"] = 3,
+									["priority"] = "Blacklist",
+									["sizeOverride"] = 30,
+									["sortMethod"] = "PLAYER",
+								},
 								["castbar"] = {
-									["height"] = 20,
-									["enable"] = false,
-									["width"] = 120,
+									["iconXOffset"] = 2,
+									["iconAttachedTo"] = "Castbar",
+									["iconSize"] = 20,
+									["height"] = 28,
+									["format"] = "REMAININGMAX",
+									["timeToHold"] = 1,
+									["width"] = 200,
+								},
+								["pvp"] = {
+									["text_format"] = "",
 								},
 							},
 							["tank"] = {
@@ -10587,112 +10791,148 @@ CrokUI:LoadData({
 							},
 							["targettargettarget"] = {
 								["debuffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
 									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
 								},
 								["health"] = {
 									["frequentUpdates"] = true,
 								},
 								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
 									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
 								},
 							},
-							["pettarget"] = {
-								["debuffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["health"] = {
-									["frequentUpdates"] = true,
-								},
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-							},
-							["arena"] = {
+							["boss"] = {
 								["debuffs"] = {
 									["enable"] = false,
-									["countFont"] = "AvantGarde LT Bold",
-									["countFontOutline"] = "NONE",
-									["clickThrough"] = true,
 								},
+								["threatStyle"] = "HEALTHBORDER",
 								["castbar"] = {
-									["height"] = 15,
-									["width"] = 184,
-								},
-								["enable"] = false,
-								["power"] = {
-									["height"] = 9,
-									["enable"] = false,
-									["xOffset"] = 0,
-									["text_format"] = "",
-									["width"] = "inset",
-								},
-								["width"] = 184,
-								["health"] = {
-									["frequentUpdates"] = true,
-									["text_format"] = "",
-								},
-								["name"] = {
-									["text_format"] = "",
-								},
-								["fader"] = {
-									["enable"] = false,
-								},
-								["spacing"] = 42,
-								["height"] = 32,
-								["buffs"] = {
-									["anchorPoint"] = "RIGHT",
-									["sizeOverride"] = 31,
-									["clickThrough"] = true,
-									["xOffset"] = 5,
-									["attachTo"] = "HEALTH",
-									["countFont"] = "AvantGarde LT Bold",
-									["yOffset"] = 1,
+									["latency"] = false,
 								},
 								["customTexts"] = {
-									["ArenaPower"] = {
-										["attachTextTo"] = "Power",
-										["enable"] = true,
-										["text_format"] = "[perpp]",
-										["yOffset"] = 0,
+									["BossPower"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = false,
+										["text_format"] = "[powercolor][perpp]%",
+										["yOffset"] = -8,
 										["font"] = "AvantGarde LT Bold",
 										["justifyH"] = "CENTER",
-										["fontOutline"] = "NONE",
+										["fontOutline"] = "OUTLINE",
 										["xOffset"] = 0,
-										["size"] = 20,
+										["size"] = 13,
 									},
-									["ArenaName"] = {
+									["BossName"] = {
 										["attachTextTo"] = "Health",
-										["enable"] = true,
-										["text_format"] = "[difficultycolor][level]||r || [name]",
-										["yOffset"] = 27,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "RIGHT",
-										["fontOutline"] = "NONE",
-										["xOffset"] = 0,
-										["size"] = 20,
-									},
-									["ArenaHealth"] = {
-										["attachTextTo"] = "Health",
-										["enable"] = true,
-										["text_format"] = "[perhp] || [health:current]",
-										["yOffset"] = 27,
+										["enable"] = false,
+										["text_format"] = "[name:abbrev:medium]",
+										["yOffset"] = 0,
 										["font"] = "AvantGarde LT Bold",
 										["justifyH"] = "LEFT",
-										["fontOutline"] = "NONE",
+										["fontOutline"] = "OUTLINE",
 										["xOffset"] = 0,
-										["size"] = 20,
+										["size"] = 15,
+									},
+									["Boss Health"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = false,
+										["text_format"] = "[perhp]%",
+										["yOffset"] = 0,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "RIGHT",
+										["fontOutline"] = "OUTLINE",
+										["xOffset"] = 0,
+										["size"] = 15,
 									},
 								},
 								["growthDirection"] = "UP",
-							},
-							["focustarget"] = {
-								["raidicon"] = {
+								["health"] = {
+									["frequentUpdates"] = true,
+								},
+								["height"] = 18,
+								["buffs"] = {
 									["enable"] = false,
 								},
+								["width"] = 150,
+							},
+							["raid"] = {
+								["horizontalSpacing"] = 0,
+								["debuffs"] = {
+									["sizeOverride"] = 0,
+								},
+								["portrait"] = {
+									["enable"] = true,
+									["overlayAlpha"] = 0.9600000000000001,
+									["overlay"] = true,
+								},
+								["rdebuffs"] = {
+									["yOffset"] = 12,
+									["font"] = "Expressway",
+								},
+								["colorOverride"] = "FORCE_ON",
+								["growthDirection"] = "DOWN_RIGHT",
+								["groupSpacing"] = 4,
+								["buffIndicator"] = {
+									["enable"] = false,
+								},
+								["roleIcon"] = {
+									["enable"] = true,
+								},
+								["raidWideSorting"] = false,
+								["power"] = {
+									["enable"] = false,
+								},
+								["customTexts"] = {
+									["RaidStatus"] = {
+										["attachTextTo"] = "InfoPanel",
+										["xOffset"] = 0,
+										["text_format"] = "[health:percent]",
+										["yOffset"] = 0,
+										["font"] = "Expressway",
+										["justifyH"] = "RIGHT",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = false,
+										["size"] = 12,
+									},
+									["RaidName"] = {
+										["attachTextTo"] = "InfoPanel",
+										["enable"] = true,
+										["text_format"] = "[namecolor][name:medium]",
+										["yOffset"] = 0,
+										["font"] = "Expressway",
+										["justifyH"] = "LEFT",
+										["fontOutline"] = "SHADOWOUTLINE",
+										["xOffset"] = 0,
+										["size"] = 11,
+									},
+								},
+								["invertGroupingOrder"] = false,
+								["width"] = 87,
+								["infoPanel"] = {
+									["height"] = 14,
+								},
+								["name"] = {
+									["attachTextTo"] = "InfoPanel",
+									["text_format"] = "",
+								},
+								["health"] = {
+									["xOffset"] = -15,
+									["position"] = "RIGHT",
+									["text_format"] = "",
+									["yOffset"] = 0,
+								},
+								["startFromCenter"] = false,
+								["height"] = 35,
+								["buffs"] = {
+									["sizeOverride"] = 0,
+								},
+								["visibility"] = "[@raid6,noexists][@raid26,exists] show",
+								["raidicon"] = {
+									["size"] = 25,
+								},
+							},
+							["focustarget"] = {
+								["width"] = 70,
 								["debuffs"] = {
 									["countFontSize"] = 13,
 									["countFont"] = "AvantGarde LT Bold",
@@ -10702,14 +10942,6 @@ CrokUI:LoadData({
 								},
 								["name"] = {
 									["text_format"] = "",
-								},
-								["health"] = {
-									["frequentUpdates"] = true,
-								},
-								["height"] = 30,
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
 								},
 								["customTexts"] = {
 									["FocusTargetName"] = {
@@ -10724,63 +10956,328 @@ CrokUI:LoadData({
 										["size"] = 15,
 									},
 								},
-								["width"] = 70,
-							},
-							["targettarget"] = {
-								["debuffs"] = {
-									["countFontSize"] = 13,
-									["sizeOverride"] = 22,
+								["height"] = 30,
+								["buffs"] = {
 									["clickThrough"] = true,
-									["enable"] = false,
 									["countFont"] = "AvantGarde LT Bold",
-									["perrow"] = 4,
-								},
-								["portrait"] = {
-									["enable"] = true,
-									["width"] = 40,
-								},
-								["power"] = {
-									["enable"] = false,
-								},
-								["customTexts"] = {
-									["TargetTargetName"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = -16,
-										["text_format"] = "[name:short]",
-										["yOffset"] = 2,
-										["font"] = "Expressway",
-										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = true,
-										["size"] = 11,
-									},
-								},
-								["width"] = 140,
-								["name"] = {
-									["text_format"] = "",
 								},
 								["health"] = {
 									["frequentUpdates"] = true,
 								},
-								["orientation"] = "RIGHT",
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["height"] = 30,
 								["raidicon"] = {
 									["enable"] = false,
-									["attachTo"] = "CENTER",
-									["yOffset"] = -8,
+								},
+							},
+							["pet"] = {
+								["debuffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["power"] = {
+									["height"] = 6,
+									["xOffset"] = 0,
+									["width"] = "spaced",
+								},
+								["customTexts"] = {
+									["PetHealth"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = false,
+										["text_format"] = "[perhp]%",
+										["yOffset"] = 10,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "RIGHT",
+										["fontOutline"] = "OUTLINE",
+										["xOffset"] = 0,
+										["size"] = 14,
+									},
+									["PetName"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = true,
+										["text_format"] = "[name:veryshort]",
+										["yOffset"] = 0,
+										["font"] = "Expressway",
+										["justifyH"] = "LEFT",
+										["fontOutline"] = "OUTLINE",
+										["xOffset"] = 0,
+										["size"] = 15,
+									},
+								},
+								["width"] = 100,
+								["happiness"] = {
+									["enable"] = true,
+									["width"] = 5,
+								},
+								["health"] = {
+									["frequentUpdates"] = true,
+								},
+								["height"] = 30,
+								["buffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["castbar"] = {
+									["height"] = 20,
+									["enable"] = false,
+									["width"] = 120,
+								},
+								["name"] = {
+									["text_format"] = "",
+								},
+							},
+							["assist"] = {
+								["enable"] = false,
+								["debuffs"] = {
+									["clickThrough"] = true,
+								},
+								["buffs"] = {
+									["clickThrough"] = true,
+								},
+							},
+							["raidpet"] = {
+								["debuffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["rdebuffs"] = {
+									["font"] = "AvantGarde LT Bold",
+								},
+								["buffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+							},
+							["party"] = {
+								["horizontalSpacing"] = -1,
+								["debuffs"] = {
+									["countFontSize"] = 13,
+									["sizeOverride"] = 19,
+									["yOffset"] = -13,
+									["clickThrough"] = true,
+									["xOffset"] = 32,
+									["anchorPoint"] = "CENTER",
+									["countFont"] = "AvantGarde LT Bold",
+									["perrow"] = 1,
+								},
+								["enable"] = false,
+								["rdebuffs"] = {
+									["fontSize"] = 12,
+									["fontOutline"] = "OUTLINE",
+									["stack"] = {
+										["yOffset"] = 1,
+									},
+									["font"] = "Expressway",
+									["yOffset"] = 4,
+								},
+								["raidRoleIcons"] = {
+									["enable"] = false,
+									["position"] = "TOPRIGHT",
+								},
+								["growthDirection"] = "RIGHT_DOWN",
+								["resurrectIcon"] = {
+									["enable"] = false,
+									["size"] = 25,
+								},
+								["roleIcon"] = {
+									["enable"] = false,
+									["damager"] = false,
+									["position"] = "LEFT",
+									["size"] = 18,
+								},
+								["readycheckIcon"] = {
+									["size"] = 18,
+								},
+								["power"] = {
+									["height"] = 5,
+									["enable"] = false,
+									["text_format"] = "",
+									["width"] = "spaced",
+								},
+								["customTexts"] = {
+									["PartyName"] = {
+										["attachTextTo"] = "Health",
+										["xOffset"] = 0,
+										["text_format"] = "[name:medium]",
+										["yOffset"] = 5,
+										["font"] = "Expressway",
+										["justifyH"] = "CENTER",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = true,
+										["size"] = 12,
+									},
+									["PartyStatus"] = {
+										["attachTextTo"] = "Health",
+										["xOffset"] = 0,
+										["text_format"] = "[namecolor][status]",
+										["yOffset"] = -12,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "CENTER",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = true,
+										["size"] = 14,
+									},
+								},
+								["width"] = 85,
+								["castbar"] = {
+									["height"] = 10,
+									["width"] = 182,
+									["latency"] = true,
+								},
+								["threatStyle"] = "BORDERS",
+								["health"] = {
+									["frequentUpdates"] = true,
+									["text_format"] = "",
+								},
+								["verticalSpacing"] = -1,
+								["height"] = 46,
+								["buffs"] = {
+									["countFontSize"] = 13,
+									["countFont"] = "AvantGarde LT Bold",
+									["enable"] = true,
+									["yOffset"] = -13,
+									["anchorPoint"] = "CENTER",
+									["perrow"] = 3,
+									["clickThrough"] = true,
+									["sizeOverride"] = 19,
+									["priority"] = "BuffRaid",
+									["maxDuration"] = 0,
+									["xOffset"] = 6,
+								},
+								["orientation"] = "MIDDLE",
+								["name"] = {
+									["text_format"] = "",
+								},
+							},
+							["raid40"] = {
+								["horizontalSpacing"] = -1,
+								["debuffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["threatStyle"] = "BORDERS",
+								["GPSArrow"] = {
+									["enable"] = false,
+								},
+								["customTexts"] = {
+									["Raid40Name"] = {
+										["attachTextTo"] = "Health",
+										["xOffset"] = 0,
+										["text_format"] = "[name:veryshort]",
+										["yOffset"] = 6,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "CENTER",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = true,
+										["size"] = 14,
+									},
+									["Raid40Status"] = {
+										["attachTextTo"] = "Health",
+										["xOffset"] = 0,
+										["text_format"] = "[namecolor][status]",
+										["yOffset"] = -6,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "CENTER",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = true,
+										["size"] = 12,
+									},
+								},
+								["rdebuffs"] = {
+									["fontSize"] = 12,
+									["fontOutline"] = "OUTLINE",
+									["enable"] = true,
+									["yOffset"] = 2,
+									["font"] = "Expressway",
+									["size"] = 19,
+								},
+								["raidRoleIcons"] = {
+									["enable"] = false,
+								},
+								["width"] = 77,
+								["resurrectIcon"] = {
+									["enable"] = false,
+								},
+								["name"] = {
+									["text_format"] = "",
+								},
+								["enable"] = false,
+								["height"] = 29,
+								["buffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["health"] = {
+									["frequentUpdates"] = true,
+									["text_format"] = "",
+								},
+								["verticalSpacing"] = -1,
+							},
+							["focus"] = {
+								["debuffs"] = {
+									["anchorPoint"] = "BOTTOMRIGHT",
+									["countFont"] = "AvantGarde LT Bold",
+									["clickThrough"] = true,
+									["enable"] = false,
+									["priority"] = "",
+								},
+								["threatStyle"] = "NONE",
+								["castbar"] = {
+									["height"] = 35,
+									["enable"] = false,
+									["icon"] = false,
+									["width"] = 320,
+								},
+								["customTexts"] = {
+									["FocusHealth"] = {
+										["attachTextTo"] = "Health",
+										["xOffset"] = 0,
+										["text_format"] = "[perhp]%",
+										["yOffset"] = 0,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "CENTER",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = false,
+										["size"] = 14,
+									},
+									["FocusName"] = {
+										["attachTextTo"] = "Health",
+										["xOffset"] = 3,
+										["text_format"] = "[name:medium]",
+										["yOffset"] = 0,
+										["font"] = "Expressway",
+										["justifyH"] = "LEFT",
+										["fontOutline"] = "OUTLINE",
+										["enable"] = true,
+										["size"] = 15,
+									},
+								},
+								["width"] = 100,
+								["disableTargetGlow"] = true,
+								["health"] = {
+									["frequentUpdates"] = true,
+								},
+								["power"] = {
+									["height"] = 8,
+								},
+								["height"] = 30,
+								["buffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["fader"] = {
+									["enable"] = false,
+									["range"] = false,
+								},
+								["name"] = {
+									["text_format"] = "",
 								},
 							},
 							["target"] = {
 								["combobar"] = {
-									["autoHide"] = false,
 									["spacing"] = 7,
+									["autoHide"] = false,
 									["detachedWidth"] = 320,
-									["height"] = 7,
 									["enable"] = false,
+									["height"] = 7,
 									["fill"] = "spaced",
 								},
 								["debuffs"] = {
@@ -10789,25 +11286,25 @@ CrokUI:LoadData({
 									["enable"] = false,
 									["yOffset"] = 2,
 									["anchorPoint"] = "TOPLEFT",
-									["maxDuration"] = 0,
-									["attachTo"] = "HEALTH",
-									["priority"] = "Personal",
-									["sizeOverride"] = 0,
 									["perrow"] = 6,
+									["sizeOverride"] = 0,
+									["priority"] = "Personal",
+									["attachTo"] = "HEALTH",
+									["maxDuration"] = 0,
 								},
 								["portrait"] = {
 									["overlayAlpha"] = 1,
-									["width"] = 60,
-									["enable"] = true,
 									["fullOverlay"] = true,
+									["enable"] = true,
+									["width"] = 60,
 								},
 								["castbar"] = {
 									["iconXOffset"] = 0,
-									["latency"] = false,
-									["iconAttachedTo"] = "Castbar",
-									["iconSize"] = 35,
-									["height"] = 30,
 									["width"] = 200,
+									["iconAttachedTo"] = "Castbar",
+									["height"] = 30,
+									["iconSize"] = 35,
+									["latency"] = false,
 								},
 								["customTexts"] = {
 									["Porcentage de Salud de Unidad"] = {
@@ -10866,36 +11363,31 @@ CrokUI:LoadData({
 										["size"] = 12,
 									},
 								},
-								["raidicon"] = {
-									["yOffset"] = 12,
+								["aurabar"] = {
+									["enable"] = false,
 								},
 								["disableMouseoverGlow"] = true,
 								["width"] = 200,
+								["pvpIcon"] = {
+									["scale"] = 0.75,
+									["anchorPoint"] = "LEFT",
+									["xOffset"] = -11,
+								},
+								["name"] = {
+									["text_format"] = "",
+								},
 								["health"] = {
 									["xOffset"] = 2,
 									["frequentUpdates"] = true,
 									["text_format"] = "",
 								},
-								["fader"] = {
-									["hover"] = true,
-									["vehicle"] = true,
-									["health"] = true,
-									["power"] = true,
-									["enable"] = false,
-									["casting"] = true,
-									["playertarget"] = true,
-									["combat"] = true,
-								},
-								["name"] = {
-									["text_format"] = "",
-								},
 								["power"] = {
 									["attachTextTo"] = "Power",
 									["detachFromFrame"] = true,
-									["detachedWidth"] = 32,
 									["xOffset"] = 0,
-									["height"] = 9,
 									["enable"] = false,
+									["detachedWidth"] = 32,
+									["height"] = 9,
 									["text_format"] = "",
 									["width"] = "spaced",
 								},
@@ -10906,638 +11398,247 @@ CrokUI:LoadData({
 									["enable"] = false,
 									["yOffset"] = 2,
 									["anchorPoint"] = "TOPLEFT",
-									["clickThrough"] = true,
-									["sortMethod"] = "PLAYER",
-									["perrow"] = 6,
-									["priority"] = "CastByUnit",
-									["countFontSize"] = 13,
 									["sizeOverride"] = 28,
+									["clickThrough"] = true,
+									["countFontSize"] = 13,
+									["priority"] = "CastByUnit",
+									["perrow"] = 6,
+									["sortMethod"] = "PLAYER",
 								},
-								["pvpIcon"] = {
-									["scale"] = 0.75,
-									["xOffset"] = -11,
-									["anchorPoint"] = "LEFT",
-								},
-								["aurabar"] = {
+								["fader"] = {
+									["hover"] = true,
+									["combat"] = true,
+									["health"] = true,
+									["power"] = true,
 									["enable"] = false,
+									["vehicle"] = true,
+									["playertarget"] = true,
+									["casting"] = true,
+								},
+								["raidicon"] = {
+									["yOffset"] = 12,
 								},
 							},
-							["focus"] = {
+							["arena"] = {
 								["debuffs"] = {
-									["anchorPoint"] = "BOTTOMRIGHT",
+									["enable"] = false,
 									["countFont"] = "AvantGarde LT Bold",
 									["clickThrough"] = true,
-									["enable"] = false,
-									["priority"] = "",
+									["countFontOutline"] = "NONE",
 								},
-								["threatStyle"] = "NONE",
 								["castbar"] = {
-									["height"] = 35,
-									["enable"] = false,
-									["icon"] = false,
-									["width"] = 320,
+									["height"] = 15,
+									["width"] = 184,
 								},
+								["enable"] = false,
+								["growthDirection"] = "UP",
+								["width"] = 184,
 								["customTexts"] = {
-									["FocusName"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = 3,
-										["text_format"] = "[name:medium]",
-										["yOffset"] = 0,
-										["font"] = "Expressway",
-										["justifyH"] = "LEFT",
-										["fontOutline"] = "OUTLINE",
+									["ArenaPower"] = {
+										["attachTextTo"] = "Power",
 										["enable"] = true,
-										["size"] = 15,
-									},
-									["FocusHealth"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = 0,
-										["text_format"] = "[perhp]%",
+										["text_format"] = "[perpp]",
 										["yOffset"] = 0,
 										["font"] = "AvantGarde LT Bold",
 										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = false,
-										["size"] = 14,
+										["fontOutline"] = "NONE",
+										["xOffset"] = 0,
+										["size"] = 20,
 									},
-								},
-								["width"] = 100,
-								["health"] = {
-									["frequentUpdates"] = true,
-								},
-								["name"] = {
-									["text_format"] = "",
+									["ArenaName"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = true,
+										["text_format"] = "[difficultycolor][level]||r || [name]",
+										["yOffset"] = 27,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "RIGHT",
+										["fontOutline"] = "NONE",
+										["xOffset"] = 0,
+										["size"] = 20,
+									},
+									["ArenaHealth"] = {
+										["attachTextTo"] = "Health",
+										["enable"] = true,
+										["text_format"] = "[perhp] || [health:current]",
+										["yOffset"] = 27,
+										["font"] = "AvantGarde LT Bold",
+										["justifyH"] = "LEFT",
+										["fontOutline"] = "NONE",
+										["xOffset"] = 0,
+										["size"] = 20,
+									},
 								},
 								["fader"] = {
 									["enable"] = false,
-									["range"] = false,
 								},
-								["height"] = 30,
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["power"] = {
-									["height"] = 8,
-								},
-								["disableTargetGlow"] = true,
-							},
-							["party"] = {
-								["horizontalSpacing"] = -1,
-								["debuffs"] = {
-									["countFontSize"] = 13,
-									["sizeOverride"] = 19,
-									["perrow"] = 1,
-									["clickThrough"] = true,
-									["xOffset"] = 32,
-									["countFont"] = "AvantGarde LT Bold",
-									["anchorPoint"] = "CENTER",
-									["yOffset"] = -13,
-								},
-								["enable"] = false,
-								["rdebuffs"] = {
-									["fontSize"] = 12,
-									["fontOutline"] = "OUTLINE",
-									["stack"] = {
-										["yOffset"] = 1,
-									},
-									["font"] = "Expressway",
-									["yOffset"] = 4,
-								},
-								["raidRoleIcons"] = {
-									["enable"] = false,
-									["position"] = "TOPRIGHT",
-								},
-								["growthDirection"] = "RIGHT_DOWN",
-								["resurrectIcon"] = {
-									["enable"] = false,
-									["size"] = 25,
-								},
-								["roleIcon"] = {
-									["enable"] = false,
-									["size"] = 18,
-									["position"] = "LEFT",
-									["damager"] = false,
-								},
-								["readycheckIcon"] = {
-									["size"] = 18,
-								},
-								["power"] = {
-									["height"] = 5,
-									["enable"] = false,
-									["text_format"] = "",
-									["width"] = "spaced",
-								},
-								["customTexts"] = {
-									["PartyName"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = 0,
-										["text_format"] = "[name:medium]",
-										["yOffset"] = 5,
-										["font"] = "Expressway",
-										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = true,
-										["size"] = 12,
-									},
-									["PartyStatus"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = 0,
-										["text_format"] = "[namecolor][status]",
-										["yOffset"] = -12,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = true,
-										["size"] = 14,
-									},
-								},
-								["width"] = 85,
 								["health"] = {
 									["frequentUpdates"] = true,
 									["text_format"] = "",
 								},
-								["height"] = 46,
-								["name"] = {
-									["text_format"] = "",
-								},
+								["spacing"] = 42,
+								["height"] = 32,
 								["buffs"] = {
-									["countFontSize"] = 13,
-									["countFont"] = "AvantGarde LT Bold",
-									["enable"] = true,
-									["yOffset"] = -13,
-									["anchorPoint"] = "CENTER",
-									["xOffset"] = 6,
+									["anchorPoint"] = "RIGHT",
+									["sizeOverride"] = 31,
 									["clickThrough"] = true,
-									["maxDuration"] = 0,
-									["priority"] = "BuffRaid",
-									["sizeOverride"] = 19,
-									["perrow"] = 3,
-								},
-								["orientation"] = "MIDDLE",
-								["verticalSpacing"] = -1,
-								["threatStyle"] = "BORDERS",
-								["castbar"] = {
-									["height"] = 10,
-									["latency"] = true,
-									["width"] = 182,
-								},
-							},
-							["raid40"] = {
-								["horizontalSpacing"] = -1,
-								["debuffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["threatStyle"] = "BORDERS",
-								["GPSArrow"] = {
-									["enable"] = false,
-								},
-								["customTexts"] = {
-									["Raid40Name"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = 0,
-										["text_format"] = "[name:veryshort]",
-										["yOffset"] = 6,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = true,
-										["size"] = 14,
-									},
-									["Raid40Status"] = {
-										["attachTextTo"] = "Health",
-										["xOffset"] = 0,
-										["text_format"] = "[namecolor][status]",
-										["yOffset"] = -6,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = true,
-										["size"] = 12,
-									},
-								},
-								["rdebuffs"] = {
-									["fontSize"] = 12,
-									["fontOutline"] = "OUTLINE",
-									["enable"] = true,
-									["size"] = 19,
-									["font"] = "Expressway",
-									["yOffset"] = 2,
-								},
-								["raidRoleIcons"] = {
-									["enable"] = false,
-								},
-								["width"] = 77,
-								["resurrectIcon"] = {
-									["enable"] = false,
-								},
-								["name"] = {
-									["text_format"] = "",
-								},
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["height"] = 29,
-								["verticalSpacing"] = -1,
-								["health"] = {
-									["frequentUpdates"] = true,
-									["text_format"] = "",
-								},
-								["enable"] = false,
-							},
-							["raidpet"] = {
-								["debuffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["buffs"] = {
-									["countFont"] = "AvantGarde LT Bold",
-									["clickThrough"] = true,
-								},
-								["rdebuffs"] = {
-									["font"] = "AvantGarde LT Bold",
-								},
-							},
-							["assist"] = {
-								["enable"] = false,
-								["debuffs"] = {
-									["clickThrough"] = true,
-								},
-								["buffs"] = {
-									["clickThrough"] = true,
-								},
-							},
-							["raid"] = {
-								["horizontalSpacing"] = 0,
-								["debuffs"] = {
-									["sizeOverride"] = 0,
-								},
-								["portrait"] = {
-									["enable"] = true,
-									["overlay"] = true,
-									["overlayAlpha"] = 0.9600000000000001,
-								},
-								["rdebuffs"] = {
-									["font"] = "Expressway",
-									["yOffset"] = 12,
-								},
-								["colorOverride"] = "FORCE_ON",
-								["growthDirection"] = "DOWN_RIGHT",
-								["groupSpacing"] = 4,
-								["buffIndicator"] = {
-									["enable"] = false,
-								},
-								["roleIcon"] = {
-									["enable"] = true,
-								},
-								["raidWideSorting"] = false,
-								["power"] = {
-									["enable"] = false,
-								},
-								["customTexts"] = {
-									["RaidName"] = {
-										["attachTextTo"] = "InfoPanel",
-										["enable"] = true,
-										["text_format"] = "[namecolor][name:medium]",
-										["yOffset"] = 0,
-										["font"] = "Expressway",
-										["justifyH"] = "LEFT",
-										["fontOutline"] = "SHADOWOUTLINE",
-										["xOffset"] = 0,
-										["size"] = 11,
-									},
-									["RaidStatus"] = {
-										["attachTextTo"] = "InfoPanel",
-										["xOffset"] = 0,
-										["text_format"] = "[health:percent]",
-										["yOffset"] = 0,
-										["font"] = "Expressway",
-										["justifyH"] = "RIGHT",
-										["fontOutline"] = "OUTLINE",
-										["enable"] = false,
-										["size"] = 12,
-									},
-								},
-								["invertGroupingOrder"] = false,
-								["width"] = 87,
-								["infoPanel"] = {
-									["height"] = 14,
-								},
-								["health"] = {
-									["xOffset"] = -15,
-									["yOffset"] = 0,
-									["text_format"] = "",
-									["position"] = "RIGHT",
-								},
-								["name"] = {
-									["attachTextTo"] = "InfoPanel",
-									["text_format"] = "",
-								},
-								["startFromCenter"] = false,
-								["height"] = 35,
-								["buffs"] = {
-									["sizeOverride"] = 0,
-								},
-								["visibility"] = "[@raid6,noexists][@raid26,exists] show",
-								["raidicon"] = {
-									["size"] = 25,
-								},
-							},
-							["boss"] = {
-								["debuffs"] = {
-									["enable"] = false,
-								},
-								["threatStyle"] = "HEALTHBORDER",
-								["castbar"] = {
-									["latency"] = false,
-								},
-								["customTexts"] = {
-									["BossPower"] = {
-										["attachTextTo"] = "Health",
-										["enable"] = false,
-										["text_format"] = "[powercolor][perpp]%",
-										["yOffset"] = -8,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "CENTER",
-										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 13,
-									},
-									["BossName"] = {
-										["attachTextTo"] = "Health",
-										["enable"] = false,
-										["text_format"] = "[name:abbrev:medium]",
-										["yOffset"] = 0,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "LEFT",
-										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 15,
-									},
-									["Boss Health"] = {
-										["attachTextTo"] = "Health",
-										["enable"] = false,
-										["text_format"] = "[perhp]%",
-										["yOffset"] = 0,
-										["font"] = "AvantGarde LT Bold",
-										["justifyH"] = "RIGHT",
-										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 15,
-									},
-								},
-								["growthDirection"] = "UP",
-								["health"] = {
-									["frequentUpdates"] = true,
-								},
-								["height"] = 18,
-								["buffs"] = {
-									["enable"] = false,
-								},
-								["width"] = 150,
-							},
-							["player"] = {
-								["debuffs"] = {
-									["countFontSize"] = 14,
-									["sizeOverride"] = 27,
-									["countFontOutline"] = "NONE",
-									["clickThrough"] = true,
-									["enable"] = false,
-									["perrow"] = 3,
+									["xOffset"] = 5,
+									["attachTo"] = "HEALTH",
 									["countFont"] = "AvantGarde LT Bold",
 									["yOffset"] = 1,
 								},
-								["portrait"] = {
-									["overlayAlpha"] = 1,
-									["width"] = 60,
-									["enable"] = true,
-									["fullOverlay"] = true,
-								},
-								["raidRoleIcons"] = {
-									["enable"] = false,
-								},
-								["classbar"] = {
-									["fill"] = "spaced",
-									["detachedWidth"] = 330,
-									["enable"] = false,
-									["height"] = 7,
-									["additionalPowerText"] = false,
-								},
-								["aurabar"] = {
-									["enable"] = false,
-								},
-								["RestIcon"] = {
-									["xOffset"] = -8,
-									["yOffset"] = -8,
-									["enable"] = false,
-									["texture"] = "RESTING",
+								["name"] = {
+									["text_format"] = "",
 								},
 								["power"] = {
-									["detachFromFrame"] = true,
-									["strataAndLevel"] = {
-										["frameStrata"] = "HIGH",
-									},
 									["enable"] = false,
-									["detachedWidth"] = 260,
+									["height"] = 9,
+									["xOffset"] = 0,
 									["text_format"] = "",
-									["attachTextTo"] = "Power",
+									["width"] = "inset",
+								},
+							},
+							["targettarget"] = {
+								["debuffs"] = {
+									["countFontSize"] = 13,
+									["sizeOverride"] = 22,
+									["clickThrough"] = true,
+									["enable"] = false,
+									["countFont"] = "AvantGarde LT Bold",
+									["perrow"] = 4,
+								},
+								["portrait"] = {
+									["enable"] = true,
+									["width"] = 40,
+								},
+								["power"] = {
+									["enable"] = false,
 								},
 								["customTexts"] = {
-									["Nombre de Jugador"] = {
+									["TargetTargetName"] = {
 										["attachTextTo"] = "Health",
-										["enable"] = true,
-										["text_format"] = "[name:medium]",
-										["yOffset"] = 11,
+										["xOffset"] = -16,
+										["text_format"] = "[name:short]",
+										["yOffset"] = 2,
 										["font"] = "Expressway",
-										["justifyH"] = "LEFT",
+										["justifyH"] = "CENTER",
 										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 14,
-									},
-									["Mana de Jugador"] = {
-										["attachTextTo"] = "Health",
 										["enable"] = true,
-										["text_format"] = "||cff0070de[power:percent]",
-										["yOffset"] = -8,
-										["font"] = "Expressway",
-										["justifyH"] = "LEFT",
-										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 14,
-									},
-									["Salud Actual"] = {
-										["attachTextTo"] = "Health",
-										["enable"] = true,
-										["text_format"] = "[health:current] ",
-										["yOffset"] = -8,
-										["font"] = "Expressway",
-										["justifyH"] = "RIGHT",
-										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 14,
-									},
-									["Porcentaje de Salud Actual"] = {
-										["attachTextTo"] = "Health",
-										["enable"] = true,
-										["text_format"] = "[health:percent]",
-										["yOffset"] = 11,
-										["font"] = "Expressway",
-										["justifyH"] = "RIGHT",
-										["fontOutline"] = "OUTLINE",
-										["xOffset"] = 0,
-										["size"] = 13,
+										["size"] = 11,
 									},
 								},
-								["pvp"] = {
+								["width"] = 140,
+								["name"] = {
 									["text_format"] = "",
-								},
-								["disableMouseoverGlow"] = true,
-								["width"] = 200,
-								["castbar"] = {
-									["iconXOffset"] = 2,
-									["height"] = 28,
-									["iconAttachedTo"] = "Castbar",
-									["iconSize"] = 20,
-									["format"] = "REMAININGMAX",
-									["timeToHold"] = 1,
-									["width"] = 200,
-								},
-								["swingbar"] = {
-									["backdropColor"] = {
-										["r"] = 0.24313725490196,
-										["g"] = 0.24313725490196,
-										["b"] = 0.24313725490196,
-									},
-									["enable"] = false,
-									["spacing"] = 1,
-									["color"] = {
-										["r"] = 0.35686274509804,
-										["g"] = 0.49803921568627,
-										["b"] = 1,
-									},
-									["text"] = {
-										["enable"] = false,
-										["font"] = "AvantGarde LT Medium",
-										["fontOutline"] = "NONE",
-									},
-									["height"] = 3,
-									["width"] = 330,
 								},
 								["health"] = {
 									["frequentUpdates"] = true,
-									["text_format"] = "",
 								},
-								["pvpIcon"] = {
-									["scale"] = 0.99,
-									["xOffset"] = -15,
-									["anchorPoint"] = "LEFT",
-								},
-								["height"] = 35,
+								["orientation"] = "RIGHT",
 								["buffs"] = {
-									["countFontSize"] = 13,
-									["countFont"] = "AvantGarde LT Bold",
-									["yOffset"] = 16,
-									["attachTo"] = "HEALTH",
 									["clickThrough"] = true,
-									["sortMethod"] = "PLAYER",
-									["priority"] = "Blacklist",
-									["sizeOverride"] = 30,
-									["perrow"] = 3,
+									["countFont"] = "AvantGarde LT Bold",
 								},
-								["CombatIcon"] = {
-									["enable"] = false,
-									["size"] = 22,
-									["customTexture"] = "Interface\\Media\\Textures\\Combat.blp",
-								},
+								["height"] = 30,
 								["raidicon"] = {
+									["enable"] = false,
 									["attachTo"] = "CENTER",
-									["size"] = 27,
-									["yOffset"] = 16,
+									["yOffset"] = -8,
+								},
+							},
+							["pettarget"] = {
+								["debuffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
+								},
+								["health"] = {
+									["frequentUpdates"] = true,
+								},
+								["buffs"] = {
+									["clickThrough"] = true,
+									["countFont"] = "AvantGarde LT Bold",
 								},
 							},
 						},
 						["smoothbars"] = true,
 						["colors"] = {
 							["classpower_backdrop"] = {
-								["r"] = 0.09411764705882353,
-								["g"] = 0.09411764705882353,
 								["b"] = 0.09411764705882353,
+								["g"] = 0.09411764705882353,
+								["r"] = 0.09411764705882353,
 							},
 							["customclasspowerbackdrop"] = true,
 							["colorhealthbyvalue"] = false,
 							["healthclass"] = true,
 							["customhealthbackdrop"] = true,
 							["health_backdrop"] = {
-								["r"] = 0,
-								["g"] = 0,
 								["b"] = 0,
+								["g"] = 0,
+								["r"] = 0,
 							},
 							["castClassColor"] = true,
 							["classResources"] = {
 								["comboPoints"] = {
 									{
-										["r"] = 0.09019607843137255,
-										["g"] = 0.592156862745098,
 										["b"] = 0.2509803921568627,
+										["g"] = 0.592156862745098,
+										["r"] = 0.09019607843137255,
 									}, -- [1]
 									{
-										["r"] = 1,
-										["g"] = 0.8745098039215686,
 										["b"] = 0.3490196078431372,
+										["g"] = 0.8745098039215686,
+										["r"] = 1,
 									}, -- [2]
 									{
-										["r"] = 1,
-										["g"] = 0.8745098039215686,
 										["b"] = 0.3490196078431372,
+										["g"] = 0.8745098039215686,
+										["r"] = 1,
 									}, -- [3]
 									{
-										["r"] = 1,
-										["g"] = 0.4588235294117647,
 										["b"] = 0.07843137254901961,
+										["g"] = 0.4588235294117647,
+										["r"] = 1,
 									}, -- [4]
 									{
-										["r"] = 1,
-										["g"] = 0,
 										["b"] = 0,
+										["g"] = 0,
+										["r"] = 1,
 									}, -- [5]
 								},
 							},
 							["power"] = {
 								["MANA"] = {
-									["r"] = 0.196078431372549,
-									["g"] = 0.5882352941176471,
 									["b"] = 1,
+									["g"] = 0.5882352941176471,
+									["r"] = 0.196078431372549,
 								},
 								["RUNIC_POWER"] = {
 									["g"] = 0.8196078431372549,
 								},
-								["RAGE"] = {
-									["r"] = 0.9019607843137255,
-									["g"] = 0,
-									["b"] = 0,
+								["ENERGY"] = {
+									["b"] = 0.3490196078431372,
+									["g"] = 0.9137254901960784,
+									["r"] = 1,
 								},
 								["FOCUS"] = {
-									["r"] = 1,
-									["g"] = 0.6078431372549019,
 									["b"] = 0.3764705882352941,
-								},
-								["ENERGY"] = {
+									["g"] = 0.6078431372549019,
 									["r"] = 1,
-									["g"] = 0.9137254901960784,
-									["b"] = 0.3490196078431372,
+								},
+								["RAGE"] = {
+									["b"] = 0,
+									["g"] = 0,
+									["r"] = 0.9019607843137255,
 								},
 							},
 							["castColor"] = {
-								["r"] = 0.79607843137255,
-								["g"] = 0.85882352941176,
 								["b"] = 0.2156862745098,
+								["g"] = 0.85882352941176,
+								["r"] = 0.79607843137255,
 							},
 							["castbar_backdrop"] = {
-								["r"] = 0,
-								["g"] = 0,
 								["b"] = 0,
+								["g"] = 0,
+								["r"] = 0,
 							},
 							["frameGlow"] = {
 								["targetGlow"] = {
@@ -11545,125 +11646,48 @@ CrokUI:LoadData({
 								},
 							},
 							["customcastbarbackdrop"] = true,
-							["classbackdrop"] = true,
-							["reaction"] = {
-								["NEUTRAL"] = {
-									["r"] = 1,
-									["g"] = 0.8509803921568627,
-									["b"] = 0.196078431372549,
-								},
+							["useDeadBackdrop"] = true,
+							["health_backdrop_dead"] = {
+								["b"] = 0,
+								["g"] = 0,
+								["r"] = 0,
 							},
 							["debuffHighlight"] = {
-								["Disease"] = {
+								["Poison"] = {
 									["a"] = 1,
 								},
-								["Curse"] = {
+								["Disease"] = {
 									["a"] = 1,
 								},
 								["Magic"] = {
 									["a"] = 1,
 								},
-								["Poison"] = {
+								["Curse"] = {
 									["a"] = 1,
 								},
 							},
-							["health_backdrop_dead"] = {
-								["r"] = 0,
-								["g"] = 0,
-								["b"] = 0,
+							["reaction"] = {
+								["NEUTRAL"] = {
+									["b"] = 0.196078431372549,
+									["g"] = 0.8509803921568627,
+									["r"] = 1,
+								},
 							},
-							["useDeadBackdrop"] = true,
+							["classbackdrop"] = true,
 						},
 						["fontOutline"] = "OUTLINE",
-						["font"] = "Expressway",
+						["statusbar"] = "ElvUI Blank",
 						["cooldown"] = {
 							["hhmmThreshold"] = 30,
 							["override"] = false,
-							["mmssThreshold"] = 600,
 							["fonts"] = {
 								["enable"] = true,
 								["font"] = "Expressway",
 								["fontSize"] = 16,
 							},
+							["mmssThreshold"] = 600,
 						},
-						["statusbar"] = "ElvUI Blank",
-					},
-					["CustomTweaks"] = {
-						["CastbarFont"] = {
-							["Player"] = {
-								["duration"] = {
-									["font"] = "AvantGarde LT Medium",
-									["fontSize"] = 15,
-									["fontOutline"] = "OUTLINE",
-								},
-								["text"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-							},
-							["Focus"] = {
-								["duration"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-								["text"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-							},
-							["Target"] = {
-								["duration"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-								["text"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-							},
-							["Arena"] = {
-								["duration"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-								["text"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-							},
-							["Pet"] = {
-								["duration"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-								["text"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-							},
-							["Boss"] = {
-								["duration"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-								["text"] = {
-									["fontOutline"] = "OUTLINE",
-									["font"] = "AvantGarde LT Medium",
-								},
-							},
-						},
-						["PowerBarTexture"] = {
-							["powerstatusbar"] = "Melli",
-						},
-						["RaidControl"] = {
-							["hide"] = true,
-						},
-						["ChatMaxLines"] = {
-							["MaxLines"] = 700,
-						},
-						["AuraIconSpacing"] = {
-							["spacing"] = 6,
-						},
+						["font"] = "Expressway",
 					},
 					["datatexts"] = {
 						["fontSize"] = 11,
@@ -11689,29 +11713,29 @@ CrokUI:LoadData({
 						},
 						["font"] = "Expressway",
 						["fontOutline"] = "OUTLINE",
-						["battleground"] = false,
-						["timeFormat"] = "%I:%M %p",
 						["rightChatPanel"] = false,
+						["timeFormat"] = "%I:%M %p",
+						["battleground"] = false,
 					},
 					["actionbar"] = {
 						["bar3"] = {
-							["backdropSpacing"] = 0,
-							["buttonsPerRow"] = 4,
 							["mouseover"] = true,
+							["buttonsPerRow"] = 4,
+							["backdropSpacing"] = 0,
 							["buttons"] = 12,
 						},
 						["bar6"] = {
 							["showGrid"] = false,
+							["buttonspacing"] = 0,
 							["backdropSpacing"] = 0,
 							["buttonsize"] = 28,
-							["buttonspacing"] = 0,
 						},
 						["bar10"] = {
 							["buttons"] = 8,
 							["buttonspacing"] = 0,
+							["backdrop"] = false,
 							["buttonsize"] = 36,
 							["backdropSpacing"] = 0,
-							["backdrop"] = false,
 						},
 						["desaturateOnCooldown"] = true,
 						["fontOutline"] = "OUTLINE",
@@ -11730,23 +11754,36 @@ CrokUI:LoadData({
 							},
 						},
 						["bar5"] = {
-							["mouseover"] = true,
+							["buttonsize"] = 28,
 							["buttons"] = 7,
 							["buttonspacing"] = 0,
 							["buttonsPerRow"] = 12,
+							["mouseover"] = true,
 							["backdropSpacing"] = 0,
-							["buttonsize"] = 28,
 						},
 						["barQuest Bar"] = {
-							["backdrop"] = false,
 							["visibility"] = "hide",
+							["backdrop"] = false,
 							["buttons"] = 0,
 						},
 						["font"] = "Expressway",
 						["barTotem"] = {
+							["flyoutSpacing"] = 3,
 							["mouseover"] = true,
 							["buttonsize"] = 28,
-							["flyoutSpacing"] = 3,
+						},
+						["barPet"] = {
+							["point"] = "BOTTOMLEFT",
+							["buttonsize"] = 28,
+							["buttonspacing"] = 0,
+							["buttonsPerRow"] = 10,
+							["backdrop"] = false,
+							["backdropSpacing"] = 3,
+						},
+						["fontSize"] = 13,
+						["stanceBar"] = {
+							["buttonspacing"] = 1,
+							["buttonsize"] = 25,
 						},
 						["cooldown"] = {
 							["threshold"] = 0,
@@ -11757,19 +11794,6 @@ CrokUI:LoadData({
 								["fontSize"] = 12,
 							},
 							["reverse"] = false,
-						},
-						["fontSize"] = 13,
-						["stanceBar"] = {
-							["buttonspacing"] = 1,
-							["buttonsize"] = 25,
-						},
-						["barPet"] = {
-							["point"] = "BOTTOMLEFT",
-							["backdrop"] = false,
-							["buttonspacing"] = 0,
-							["buttonsPerRow"] = 10,
-							["backdropSpacing"] = 3,
-							["buttonsize"] = 28,
 						},
 						["bar4"] = {
 							["mouseover"] = true,
@@ -11782,10 +11806,10 @@ CrokUI:LoadData({
 							["goodScale"] = 1,
 						},
 						["plateSize"] = {
-							["friendlyHeight"] = 15,
-							["friendlyWidth"] = 140,
-							["enemyWidth"] = 140,
 							["enemyHeight"] = 15,
+							["enemyWidth"] = 140,
+							["friendlyWidth"] = 140,
+							["friendlyHeight"] = 15,
 						},
 						["units"] = {
 							["FRIENDLY_PLAYER"] = {
@@ -11799,8 +11823,8 @@ CrokUI:LoadData({
 									["anchorPoint"] = "TOPLEFT",
 									["countXOffset"] = 0,
 									["durationFont"] = "AvantGarde LT Bold",
-									["attachTo"] = "FRAME",
 									["perrow"] = 3,
+									["attachTo"] = "FRAME",
 									["size"] = 28,
 								},
 								["health"] = {
@@ -11820,27 +11844,9 @@ CrokUI:LoadData({
 									["iconPosition"] = "LEFT",
 									["hideTime"] = true,
 									["height"] = 7,
-									["iconOffsetX"] = -1,
-									["font"] = "Expressway",
 									["width"] = 130,
-								},
-								["name"] = {
-									["fontSize"] = 10,
-									["position"] = "BOTTOMLEFT",
-									["xOffset"] = 1,
-									["parent"] = "Nameplate",
 									["font"] = "Expressway",
-									["yOffset"] = 0,
-								},
-								["level"] = {
-									["xOffset"] = 2,
-									["font"] = "AvantGarde LT Bold",
-									["yOffset"] = 1,
-								},
-								["raidTargetIndicator"] = {
-									["xOffset"] = 0,
-									["size"] = 23,
-									["position"] = "RIGHT",
+									["iconOffsetX"] = -1,
 								},
 								["buffs"] = {
 									["countFontSize"] = 10,
@@ -11853,10 +11859,28 @@ CrokUI:LoadData({
 									["perrow"] = 5,
 									["size"] = 25,
 								},
+								["level"] = {
+									["xOffset"] = 2,
+									["font"] = "AvantGarde LT Bold",
+									["yOffset"] = 1,
+								},
+								["raidTargetIndicator"] = {
+									["xOffset"] = 0,
+									["position"] = "RIGHT",
+									["size"] = 23,
+								},
+								["name"] = {
+									["fontSize"] = 10,
+									["position"] = "BOTTOMLEFT",
+									["xOffset"] = 1,
+									["parent"] = "Nameplate",
+									["font"] = "Expressway",
+									["yOffset"] = 0,
+								},
 							},
 							["TARGET"] = {
-								["glowStyle"] = "style8",
 								["arrow"] = "ArrowRed",
+								["glowStyle"] = "style8",
 							},
 							["FRIENDLY_NPC"] = {
 								["debuffs"] = {
@@ -11890,15 +11914,25 @@ CrokUI:LoadData({
 									["iconPosition"] = "LEFT",
 									["hideTime"] = true,
 									["height"] = 7,
-									["iconOffsetX"] = -1,
-									["font"] = "AvantGarde LT Bold",
 									["width"] = 130,
+									["font"] = "AvantGarde LT Bold",
+									["iconOffsetX"] = -1,
+								},
+								["name"] = {
+									["xOffset"] = -1,
+									["font"] = "Expressway",
+									["enable"] = false,
+									["yOffset"] = -3,
 								},
 								["level"] = {
 									["enable"] = false,
 									["font"] = "AvantGarde LT Bold",
 									["xOffset"] = 2,
 									["yOffset"] = 1,
+								},
+								["raidTargetIndicator"] = {
+									["position"] = "RIGHT",
+									["size"] = 22,
 								},
 								["buffs"] = {
 									["countFontSize"] = 10,
@@ -11911,16 +11945,6 @@ CrokUI:LoadData({
 									["perrow"] = 5,
 									["size"] = 28,
 								},
-								["raidTargetIndicator"] = {
-									["size"] = 22,
-									["position"] = "RIGHT",
-								},
-								["name"] = {
-									["xOffset"] = -1,
-									["font"] = "Expressway",
-									["enable"] = false,
-									["yOffset"] = -3,
-								},
 							},
 							["ENEMY_PLAYER"] = {
 								["debuffs"] = {
@@ -11932,12 +11956,12 @@ CrokUI:LoadData({
 									["yOffset"] = 0,
 									["anchorPoint"] = "LEFT",
 									["countXOffset"] = 0,
-									["durationPosition"] = "LEFT",
-									["spacing"] = 8,
-									["durationFontSize"] = 10,
-									["attachTo"] = "FRAME",
-									["perrow"] = 5,
 									["size"] = 15,
+									["spacing"] = 8,
+									["perrow"] = 5,
+									["attachTo"] = "FRAME",
+									["durationFontSize"] = 10,
+									["durationPosition"] = "LEFT",
 								},
 								["health"] = {
 									["height"] = 13,
@@ -11956,9 +11980,9 @@ CrokUI:LoadData({
 									["iconPosition"] = "LEFT",
 									["hideTime"] = true,
 									["height"] = 7,
-									["iconOffsetX"] = -1,
-									["font"] = "AvantGarde LT Bold",
 									["width"] = 130,
+									["font"] = "AvantGarde LT Bold",
+									["iconOffsetX"] = -1,
 								},
 								["buffs"] = {
 									["countFontSize"] = 9,
@@ -11968,18 +11992,11 @@ CrokUI:LoadData({
 									["countYOffset"] = 0,
 									["yOffset"] = 41,
 									["countXOffset"] = 0,
+									["size"] = 19,
+									["perrow"] = 5,
 									["filters"] = {
 										["maxDuration"] = 0,
 									},
-									["perrow"] = 5,
-									["size"] = 19,
-								},
-								["level"] = {
-									["font"] = "AvantGarde LT Bold",
-									["position"] = "RIGHT",
-									["xOffset"] = 2,
-									["enable"] = false,
-									["yOffset"] = 0,
 								},
 								["name"] = {
 									["abbrev"] = true,
@@ -11988,33 +12005,15 @@ CrokUI:LoadData({
 									["fontSize"] = 12,
 									["yOffset"] = 4,
 								},
+								["level"] = {
+									["font"] = "AvantGarde LT Bold",
+									["position"] = "RIGHT",
+									["xOffset"] = 2,
+									["enable"] = false,
+									["yOffset"] = 0,
+								},
 							},
 							["ENEMY_NPC"] = {
-								["name"] = {
-									["abbrev"] = true,
-									["font"] = "Expressway",
-									["position"] = "TOP",
-									["fontSize"] = 9,
-									["yOffset"] = 4,
-								},
-								["debuffs"] = {
-									["cooldownOrientation"] = "HORIZONTAL",
-									["countFont"] = "Expressway",
-									["durationFont"] = "Expressway",
-									["growthX"] = "RIGHT",
-									["xOffset"] = 30,
-									["countYOffset"] = 0,
-									["durationFontSize"] = 10,
-									["yOffset"] = -1,
-									["anchorPoint"] = "RIGHT",
-									["countXOffset"] = 0,
-									["countFontSize"] = 8,
-									["spacing"] = 5,
-									["attachTo"] = "FRAME",
-									["perrow"] = 3,
-									["growthY"] = "DOWN",
-									["size"] = 21,
-								},
 								["health"] = {
 									["height"] = 15,
 									["text"] = {
@@ -12024,6 +12023,31 @@ CrokUI:LoadData({
 									},
 									["width"] = 145,
 								},
+								["debuffs"] = {
+									["cooldownOrientation"] = "HORIZONTAL",
+									["countFont"] = "Expressway",
+									["xOffset"] = 30,
+									["growthX"] = "RIGHT",
+									["durationFont"] = "Expressway",
+									["countYOffset"] = 0,
+									["durationFontSize"] = 10,
+									["yOffset"] = -1,
+									["anchorPoint"] = "RIGHT",
+									["countXOffset"] = 0,
+									["perrow"] = 3,
+									["spacing"] = 5,
+									["attachTo"] = "FRAME",
+									["countFontSize"] = 8,
+									["growthY"] = "DOWN",
+									["size"] = 21,
+								},
+								["name"] = {
+									["abbrev"] = true,
+									["font"] = "Expressway",
+									["position"] = "TOP",
+									["fontSize"] = 9,
+									["yOffset"] = 4,
+								},
 								["castbar"] = {
 									["castTimeFormat"] = "REMAINING",
 									["enable"] = false,
@@ -12031,9 +12055,13 @@ CrokUI:LoadData({
 									["iconPosition"] = "LEFT",
 									["hideTime"] = true,
 									["height"] = 7,
-									["iconOffsetX"] = -1,
-									["font"] = "AvantGarde LT Bold",
 									["width"] = 130,
+									["font"] = "AvantGarde LT Bold",
+									["iconOffsetX"] = -1,
+								},
+								["iconFrame"] = {
+									["enable"] = true,
+									["size"] = 10,
 								},
 								["buffs"] = {
 									["countFontSize"] = 9,
@@ -12053,10 +12081,6 @@ CrokUI:LoadData({
 									["xOffset"] = 2,
 									["enable"] = false,
 									["yOffset"] = 0,
-								},
-								["iconFrame"] = {
-									["enable"] = true,
-									["size"] = 10,
 								},
 								["eliteIcon"] = {
 									["position"] = "TOP",
@@ -12071,68 +12095,68 @@ CrokUI:LoadData({
 							["threat"] = {
 								["goodTransition"] = {
 									["a"] = 1,
-									["r"] = 0.9411764705882353,
-									["g"] = 0.803921568627451,
 									["b"] = 0.02745098039215686,
+									["g"] = 0.803921568627451,
+									["r"] = 0.9411764705882353,
+								},
+								["badColor"] = {
+									["a"] = 1,
+									["b"] = 0.00392156862745098,
+									["g"] = 0,
+									["r"] = 1,
+								},
+								["goodColor"] = {
+									["a"] = 1,
+									["b"] = 0.0392156862745098,
+									["g"] = 0,
+									["r"] = 0.7450980392156863,
 								},
 								["badTransition"] = {
 									["a"] = 1,
 								},
-								["goodColor"] = {
-									["a"] = 1,
-									["r"] = 0.7450980392156863,
-									["g"] = 0,
-									["b"] = 0.0392156862745098,
-								},
-								["badColor"] = {
-									["a"] = 1,
-									["r"] = 1,
-									["g"] = 0,
-									["b"] = 0.00392156862745098,
-								},
 							},
 							["comboPoints"] = {
 								{
-									["r"] = 1,
-									["g"] = 0.9372549019607843,
 									["b"] = 0,
+									["g"] = 0.9372549019607843,
+									["r"] = 1,
 								}, -- [1]
 								{
-									["r"] = 1,
-									["g"] = 0.9372549019607843,
 									["b"] = 0,
+									["g"] = 0.9372549019607843,
+									["r"] = 1,
 								}, -- [2]
 								{
-									["r"] = 1,
-									["g"] = 0.5294117647058824,
 									["b"] = 0,
+									["g"] = 0.5294117647058824,
+									["r"] = 1,
 								}, -- [3]
 								{
-									["r"] = 1,
-									["g"] = 0.5294117647058824,
 									["b"] = 0,
+									["g"] = 0.5294117647058824,
+									["r"] = 1,
 								}, -- [4]
 								{
-									["r"] = 1,
-									["g"] = 0,
 									["b"] = 0,
+									["g"] = 0,
+									["r"] = 1,
 								}, -- [5]
 							},
 							["reactions"] = {
 								["good"] = {
-									["r"] = 0.09803921568627451,
-									["g"] = 0.6862745098039216,
 									["b"] = 0.1372549019607843,
+									["g"] = 0.6862745098039216,
+									["r"] = 0.09803921568627451,
 								},
 								["bad"] = {
-									["r"] = 0.7450980392156863,
-									["g"] = 0,
 									["b"] = 0.0392156862745098,
+									["g"] = 0,
+									["r"] = 0.7450980392156863,
 								},
 								["neutral"] = {
-									["r"] = 1,
-									["g"] = 0.8509803921568627,
 									["b"] = 0.196078431372549,
+									["g"] = 0.8509803921568627,
+									["r"] = 1,
 								},
 							},
 						},
@@ -12141,8 +12165,8 @@ CrokUI:LoadData({
 						["font"] = "Expressway",
 						["cooldown"] = {
 							["threshold"] = 0,
-							["checkSeconds"] = true,
 							["useIndicatorColor"] = false,
+							["checkSeconds"] = true,
 						},
 						["filters"] = {
 							["ElvUI_Totem"] = {
@@ -12152,122 +12176,98 @@ CrokUI:LoadData({
 							},
 						},
 					},
-					["databars"] = {
-						["petExperience"] = {
-							["font"] = "AvantGarde LT Bold",
-							["textFormat"] = "REM",
-							["hideAtMaxLevel"] = false,
-							["height"] = 10,
-							["enable"] = false,
-							["orientation"] = "HORIZONTAL",
-							["textSize"] = 10,
-							["width"] = 418,
+					["bags"] = {
+						["countFontSize"] = 11,
+						["itemLevelFont"] = "Expressway",
+						["split"] = {
+							["player"] = true,
 						},
-						["experience"] = {
-							["textFormat"] = "CURMAX",
-							["enable"] = false,
-							["width"] = 396,
-							["questXP"] = {
-								["color"] = {
-									["a"] = 0.81000000238419,
+						["currencyFormat"] = "ICON",
+						["bagSize"] = 31,
+						["itemLevelFontSize"] = 11,
+						["sortInverted"] = false,
+						["bagWidth"] = 333,
+						["countFont"] = "Expressway",
+						["itemLevel"] = false,
+						["vendorGrays"] = {
+							["interval"] = 0.1,
+							["enable"] = true,
+							["details"] = true,
+						},
+						["countFontOutline"] = "OUTLINE",
+						["bankSize"] = 28,
+						["bankWidth"] = 467,
+						["itemLevelFontOutline"] = "OUTLINE",
+						["junkIcon"] = true,
+						["colors"] = {
+							["items"] = {
+								["questItem"] = {
+									["g"] = 0.10196078431373,
+									["b"] = 0.10196078431373,
 								},
-								["enable"] = false,
-								["questCompletedOnly"] = true,
-								["showBubbles"] = true,
-								["tooltip"] = false,
 							},
-							["font"] = "Expressway",
-							["hideAtMaxLevel"] = false,
-							["fontOutline"] = "OUTLINE",
-							["height"] = 27,
-							["orientation"] = "HORIZONTAL",
-							["textSize"] = 15,
-							["showBubbles"] = true,
 						},
-						["reputation"] = {
-							["font"] = "AvantGarde LT Bold",
-							["textFormat"] = "REM",
-							["orientation"] = "HORIZONTAL",
-							["height"] = 10,
-							["textSize"] = 10,
-							["width"] = 418,
+						["cooldown"] = {
+							["fonts"] = {
+								["font"] = "AvantGarde LT Bold",
+							},
 						},
+						["moneyFormat"] = "FULL",
 					},
 					["cooldown"] = {
 						["hhmmColor"] = {
-							["r"] = 1,
-							["g"] = 1,
 							["b"] = 1,
+							["g"] = 1,
+							["r"] = 1,
 						},
 						["mmssColor"] = {
-							["r"] = 0.9686274509803901,
-							["g"] = 1,
 							["b"] = 0.9686274509803901,
+							["g"] = 1,
+							["r"] = 0.9686274509803901,
 						},
 						["secondsColor"] = {
-							["r"] = 0.94901960784314,
 							["b"] = 0.94901960784314,
+							["r"] = 0.94901960784314,
 						},
 						["threshold"] = 0,
-						["daysColor"] = {
-							["g"] = 1,
-							["r"] = 0.97647058823529,
+						["hoursColor"] = {
+							["b"] = 0.9843137254902,
+							["r"] = 0.97254901960784,
 						},
 						["useIndicatorColor"] = true,
+						["checkSeconds"] = true,
+						["expiringColor"] = {
+							["b"] = 0.94901960784314,
+							["g"] = 1,
+							["r"] = 0.94901960784314,
+						},
 						["fonts"] = {
 							["enable"] = true,
 							["font"] = "Expressway",
 							["fontSize"] = 16,
 						},
-						["expiringColor"] = {
-							["r"] = 0.94901960784314,
+						["daysColor"] = {
 							["g"] = 1,
-							["b"] = 0.94901960784314,
-						},
-						["checkSeconds"] = true,
-						["hoursColor"] = {
-							["r"] = 0.97254901960784,
-							["b"] = 0.9843137254902,
+							["r"] = 0.97647058823529,
 						},
 					},
-					["chat"] = {
-						["fontSize"] = 11,
-						["tabFontOutline"] = "OUTLINE",
-						["tabFont"] = "Expressway",
-						["historySize"] = 200,
-						["showHistory"] = {
-							["YELL"] = false,
-							["BATTLEGROUND"] = false,
-							["EMOTE"] = false,
-							["SAY"] = false,
-							["CHANNEL"] = false,
-							["PARTY"] = false,
-						},
-						["panelColorConverted"] = true,
-						["fontOutline"] = "OUTLINE",
-						["panelWidthRight"] = 290,
-						["panelBackdrop"] = "LEFT",
-						["customTimeColor"] = {
-							["r"] = 1,
-							["g"] = 1,
-							["b"] = 1,
-						},
-						["numScrollMessages"] = 4,
-						["panelColor"] = {
-							["a"] = 1,
-							["r"] = 0.05882352941176471,
-							["g"] = 0.05882352941176471,
-							["b"] = 0.05882352941176471,
-						},
-						["maxLines"] = 160,
-						["panelHeightRight"] = 260,
+					["auras"] = {
 						["font"] = "Expressway",
-						["tabSelectedTextEnabled"] = true,
-						["panelHeight"] = 250,
-						["timeStampFormat"] = "%H:%M",
-						["tabFontSize"] = 11,
-						["tapFontSize"] = 14,
-						["panelWidth"] = 450,
+						["buffs"] = {
+							["countFontSize"] = 11,
+							["durationFontSize"] = 11,
+							["horizontalSpacing"] = 4,
+							["size"] = 30,
+						},
+						["debuffs"] = {
+							["countFontSize"] = 11,
+							["durationFontSize"] = 11,
+							["size"] = 36,
+							["verticalSpacing"] = 0,
+							["horizontalSpacing"] = 4,
+							["wrapAfter"] = 10,
+						},
+						["fontOutline"] = "OUTLINE",
 					},
 				},
 				["global"] = {
@@ -12280,44 +12280,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 0,
-											["g"] = 0.50196078431373,
 											["r"] = 1,
+											["g"] = 0.50196078431373,
+											["b"] = 0,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -12339,12 +12339,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -12353,56 +12353,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = true,
 										["square"] = false,
-										["diamond"] = false,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
 										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["diamond"] = false,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -12427,25 +12416,36 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -12456,44 +12456,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 0,
-											["g"] = 0,
 											["r"] = 1,
+											["g"] = 0,
+											["b"] = 0,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -12515,12 +12515,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -12529,56 +12529,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["square"] = false,
-										["diamond"] = false,
-										["moon"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
 										["cross"] = true,
+										["moon"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["diamond"] = false,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -12603,25 +12592,36 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -12632,44 +12632,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 0.9411764705882401,
-											["g"] = 0.8,
 											["r"] = 0.41176470588235,
+											["g"] = 0.8,
+											["b"] = 0.9411764705882401,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -12691,12 +12691,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -12705,56 +12705,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["square"] = false,
-										["diamond"] = false,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
 										["moon"] = true,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["diamond"] = false,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -12779,33 +12768,53 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
 							["ElvUI_Boss"] = {
 								["actions"] = {
 									["iconOnly"] = false,
-									["hide"] = false,
-									["icon"] = false,
+									["flash"] = {
+										["color"] = {
+											["a"] = 1,
+											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
+										},
+										["speed"] = 4,
+										["enable"] = false,
+									},
+									["alpha"] = -1,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
@@ -12814,37 +12823,28 @@ CrokUI:LoadData({
 										["health"] = false,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
-									["alpha"] = -1,
-									["flash"] = {
-										["color"] = {
-											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
-											["r"] = 1,
-										},
-										["enable"] = false,
-										["speed"] = 4,
-									},
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -12866,12 +12866,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -12882,80 +12882,14 @@ CrokUI:LoadData({
 									["healthThreshold"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["isTarget"] = false,
 									["maxlevel"] = 0,
-									["outOfCombat"] = false,
+									["isTarget"] = false,
+									["powerThreshold"] = false,
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
-									["raidTarget"] = {
-										["circle"] = false,
-										["square"] = false,
-										["diamond"] = false,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
-										["moon"] = false,
-									},
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
-									},
-									["notTarget"] = false,
-									["nameplateType"] = {
-										["friendlyPlayer"] = false,
-										["enemyPlayer"] = false,
-										["friendlyNPC"] = false,
-									},
-									["minlevel"] = 0,
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
-									["overHealthThreshold"] = 0,
-									["underHealthThreshold"] = 0,
-									["overPowerThreshold"] = 0,
-									["instanceDifficulty"] = {
-										["dungeon"] = {
-											["normal"] = false,
-											["heroic"] = false,
-										},
-										["raid"] = {
-											["normal"] = false,
-											["heroic"] = false,
-										},
-									},
-									["underPowerThreshold"] = 0,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
+									["outOfCombat"] = false,
 									["casting"] = {
 										["isChanneling"] = false,
 										["isCasting"] = false,
@@ -12966,7 +12900,73 @@ CrokUI:LoadData({
 										["notCasting"] = false,
 										["interruptible"] = false,
 									},
-									["powerThreshold"] = false,
+									["raidTarget"] = {
+										["circle"] = false,
+										["square"] = false,
+										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["diamond"] = false,
+									},
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
+									},
+									["notTarget"] = false,
+									["nameplateType"] = {
+										["friendlyPlayer"] = false,
+										["enemyPlayer"] = false,
+										["friendlyNPC"] = false,
+									},
+									["minlevel"] = 0,
+									["underPowerThreshold"] = 0,
+									["instanceDifficulty"] = {
+										["dungeon"] = {
+											["normal"] = false,
+											["heroic"] = false,
+										},
+										["raid"] = {
+											["normal"] = false,
+											["heroic"] = false,
+										},
+									},
+									["overHealthThreshold"] = 0,
+									["underHealthThreshold"] = 0,
+									["overPowerThreshold"] = 0,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -12977,44 +12977,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 0.6156862745098,
-											["g"] = 0.6156862745098,
 											["r"] = 0.6156862745098,
+											["g"] = 0.6156862745098,
+											["b"] = 0.6156862745098,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -13036,12 +13036,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -13050,56 +13050,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["square"] = false,
-										["diamond"] = false,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = true,
 										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = true,
+										["diamond"] = false,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -13124,25 +13113,36 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -13153,44 +13153,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 0,
 											["r"] = 1,
+											["g"] = 0,
+											["b"] = 1,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -13212,12 +13212,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -13226,56 +13226,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["square"] = false,
-										["diamond"] = true,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
 										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["diamond"] = true,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -13300,25 +13289,36 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -13329,44 +13329,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 0,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 0,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -13388,12 +13388,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -13402,56 +13402,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["diamond"] = false,
-										["square"] = false,
-										["cross"] = false,
-										["star"] = true,
-										["triangle"] = false,
-										["skull"] = false,
 										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = true,
+										["skull"] = false,
+										["square"] = false,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -13476,72 +13465,83 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
 							["ElvUI_Totem"] = {
 								["actions"] = {
-									["hide"] = false,
-									["icon"] = false,
+									["flash"] = {
+										["color"] = {
+											["a"] = 1,
+											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
+										},
+										["speed"] = 4,
+										["enable"] = false,
+									},
+									["alpha"] = -1,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
-									["scale"] = 1,
 									["color"] = {
 										["health"] = false,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
+									["scale"] = 1,
 									["nameOnly"] = false,
-									["alpha"] = -1,
-									["flash"] = {
-										["color"] = {
-											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
-											["r"] = 1,
-										},
-										["enable"] = false,
-										["speed"] = 4,
-									},
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -13562,12 +13562,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -13577,47 +13577,50 @@ CrokUI:LoadData({
 									["instanceType"] = {
 										["sanctuary"] = false,
 										["party"] = false,
-										["pvp"] = false,
+										["none"] = false,
 										["raid"] = false,
 										["arena"] = false,
-										["none"] = false,
+										["pvp"] = false,
 									},
 									["healthThreshold"] = false,
 									["curlevel"] = 0,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["outOfCombat"] = false,
-									["isTarget"] = false,
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["level"] = false,
+									["maxlevel"] = 0,
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["outOfCombat"] = false,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["raidTarget"] = {
 										["circle"] = false,
 										["square"] = false,
-										["diamond"] = false,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
 										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["diamond"] = false,
 									},
-									["isResting"] = false,
+									["powerThreshold"] = false,
 									["underPowerThreshold"] = 0,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -13627,14 +13630,7 @@ CrokUI:LoadData({
 										["friendlyNPC"] = false,
 									},
 									["minlevel"] = 0,
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["notTarget"] = false,
 									["instanceDifficulty"] = {
 										["dungeon"] = {
 											["normal"] = false,
@@ -13648,25 +13644,29 @@ CrokUI:LoadData({
 									["overHealthThreshold"] = 0,
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["notTarget"] = false,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["isResting"] = false,
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -13677,44 +13677,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["b"] = 0,
-											["g"] = 1,
 											["r"] = 0,
+											["g"] = 1,
+											["b"] = 0,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -13736,12 +13736,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -13750,56 +13750,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["diamond"] = false,
-										["square"] = false,
-										["moon"] = false,
-										["triangle"] = true,
-										["star"] = false,
-										["skull"] = false,
 										["cross"] = false,
+										["moon"] = false,
+										["star"] = false,
+										["triangle"] = true,
+										["skull"] = false,
+										["square"] = false,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -13824,25 +13813,36 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -13853,44 +13853,44 @@ CrokUI:LoadData({
 										["health"] = true,
 										["borderColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
 										["nameColor"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
+										["name"] = false,
+										["border"] = false,
 										["healthColor"] = {
 											["a"] = 1,
-											["r"] = 0,
-											["g"] = 0,
 											["b"] = 1,
+											["g"] = 0,
+											["r"] = 0,
 										},
-										["border"] = false,
-										["name"] = false,
 									},
 									["nameOnly"] = false,
 									["alpha"] = -1,
 									["flash"] = {
 										["color"] = {
 											["a"] = 1,
-											["b"] = 1,
-											["g"] = 1,
 											["r"] = 1,
+											["g"] = 1,
+											["b"] = 1,
 										},
-										["enable"] = false,
 										["speed"] = 4,
+										["enable"] = false,
 									},
-									["hide"] = false,
-									["scale"] = 1,
-									["icon"] = false,
 									["texture"] = {
 										["enable"] = false,
 										["texture"] = "ElvUI Norm",
 									},
+									["scale"] = 1,
+									["icon"] = false,
+									["hide"] = false,
 								},
 								["triggers"] = {
 									["totems"] = {
@@ -13912,12 +13912,12 @@ CrokUI:LoadData({
 										["e6"] = true,
 										["f6"] = true,
 										["o1"] = true,
-										["w5"] = true,
-										["w4"] = true,
-										["f5"] = true,
-										["f4"] = true,
-										["f2"] = true,
 										["f1"] = true,
+										["f2"] = true,
+										["f4"] = true,
+										["f5"] = true,
+										["w4"] = true,
+										["w5"] = true,
 									},
 									["uniqueUnits"] = {
 										["enable"] = false,
@@ -13926,56 +13926,45 @@ CrokUI:LoadData({
 									},
 									["isResting"] = false,
 									["healthThreshold"] = false,
-									["maxlevel"] = 0,
+									["isTarget"] = false,
 									["curlevel"] = 0,
-									["outOfCombat"] = false,
+									["level"] = false,
 									["role"] = {
 										["tank"] = false,
-										["damager"] = false,
 										["healer"] = false,
+										["damager"] = false,
 									},
-									["buffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
+									["casting"] = {
+										["isChanneling"] = false,
+										["isCasting"] = false,
+										["notSpell"] = false,
+										["notChanneling"] = false,
+										["spells"] = {
 										},
+										["notCasting"] = false,
+										["interruptible"] = false,
 									},
-									["isTarget"] = false,
-									["cooldowns"] = {
-										["mustHaveAll"] = false,
-										["names"] = {
-										},
+									["maxlevel"] = 0,
+									["reactionType"] = {
+										["neutral"] = false,
+										["enabled"] = false,
+										["friendly"] = false,
+										["hostile"] = false,
 									},
 									["priority"] = 1,
-									["healthUsePlayer"] = false,
-									["instanceType"] = {
-										["sanctuary"] = false,
-										["party"] = false,
-										["pvp"] = false,
-										["raid"] = false,
-										["arena"] = false,
-										["none"] = false,
-									},
+									["outOfCombat"] = false,
+									["powerThreshold"] = false,
 									["raidTarget"] = {
 										["circle"] = false,
 										["diamond"] = false,
-										["square"] = true,
-										["cross"] = false,
-										["star"] = false,
-										["triangle"] = false,
-										["skull"] = false,
 										["moon"] = false,
+										["cross"] = false,
+										["triangle"] = false,
+										["star"] = false,
+										["skull"] = false,
+										["square"] = true,
 									},
-									["debuffs"] = {
-										["minTimeLeft"] = 0,
-										["mustHaveAll"] = false,
-										["missing"] = false,
-										["maxTimeLeft"] = 0,
-										["names"] = {
-										},
-									},
+									["underPowerThreshold"] = 0,
 									["notTarget"] = false,
 									["nameplateType"] = {
 										["enemyNPC"] = false,
@@ -14000,25 +13989,36 @@ CrokUI:LoadData({
 									},
 									["underHealthThreshold"] = 0,
 									["overPowerThreshold"] = 0,
-									["underPowerThreshold"] = 0,
-									["powerThreshold"] = false,
-									["reactionType"] = {
-										["neutral"] = false,
-										["friendly"] = false,
-										["hostile"] = false,
-										["enabled"] = false,
-									},
-									["casting"] = {
-										["isChanneling"] = false,
-										["isCasting"] = false,
-										["notSpell"] = false,
-										["notChanneling"] = false,
-										["spells"] = {
+									["debuffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
 										},
-										["notCasting"] = false,
-										["interruptible"] = false,
 									},
-									["level"] = false,
+									["instanceType"] = {
+										["sanctuary"] = false,
+										["party"] = false,
+										["none"] = false,
+										["raid"] = false,
+										["arena"] = false,
+										["pvp"] = false,
+									},
+									["cooldowns"] = {
+										["mustHaveAll"] = false,
+										["names"] = {
+										},
+									},
+									["buffs"] = {
+										["minTimeLeft"] = 0,
+										["mustHaveAll"] = false,
+										["missing"] = false,
+										["maxTimeLeft"] = 0,
+										["names"] = {
+										},
+									},
+									["healthUsePlayer"] = false,
 									["inCombat"] = false,
 								},
 							},
@@ -14027,7 +14027,6 @@ CrokUI:LoadData({
 					["unitframe"] = {
 						["aurafilters"] = {
 							["RaidDebuffs_ToGC"] = {
-								["type"] = "Whitelist",
 								["spells"] = {
 									["Toxina paralizadora"] = {
 										["enable"] = true,
@@ -14079,12 +14078,12 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Aflicción inestable"] = {
+									["¡Snoboldado!"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Colisión monumental"] = {
+									["Bomba de Fuego"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14094,7 +14093,7 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Perforador nerubiano"] = {
+									["Colisión monumental"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14114,7 +14113,7 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Miedo"] = {
+									["Alarido psíquico"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14134,32 +14133,27 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Alarido psíquico"] = {
+									["Miedo"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Bomba de Fuego"] = {
+									["Perforador nerubiano"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["¡Snoboldado!"] = {
+									["Aflicción inestable"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
 								},
+								["type"] = "Whitelist",
 							},
 							["RaidDebuffs_OS"] = {
-								["type"] = "Whitelist",
 								["spells"] = {
 									["Tsunami de llamas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Lluvia de Fuego"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14169,41 +14163,327 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
+									["Lluvia de Fuego"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
 								},
-							},
-							["RaidDebuffs_EoE"] = {
 								["type"] = "Whitelist",
+							},
+							["Debuff Indicators"] = {
 								["spells"] = {
+									["Fundir relámpagos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Fiebre decrépita"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Cuchillo de sierra"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
 									["Aliento Arcano"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Oleada de poder"] = {
+									["Gas inmundo"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe hiriente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Agarre pétreo"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Toque de la luz"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Trampa arácnida"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Moco pegajoso"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Marca del campeón caído"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste necrótica"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Dominar mente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Empalar"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste mortífera"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe de fusión"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Raíces férreas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Pacto de los Caído Oscuro"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bomba de gravedad"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Marca de los Ignotos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe desequilibrante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Frío penetrante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Piroexplosión"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bola de Fuego vil"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Exprimir"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Poder sobrecogedor"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste desatada"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Toque de la oscuridad"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Furia de la naturaleza"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Maldición de alivio"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Segador de almas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Infección mutada"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Veneno necrótico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Señal de Escarcha"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Baliza de llamas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Concha de Napalm"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Expiación oscura"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Combustión ígnea"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Tumba de hielo"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Estrangular"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Perseguido"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bendición de Sara"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Empalado"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Explosión de plasma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Hinchazón gaseosa"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Espora de gas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Incinerar carne"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bilis ardiente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Maldición de sopor"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Olla de escoria"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Chillido de alma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Luz abrasadora"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Perseguido por Anub'arak"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Alarido psíquico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Consumo de alma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Inyección mutante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Sombras enjambradoras"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Explosión de Escarcha"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
 								},
+								["type"] = "Whitelist",
 							},
 							["RaidDebuffs_RS"] = {
-								["type"] = "Whitelist",
 								["spells"] = {
-									["Combustión"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
 									["Consumo"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
+									["Combustión"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
 								},
+								["type"] = "Whitelist",
 							},
 							["Blacklist"] = {
 								["spells"] = {
-									["Cerveza negra de Kreeg"] = {
+									["Agostar"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14213,7 +14493,7 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Agostar"] = {
+									["Cerveza negra de Kreeg"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14221,7 +14501,6 @@ CrokUI:LoadData({
 								},
 							},
 							["RaidDebuffs_Naxx"] = {
-								["type"] = "Whitelist",
 								["spells"] = {
 									["Escalofrío"] = {
 										["enable"] = true,
@@ -14278,27 +14557,27 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Flor de muerte"] = {
+									["Salva de descarga de veneno"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Trampa arácnida"] = {
+									["Carga de veneno"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Drenaje de vida"] = {
+									["Descarga de hielo"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Veneno virulento"] = {
+									["Putrefacción de carne"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Entorpecer"] = {
+									["Nova de Escarcha"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14313,7 +14592,7 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Polimorfia"] = {
+									["Entorpecer"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14328,50 +14607,608 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Nova de Escarcha"] = {
+									["Polimorfia"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Putrefacción de carne"] = {
+									["Veneno virulento"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Descarga de hielo"] = {
+									["Drenaje de vida"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Carga de veneno"] = {
+									["Trampa arácnida"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Salva de descarga de veneno"] = {
+									["Flor de muerte"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
 								},
+								["type"] = "Whitelist",
 							},
 							["RaidDebuffs_VoA"] = {
-								["type"] = "Whitelist",
 								["spells"] = {
-									["Mordedura de Escarcha"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
 									["Ceniza flamígera"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
+									["Mordedura de Escarcha"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+								},
+								["type"] = "Whitelist",
+							},
+							["TurtleBuffs"] = {
+								["spells"] = {
+									["Resurrección con piedra de alma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Estimular"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
 								},
 							},
-							["RaidDebuffs_Ulduar"] = {
+							["RaidDebuffs_ICC"] = {
+								["spells"] = {
+									["Frenesí incontrolable"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Helado hasta los huesos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Raudal de mocos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Moco pegajoso"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Porrazo de sangre"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Espejo de sangre"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Muerte y descomposición"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe barbárico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe necrótico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Fiebre de Escarcha"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Esencia de la Reina de Sangre"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Chispas relumbrantes"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Corrosión"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Runa sangrienta"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Escalofrío penetrante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Devorar humanoide"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Recolectar alma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Putrefacción parasitante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Sed de sangre frenética"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Magia desencadenada"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Ráfaga de ácido"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Tajo delirante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Moco maleable"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Asfixia"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Prisión de las Sombras"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Sacudida mística"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Sangre hirviente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Inestabilidad"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Invierno sin remordimientos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Pulverizador de babosa"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Dolor y sufrimiento"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Desgarrar carne"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Vigor esmeralda"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Hinchazón gástrica"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Infectado recientemente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Pesadillas retorcidas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Pulverizador de tripas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste mutada"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Herida mortal"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Estado onírico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Aroma de sangre"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Toque de insignificancia"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Pus burbujeante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Esporas contagiadas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Infestar"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Charco de baba"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Llama fría"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+								},
 								["type"] = "Whitelist",
+							},
+							["CCDebuffs"] = {
+								["spells"] = {
+									["Tifón"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+								},
+							},
+							["BLACKLIST: Debuff Indicators"] = {
+								["spells"] = {
+									["Fundir relámpagos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Fiebre decrépita"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Cuchillo de sierra"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Aliento Arcano"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Gas inmundo"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe hiriente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Agarre pétreo"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Toque de la luz"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Trampa arácnida"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Moco pegajoso"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Marca del campeón caído"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste necrótica"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Dominar mente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Empalar"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste mortífera"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe de fusión"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Raíces férreas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Pacto de los Caído Oscuro"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bomba de gravedad"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Marca de los Ignotos"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Golpe desequilibrante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Frío penetrante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Piroexplosión"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bola de Fuego vil"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Exprimir"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Poder sobrecogedor"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Peste desatada"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Toque de la oscuridad"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Furia de la naturaleza"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Maldición de alivio"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Segador de almas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Infección mutada"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Veneno necrótico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Señal de Escarcha"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Baliza de llamas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Concha de Napalm"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Expiación oscura"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Combustión ígnea"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Tumba de hielo"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Estrangular"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Perseguido"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bendición de Sara"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Empalado"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Explosión de plasma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Hinchazón gaseosa"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Espora de gas"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Incinerar carne"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Bilis ardiente"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Maldición de sopor"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Olla de escoria"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Chillido de alma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Luz abrasadora"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Perseguido por Anub'arak"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Alarido psíquico"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Consumo de alma"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Inyección mutante"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Sombras enjambradoras"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+									["Explosión de Escarcha"] = {
+										["enable"] = true,
+										["priority"] = 0,
+										["stackThreshold"] = 0,
+									},
+								},
+								["type"] = "Blacklist",
+							},
+							["RaidDebuffs_Ulduar"] = {
 								["spells"] = {
 									["Perturbación estática"] = {
 										["enable"] = true,
@@ -14473,17 +15310,17 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Cambiar de fase"] = {
+									["Nova de piedra"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Apatía"] = {
+									["Maldición de la fatalidad"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Enseña de relámpagos"] = {
+									["Ventisca"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14503,7 +15340,7 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Petrificar articulaciones"] = {
+									["Vapores de saronita"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14518,12 +15355,12 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Apretón de conservador"] = {
+									["Destripar carne"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Destripar carne"] = {
+									["Apretón de conservador"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14533,7 +15370,7 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Vapores de saronita"] = {
+									["Petrificar articulaciones"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14543,286 +15380,27 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Ventisca"] = {
+									["Apatía"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Maldición de la fatalidad"] = {
+									["Enseña de relámpagos"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Nova de piedra"] = {
+									["Cambiar de fase"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
 								},
-							},
-							["RaidDebuffs_ICC"] = {
 								["type"] = "Whitelist",
-								["spells"] = {
-									["Frenesí incontrolable"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Helado hasta los huesos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Raudal de mocos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Moco pegajoso"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Porrazo de sangre"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Espejo de sangre"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Muerte y descomposición"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe barbárico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe necrótico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Fiebre de Escarcha"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Esencia de la Reina de Sangre"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Chispas relumbrantes"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Corrosión"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Runa sangrienta"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Escalofrío penetrante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Devorar humanoide"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Recolectar alma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Putrefacción parasitante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Llama fría"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Charco de baba"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Ráfaga de ácido"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Tajo delirante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Moco maleable"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Asfixia"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Prisión de las Sombras"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Infestar"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Esporas contagiadas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Inestabilidad"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Invierno sin remordimientos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Desgarrar carne"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Dolor y sufrimiento"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Pulverizador de babosa"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Aroma de sangre"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Hinchazón gástrica"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Infectado recientemente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Pesadillas retorcidas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Herida mortal"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste mutada"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Pulverizador de tripas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Estado onírico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Vigor esmeralda"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Toque de insignificancia"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Pus burbujeante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Sangre hirviente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Sacudida mística"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Magia desencadenada"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Sed de sangre frenética"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-								},
 							},
-							["CCDebuffs"] = {
+							["RaidDebuffs_EoE"] = {
 								["spells"] = {
-									["Tifón"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-								},
-							},
-							["BLACKLIST: Debuff Indicators"] = {
-								["type"] = "Blacklist",
-								["spells"] = {
-									["Fundir relámpagos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Fiebre decrépita"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Cuchillo de sierra"] = {
+									["Oleada de poder"] = {
 										["enable"] = true,
 										["priority"] = 0,
 										["stackThreshold"] = 0,
@@ -14832,586 +15410,8 @@ CrokUI:LoadData({
 										["priority"] = 0,
 										["stackThreshold"] = 0,
 									},
-									["Gas inmundo"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe hiriente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Agarre pétreo"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Toque de la luz"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Trampa arácnida"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Moco pegajoso"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Marca del campeón caído"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste necrótica"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Dominar mente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Empalar"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Explosión de Escarcha"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe de fusión"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Raíces férreas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Pacto de los Caído Oscuro"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bomba de gravedad"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Marca de los Ignotos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe desequilibrante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Frío penetrante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Piroexplosión"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Inyección mutante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Toque de la oscuridad"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Poder sobrecogedor"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste desatada"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Consumo de alma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Furia de la naturaleza"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Alarido psíquico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Perseguido por Anub'arak"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Infección mutada"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Veneno necrótico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Luz abrasadora"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Baliza de llamas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Concha de Napalm"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Expiación oscura"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bendición de Sara"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Tumba de hielo"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Estrangular"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Perseguido"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Combustión ígnea"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Empalado"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Maldición de sopor"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Hinchazón gaseosa"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Espora de gas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Incinerar carne"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bilis ardiente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Explosión de plasma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Olla de escoria"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Chillido de alma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Señal de Escarcha"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Segador de almas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Maldición de alivio"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Exprimir"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bola de Fuego vil"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Sombras enjambradoras"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste mortífera"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
 								},
-							},
-							["TurtleBuffs"] = {
-								["spells"] = {
-									["Resurrección con piedra de alma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Estimular"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-								},
-							},
-							["Debuff Indicators"] = {
 								["type"] = "Whitelist",
-								["spells"] = {
-									["Fundir relámpagos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Fiebre decrépita"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Cuchillo de sierra"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Aliento Arcano"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Gas inmundo"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe hiriente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Agarre pétreo"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Toque de la luz"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Trampa arácnida"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Moco pegajoso"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Marca del campeón caído"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste necrótica"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Dominar mente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Empalar"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Explosión de Escarcha"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe de fusión"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Raíces férreas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Pacto de los Caído Oscuro"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bomba de gravedad"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Marca de los Ignotos"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Golpe desequilibrante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Frío penetrante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Piroexplosión"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Inyección mutante"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Toque de la oscuridad"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Poder sobrecogedor"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste desatada"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Consumo de alma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Furia de la naturaleza"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Alarido psíquico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Perseguido por Anub'arak"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Infección mutada"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Veneno necrótico"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Luz abrasadora"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Baliza de llamas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Concha de Napalm"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Expiación oscura"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bendición de Sara"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Tumba de hielo"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Estrangular"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Perseguido"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Combustión ígnea"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Empalado"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Maldición de sopor"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Hinchazón gaseosa"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Espora de gas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Incinerar carne"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bilis ardiente"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Explosión de plasma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Olla de escoria"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Chillido de alma"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Señal de Escarcha"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Segador de almas"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Maldición de alivio"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Exprimir"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Bola de Fuego vil"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Sombras enjambradoras"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-									["Peste mortífera"] = {
-										["enable"] = true,
-										["priority"] = 0,
-										["stackThreshold"] = 0,
-									},
-								},
 							},
 						},
 						["buffwatch"] = {
@@ -15425,13 +15425,13 @@ CrokUI:LoadData({
 									["textThreshold"] = -1,
 									["yOffset"] = 0,
 									["style"] = "texturedIcon",
-									["sizeOverride"] = 15,
-									["color"] = {
-										["b"] = 1,
-										["g"] = 0.41960784313725,
-										["r"] = 0,
-									},
 									["id"] = 47883,
+									["color"] = {
+										["r"] = 0,
+										["g"] = 0.41960784313725,
+										["b"] = 1,
+									},
+									["sizeOverride"] = 15,
 								},
 								[48066] = {
 									["enabled"] = true,
@@ -15441,12 +15441,12 @@ CrokUI:LoadData({
 									["yOffset"] = 0,
 									["style"] = "texturedIcon",
 									["xOffset"] = 0,
-									["color"] = {
-										["r"] = 1,
-										["g"] = 0,
-										["b"] = 0,
-									},
 									["sizeOverride"] = 10,
+									["color"] = {
+										["b"] = 0,
+										["g"] = 0,
+										["r"] = 1,
+									},
 									["onlyShowMissing"] = false,
 								},
 							},
@@ -15473,12 +15473,12 @@ CrokUI:LoadData({
 									["yOffset"] = 0,
 									["style"] = "texturedIcon",
 									["xOffset"] = 0,
-									["color"] = {
-										["r"] = 1,
-										["g"] = 0,
-										["b"] = 0,
-									},
 									["anyUnit"] = true,
+									["color"] = {
+										["b"] = 0,
+										["g"] = 0,
+										["r"] = 1,
+									},
 									["onlyShowMissing"] = false,
 								},
 								[1038] = {
@@ -15488,25 +15488,6 @@ CrokUI:LoadData({
 									["style"] = "texturedIcon",
 									["yOffset"] = -2,
 								},
-								[1044] = {
-									["enabled"] = false,
-									["sizeOverride"] = 13,
-									["point"] = "BOTTOMLEFT",
-									["style"] = "texturedIcon",
-									["yOffset"] = -3,
-								},
-								[53563] = {
-									["anyUnit"] = false,
-									["style"] = "texturedIcon",
-									["color"] = {
-										["r"] = 1,
-										["g"] = 0,
-										["b"] = 0,
-									},
-									["sizeOverride"] = 15,
-									["decimalThreshold"] = -1,
-									["point"] = "BOTTOMRIGHT",
-								},
 								[53601] = {
 									["anyUnit"] = false,
 									["style"] = "texturedIcon",
@@ -15514,12 +15495,31 @@ CrokUI:LoadData({
 									["sizeOverride"] = 15,
 									["onlyShowMissing"] = false,
 								},
+								[53563] = {
+									["anyUnit"] = false,
+									["style"] = "texturedIcon",
+									["color"] = {
+										["b"] = 0,
+										["g"] = 0,
+										["r"] = 1,
+									},
+									["point"] = "BOTTOMRIGHT",
+									["decimalThreshold"] = -1,
+									["sizeOverride"] = 15,
+								},
+								[1044] = {
+									["enabled"] = false,
+									["sizeOverride"] = 13,
+									["point"] = "BOTTOMLEFT",
+									["style"] = "texturedIcon",
+									["yOffset"] = -3,
+								},
 							},
 							["MAGE"] = {
 								[54646] = {
-									["style"] = "texturedIcon",
-									["sizeOverride"] = 15,
 									["point"] = "TOPLEFT",
+									["sizeOverride"] = 15,
+									["style"] = "texturedIcon",
 									["onlyShowMissing"] = false,
 								},
 								[48066] = {
@@ -15530,12 +15530,12 @@ CrokUI:LoadData({
 									["yOffset"] = 0,
 									["style"] = "texturedIcon",
 									["xOffset"] = 0,
-									["color"] = {
-										["r"] = 1,
-										["g"] = 0,
-										["b"] = 0,
-									},
 									["sizeOverride"] = 10,
+									["color"] = {
+										["b"] = 0,
+										["g"] = 0,
+										["r"] = 1,
+									},
 									["onlyShowMissing"] = false,
 								},
 							},
@@ -15545,9 +15545,9 @@ CrokUI:LoadData({
 									["style"] = "texturedIcon",
 									["xOffset"] = -16,
 									["color"] = {
-										["b"] = 0.72549019607843,
-										["g"] = 0,
 										["r"] = 1,
+										["g"] = 0,
+										["b"] = 0.72549019607843,
 									},
 									["textColor"] = {
 										["g"] = 0.90196078431373,
@@ -15559,12 +15559,12 @@ CrokUI:LoadData({
 									["style"] = "texturedIcon",
 									["point"] = "TOPRIGHT",
 									["color"] = {
-										["b"] = 0,
-										["g"] = 0,
 										["r"] = 1,
+										["g"] = 0,
+										["b"] = 0,
 									},
-									["anyUnit"] = false,
 									["decimalThreshold"] = 0,
+									["anyUnit"] = false,
 									["textColor"] = {
 										["g"] = 0.90196078431373,
 										["b"] = 0,
@@ -15573,18 +15573,18 @@ CrokUI:LoadData({
 								[48441] = {
 									["sizeOverride"] = 15,
 									["style"] = "texturedIcon",
+									["onlyShowMissing"] = false,
+									["color"] = {
+										["r"] = 0,
+										["g"] = 0.75686274509804,
+										["b"] = 1,
+									},
+									["decimalThreshold"] = -1,
+									["point"] = "BOTTOMRIGHT",
 									["textColor"] = {
 										["g"] = 0.90196078431373,
 										["b"] = 0,
 									},
-									["color"] = {
-										["b"] = 1,
-										["g"] = 0.75686274509804,
-										["r"] = 0,
-									},
-									["point"] = "BOTTOMRIGHT",
-									["decimalThreshold"] = -1,
-									["onlyShowMissing"] = false,
 								},
 								[48443] = {
 									["sizeOverride"] = 15,
@@ -15605,12 +15605,12 @@ CrokUI:LoadData({
 									["yOffset"] = 0,
 									["style"] = "texturedIcon",
 									["xOffset"] = 0,
-									["sizeOverride"] = 10,
 									["color"] = {
-										["b"] = 0,
-										["g"] = 0,
 										["r"] = 1,
+										["g"] = 0,
+										["b"] = 0,
 									},
+									["sizeOverride"] = 10,
 									["onlyShowMissing"] = false,
 								},
 							},
@@ -15631,12 +15631,12 @@ CrokUI:LoadData({
 									["yOffset"] = 0,
 									["style"] = "texturedIcon",
 									["xOffset"] = 0,
-									["color"] = {
-										["r"] = 1,
-										["g"] = 0,
-										["b"] = 0,
-									},
 									["sizeOverride"] = 10,
+									["color"] = {
+										["b"] = 0,
+										["g"] = 0,
+										["r"] = 1,
+									},
 									["onlyShowMissing"] = false,
 								},
 								[61301] = {
@@ -15650,12 +15650,12 @@ CrokUI:LoadData({
 									["style"] = "texturedIcon",
 									["point"] = "BOTTOMRIGHT",
 									["color"] = {
-										["r"] = 1,
-										["g"] = 1,
 										["b"] = 1,
+										["g"] = 1,
+										["r"] = 1,
 									},
-									["anyUnit"] = false,
 									["decimalThreshold"] = 1,
+									["anyUnit"] = false,
 									["onlyShowMissing"] = false,
 								},
 							},
@@ -15678,9 +15678,9 @@ CrokUI:LoadData({
 									["anyUnit"] = false,
 									["style"] = "texturedIcon",
 									["color"] = {
-										["b"] = 0,
-										["g"] = 0,
 										["r"] = 1,
+										["g"] = 0,
+										["b"] = 0,
 									},
 									["point"] = "TOPRIGHT",
 									["sizeOverride"] = 15,
@@ -15706,7 +15706,6 @@ CrokUI:LoadData({
 			},
 			["ElvPrivateDB"] = {
 				["profile"] = {
-					["install_complete"] = "6.09",
 					["enhanced"] = {
 						["minimapButtonGrabber"] = true,
 						["character"] = {
@@ -15717,16 +15716,17 @@ CrokUI:LoadData({
 									["RANGED_COMBAT"] = false,
 									["ITEM_LEVEL"] = false,
 									["RESISTANCE"] = false,
-									["SPELL_COMBAT"] = false,
 									["MELEE_COMBAT"] = false,
+									["SPELL_COMBAT"] = false,
 									["BASE_STATS"] = false,
 								},
 								["orderName2"] = "",
 							},
 						},
 					},
+					["install_complete"] = "6.09",
 				},
 			},
 		},
-		["name"] = "Tank/Dps",
+		["source"] = "Tank/Dps",
 })

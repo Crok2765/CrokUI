@@ -3,20 +3,22 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/General Auras/Range Indicator.lua",
 		["cat"] = "general",
 		["entry"] = {
+			["root"] = "Crok: Range Indicator",
+			["name"] = "Range Indicator",
 			["displays"] = {
 				["Range Indicator Backend"] = {
 					["outline"] = "OUTLINE",
 					["wagoID"] = "OX0nBxqvA",
 					["authorOptions"] = {
 						{
-							["fontSize"] = "large",
 							["text"] = "|cff00d5ffMerfin's Range Widget|r",
+							["fontSize"] = "large",
 							["type"] = "description",
 							["width"] = 2,
 						}, -- [1]
 						{
-							["fontSize"] = "small",
 							["text"] = "|cff1ed9c6The aura coding is provided by Merfin. \nIf you struggle with something, feel free to ask for help on: https://discord.gg/q9z5Az6|r",
+							["fontSize"] = "small",
 							["type"] = "description",
 							["width"] = 2,
 						}, -- [2]
@@ -24,8 +26,8 @@ CrokUI:LoadData({
 							["type"] = "space",
 							["variableWidth"] = true,
 							["height"] = 1,
-							["useHeight"] = true,
 							["width"] = 2,
+							["useHeight"] = true,
 						}, -- [3]
 						{
 							["type"] = "color",
@@ -35,11 +37,11 @@ CrokUI:LoadData({
 								0.41176470588235, -- [3]
 								1, -- [4]
 							},
-							["desc"] = "Text colors when the character is in range",
-							["key"] = "color_ir",
-							["name"] = "In Range Color",
-							["useDesc"] = true,
 							["width"] = 1,
+							["useDesc"] = true,
+							["name"] = "In Range Color",
+							["key"] = "color_ir",
+							["desc"] = "Text colors when the character is in range",
 						}, -- [4]
 						{
 							["type"] = "color",
@@ -49,11 +51,11 @@ CrokUI:LoadData({
 								0, -- [3]
 								1, -- [4]
 							},
-							["desc"] = "Text colors when the character is in out of range",
-							["key"] = "color_oor",
-							["name"] = "Out of Range Color",
-							["useDesc"] = true,
 							["width"] = 1,
+							["useDesc"] = true,
+							["name"] = "Out of Range Color",
+							["key"] = "color_oor",
+							["desc"] = "Text colors when the character is in out of range",
 						}, -- [5]
 						{
 							["type"] = "color",
@@ -63,11 +65,11 @@ CrokUI:LoadData({
 								0.6156862745098, -- [3]
 								1, -- [4]
 							},
-							["desc"] = "Text colors when the character is in melee range",
-							["key"] = "color_melee",
-							["name"] = "Melee Color",
-							["useDesc"] = true,
 							["width"] = 1,
+							["useDesc"] = true,
+							["name"] = "Melee Color",
+							["key"] = "color_melee",
+							["desc"] = "Text colors when the character is in melee range",
 						}, -- [6]
 					},
 					["displayText"] = "",
@@ -82,11 +84,11 @@ CrokUI:LoadData({
 							["custom"] = "\n    \n    ",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "local RangeWidget = aura_env\n\nRangeWidget.talentData = RangeWidget.talentData or {}\n\nlocal config = aura_env.config\n\nlocal function SetColor(c)\n    return string.format(\"%02x%02x%02x%02x\", \n        255*c[4], 255*c[1], 255*c[2], 255*c[3])\nend\n\nlocal colorStrings = {\n    SetColor(config.color_melee),\n    SetColor(config.color_oor),\n    SetColor(config.color_ir)\n}\n\nlocal function SetConfig()  \n    WeakAuras.ScanEvents(\"MERFIN_RANGE_WIDGET\", \"UPDATE_COLORS\", colorStrings)\nend\n\nlocal function OnInit()\n    local classData = {\n        [\"WARLOCK\"] = {\n            [1] = { -- Affliction\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 1,\n                [\"talentIndex\"] = 11,\n                [\"minusPerPoint\"] = 3\n            },\n            \n            [2] = { -- Demonology\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 10,\n                [\"minusPerPoint\"] = 3\n            },\n            \n            [3] = { -- Desruction\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 10,\n                [\"minusPerPoint\"] = 3\n            },\n        },\n        \n        [\"MAGE\"] = {\n            [1] = { -- Arcane\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 1,\n                [\"talentIndex\"] = 7,\n                [\"minusPerPoint\"] = 3\n            },\n            \n            [2] = { -- Fire\n                [\"default\"] = 35,\n                [\"tabIndex\"] = 2,\n                [\"talentIndex\"] = 7,\n                [\"minusPerPoint\"] = 3\n            },\n            \n            [3] = { -- Frost\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 11,\n                [\"minusPerPoint\"] = 3\n            },\n        },\n        \n        [\"SHAMAN\"] = {\n            [1] = { -- Elemental\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 1,\n                [\"talentIndex\"] = 11,\n                [\"minusPerPoint\"] = 3\n            },\n        },\n        \n        [\"PRIEST\"] = {\n            [3] = { -- SHADOW\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 11,\n                [\"minusPerPoint\"] = 3\n            },\n        },\n        \n        [\"DRUID\"] = {\n            [1] = { -- Beast Mastery\n                [\"default\"] = 30,\n                [\"tabIndex\"] = 1,\n                [\"talentIndex\"] = 9,\n                [\"minusPerPoint\"] = 3\n            },\n        },\n        \n        [\"HUNTER\"] = {\n            [1] = { -- Beast Mastery\n                [\"default\"] = 35,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 2,\n                [\"minusPerPoint\"] = 2\n            },\n            \n            [2] = { -- Markmanship\n                [\"default\"] = 35,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 2,\n                [\"minusPerPoint\"] = 2\n            },\n            \n            [3] = { -- Survival\n                [\"default\"] = 35,\n                [\"tabIndex\"] = 3,\n                [\"talentIndex\"] = 2,\n                [\"minusPerPoint\"] = 2\n            },\n        },\n    }\n    \n    local _, myClass = UnitClass(\"player\")\n    RangeWidget.talentData = classData[myClass]\n    SetConfig()\nend\n\nlocal function SetSpec()\n    local tab, max = 1, 0\n    for i=1, 3 do\n        local _, _, pointsSpent = GetTalentTabInfo(i)\n        if pointsSpent > max then\n            tab = i\n            max = pointsSpent\n        end\n    end\n    return tab\nend\n\nfunction RangeWidget.SetMaxRange()\n    local spec = SetSpec()\n    local maxRange\n    \n    if RangeWidget.talentData and RangeWidget.talentData[spec] then\n        local default = RangeWidget.talentData[spec][\"default\"]\n        local tabIndex = RangeWidget.talentData[spec][\"tabIndex\"]\n        local talentIndex = RangeWidget.talentData[spec][\"talentIndex\"]\n        local minusPerPoint = RangeWidget.talentData[spec][\"minusPerPoint\"]\n        \n        local _,_,_,_, pointsSpent = GetTalentInfo(tabIndex, talentIndex)\n        maxRange = default + minusPerPoint*pointsSpent\n    else\n        maxRange = 5\n    end\n    WeakAuras.ScanEvents(\"MERFIN_RANGE_WIDGET\", \"UPDATE_RANGE\", maxRange)\nend\n\nOnInit()",
 							["do_custom"] = true,
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -97,26 +99,26 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["use_class"] = false,
-								["subeventPrefix"] = "SPELL",
-								["debuffType"] = "HELPFUL",
+								["use_unit"] = true,
 								["custom_hide"] = "timed",
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
+								["use_genericShowOn"] = true,
 								["type"] = "custom",
 								["spellName"] = 0,
 								["custom_type"] = "status",
-								["custom"] = "function()\n    aura_env.SetMaxRange()\nend",
-								["spellIds"] = {
-								},
+								["unevent"] = "auto",
+								["events"] = "PLAYER_ALIVE, PLAYER_TALENT_UPDATE",
 								["event"] = "Conditions",
 								["subeventSuffix"] = "_CAST_START",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
-								["events"] = "PLAYER_ALIVE, PLAYER_TALENT_UPDATE",
-								["unevent"] = "auto",
+								["custom"] = "function()\n    aura_env.SetMaxRange()\nend",
+								["spellIds"] = {
+								},
 								["check"] = "event",
-								["use_genericShowOn"] = true,
+								["unit"] = "player",
 								["use_track"] = true,
-								["use_unit"] = true,
+								["subeventPrefix"] = "SPELL",
 							},
 							["untrigger"] = {
 							},
@@ -129,20 +131,20 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -161,10 +163,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
+						["zoneIds"] = "",
 						["class"] = {
 							["single"] = "WARLOCK",
 							["multi"] = {
@@ -175,25 +174,47 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["zoneIds"] = "",
+						["size"] = {
+							["multi"] = {
+							},
+						},
 					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
+					["yOffset"] = 0,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
 					},
-					["cooldown"] = true,
 					["fontSize"] = 15,
 					["source"] = "import",
-					["conditions"] = {
-					},
+					["fixedWidth"] = 200,
 					["shadowXOffset"] = 0,
 					["wordWrap"] = "WordWrap",
-					["xOffset"] = 0,
+					["url"] = "",
 					["displayText_format_1.maxRange_format"] = "none",
 					["regionType"] = "empty",
+					["uid"] = "6sJaimQ57kP",
+					["cooldownEdge"] = false,
+					["width"] = 64,
+					["alpha"] = 1,
+					["preferToUpdate"] = false,
+					["parent"] = "Crok: Range Indicator",
+					["auto"] = true,
+					["semver"] = "1.0.3",
+					["zoom"] = 0,
+					["justify"] = "CENTER",
+					["tocversion"] = 30300,
+					["id"] = "Range Indicator Backend",
+					["icon"] = true,
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "CENTER",
 					["config"] = {
+						["color_ir"] = {
+							1, -- [1]
+							1, -- [2]
+							0, -- [3]
+							0.90000000596046, -- [4]
+						},
 						["color_melee"] = {
 							0.6156862745098, -- [1]
 							0.6156862745098, -- [2]
@@ -206,43 +227,24 @@ CrokUI:LoadData({
 							0, -- [3]
 							0.35000002384186, -- [4]
 						},
-						["color_ir"] = {
-							1, -- [1]
-							1, -- [2]
-							0, -- [3]
-							0.90000000596046, -- [4]
-						},
 					},
-					["selfPoint"] = "CENTER",
-					["anchorFrameType"] = "SCREEN",
-					["frameStrata"] = 1,
-					["icon"] = true,
-					["parent"] = "Crok: Range Indicator",
-					["justify"] = "CENTER",
-					["auto"] = true,
-					["zoom"] = 0,
-					["semver"] = "1.0.3",
-					["tocversion"] = 30300,
-					["id"] = "Range Indicator Backend",
-					["preferToUpdate"] = false,
-					["alpha"] = 1,
-					["width"] = 64,
-					["cooldownEdge"] = false,
-					["uid"] = "6sJaimQ57kP",
 					["inverse"] = false,
-					["url"] = "",
+					["xOffset"] = 0,
 					["shadowColor"] = {
 						0, -- [1]
 						0, -- [2]
 						0, -- [3]
 						1, -- [4]
 					},
-					["fixedWidth"] = 200,
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
+					["conditions"] = {
 					},
-					["yOffset"] = 0,
+					["cooldown"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
 				},
 				["Crok: Range Indicator"] = {
 					["controlledChildren"] = {
@@ -267,15 +269,15 @@ CrokUI:LoadData({
 					["actions"] = {
 						["start"] = {
 						},
-						["finish"] = {
-						},
 						["init"] = {
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
 						{
 							["trigger"] = {
-								["debuffType"] = "HELPFUL",
+								["unit"] = "player",
 								["type"] = "aura2",
 								["spellIds"] = {
 								},
@@ -284,7 +286,7 @@ CrokUI:LoadData({
 								["names"] = {
 								},
 								["event"] = "Health",
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -293,20 +295,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -316,7 +318,7 @@ CrokUI:LoadData({
 					["subRegions"] = {
 					},
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -328,7 +330,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -348,21 +350,21 @@ CrokUI:LoadData({
 					["semver"] = "1.0.2",
 					["tocversion"] = 30300,
 					["id"] = "Crok: Range Indicator",
-					["xOffset"] = 0,
+					["yOffset"] = 0,
 					["alpha"] = 1,
 					["anchorFrameType"] = "SCREEN",
+					["borderInset"] = 1,
 					["config"] = {
 					},
-					["borderInset"] = 1,
 					["uid"] = "Kl)FfU7h46G",
-					["frameStrata"] = 1,
 					["selfPoint"] = "CENTER",
+					["frameStrata"] = 1,
 					["conditions"] = {
 					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 					},
-					["yOffset"] = 0,
+					["xOffset"] = 0,
 				},
 				["Range Indicator (Target)"] = {
 					["outline"] = "OUTLINE",
@@ -381,11 +383,11 @@ CrokUI:LoadData({
 							["custom"] = "\n    \n    ",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-						},
 						["init"] = {
 							["custom"] = "local RangeWidget = aura_env\n\nRangeWidget.maxRange = RangeWidget.maxRange or 0\nRangeWidget.colorStrings = RangeWidget.colorStrings or nil\n\nfunction RangeWidget.FormatString(minRange, maxRange)\n    local colorStr\n    \n    if RangeWidget.colorStrings then\n        \n        -- Melee\n        if RangeWidget.maxRange == 2 then\n            \n            if maxRange <= 2 then\n                colorStr = RangeWidget.colorStrings[3]\n            else\n                colorStr = RangeWidget.colorStrings[2]\n            end\n            \n        elseif maxRange <= 2 then\n            colorStr = RangeWidget.colorStrings[1]\n        elseif maxRange > RangeWidget.maxRange then\n            colorStr = RangeWidget.colorStrings[2]\n        else\n            colorStr = RangeWidget.colorStrings[3]\n        end\n    else\n        colorStr = \"ffffffff\"\n    end\n    \n    return string.format(\"|c%s%d-%dy|r\", colorStr, minRange, maxRange)\n    \nend",
 							["do_custom"] = true,
+						},
+						["finish"] = {
 						},
 					},
 					["triggers"] = {
@@ -399,18 +401,18 @@ CrokUI:LoadData({
 								["debuffType"] = "HELPFUL",
 								["type"] = "unit",
 								["subeventSuffix"] = "_CAST_START",
-								["subeventPrefix"] = "SPELL",
+								["use_unit"] = true,
 								["event"] = "Range Check",
-								["unevent"] = "auto",
-								["unit"] = "target",
+								["use_id"] = false,
+								["use_spellName"] = true,
 								["use_spellId"] = false,
 								["spellIds"] = {
 								},
 								["use_range"] = true,
 								["use_message"] = false,
-								["use_spellName"] = true,
-								["use_id"] = false,
-								["use_unit"] = true,
+								["unit"] = "target",
+								["unevent"] = "auto",
+								["subeventPrefix"] = "SPELL",
 							},
 							["untrigger"] = {
 								["unit"] = "target",
@@ -425,18 +427,18 @@ CrokUI:LoadData({
 								["custom_hide"] = "timed",
 								["type"] = "custom",
 								["custom_type"] = "status",
-								["debuffType"] = "HELPFUL",
+								["use_unit"] = true,
 								["use_genericShowOn"] = true,
 								["event"] = "Conditions",
-								["spellName"] = 0,
+								["events"] = "MERFIN_RANGE_WIDGET",
 								["realSpellName"] = 0,
 								["use_spellName"] = true,
 								["custom"] = "function(event, ...)\n    if event == \"MERFIN_RANGE_WIDGET\" then\n        local subEvent = ...\n        if subEvent == \"UPDATE_RANGE\" then\n            local _, maxRange = ...\n            aura_env.maxRange = maxRange\n        elseif subEvent == \"UPDATE_COLORS\" then\n            local _, colorStrings = ...\n            aura_env.colorStrings = colorStrings\n        end\n    end\nend",
 								["unevent"] = "auto",
 								["check"] = "event",
-								["events"] = "MERFIN_RANGE_WIDGET",
+								["spellName"] = 0,
 								["use_track"] = true,
-								["use_unit"] = true,
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -444,11 +446,11 @@ CrokUI:LoadData({
 						{
 							["trigger"] = {
 								["type"] = "unit",
-								["debuffType"] = "HELPFUL",
-								["event"] = "Unit Characteristics",
-								["unit"] = "target",
-								["use_attackable"] = true,
 								["use_unit"] = true,
+								["use_attackable"] = true,
+								["unit"] = "target",
+								["event"] = "Unit Characteristics",
+								["debuffType"] = "HELPFUL",
 							},
 							["untrigger"] = {
 							},
@@ -461,37 +463,97 @@ CrokUI:LoadData({
 					["keepAspectRatio"] = false,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 					},
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						0, -- [3]
-						1, -- [4]
-					},
+					["yOffset"] = 0,
 					["displayText_format_cy_format"] = "none",
 					["desaturate"] = false,
-					["cooldown"] = true,
+					["information"] = {
+						["showNilIsFalse"] = true,
+						["ignoreOptionsEventErrors"] = true,
+					},
 					["font"] = "Merfin Font 1",
 					["version"] = 3,
 					["displayText_format_c_format"] = "none",
 					["height"] = 64,
+					["fixedWidth"] = 200,
+					["load"] = {
+						["use_never"] = false,
+						["talent"] = {
+							["multi"] = {
+							},
+						},
+						["zoneIds"] = "",
+						["class"] = {
+							["single"] = "WARLOCK",
+							["multi"] = {
+							},
+						},
+						["spec"] = {
+							["multi"] = {
+							},
+						},
+						["size"] = {
+							["multi"] = {
+							},
+						},
+					},
+					["wordWrap"] = "WordWrap",
+					["url"] = "",
+					["fontSize"] = 15,
+					["source"] = "import",
+					["xOffset"] = 0,
+					["shadowXOffset"] = 0,
+					["uid"] = "am660OdXDcN",
+					["subRegions"] = {
+						{
+							["type"] = "subbackground",
+						}, -- [1]
+					},
+					["anchorFrameFrame"] = "WeakAuras:Anchor: Range Indicator",
+					["regionType"] = "text",
+					["width"] = 64,
+					["alpha"] = 1,
+					["selfPoint"] = "CENTER",
+					["preferToUpdate"] = false,
+					["parent"] = "Crok: Range Indicator",
+					["anchorFrameParent"] = false,
+					["semver"] = "1.0.2",
+					["justify"] = "CENTER",
+					["zoom"] = 0,
+					["auto"] = true,
+					["tocversion"] = 30300,
+					["id"] = "Range Indicator (Target)",
+					["icon"] = true,
+					["frameStrata"] = 4,
+					["anchorFrameType"] = "SELECTFRAME",
+					["cooldownEdge"] = false,
+					["config"] = {
+					},
+					["inverse"] = false,
+					["displayText_format_1.maxRange_format"] = "none",
+					["shadowColor"] = {
+						0, -- [1]
+						0, -- [2]
+						0, -- [3]
+						1, -- [4]
+					},
 					["conditions"] = {
 						{
 							["changes"] = {
@@ -507,77 +569,15 @@ CrokUI:LoadData({
 							},
 						}, -- [1]
 					},
-					["load"] = {
-						["use_never"] = false,
-						["talent"] = {
-							["multi"] = {
-							},
-						},
-						["size"] = {
-							["multi"] = {
-							},
-						},
-						["class"] = {
-							["single"] = "WARLOCK",
-							["multi"] = {
-							},
-						},
-						["spec"] = {
-							["multi"] = {
-							},
-						},
-						["zoneIds"] = "",
-					},
-					["wordWrap"] = "WordWrap",
-					["fontSize"] = 15,
-					["displayText_format_1.maxRange_format"] = "none",
-					["source"] = "import",
-					["xOffset"] = 0,
-					["shadowXOffset"] = 0,
-					["config"] = {
-					},
-					["cooldownEdge"] = false,
-					["anchorFrameFrame"] = "WeakAuras:Anchor: Range Indicator",
-					["regionType"] = "text",
-					["anchorFrameType"] = "SELECTFRAME",
-					["frameStrata"] = 4,
-					["icon"] = true,
-					["preferToUpdate"] = false,
-					["parent"] = "Crok: Range Indicator",
-					["anchorFrameParent"] = false,
-					["auto"] = true,
-					["justify"] = "CENTER",
-					["zoom"] = 0,
-					["semver"] = "1.0.2",
-					["tocversion"] = 30300,
-					["id"] = "Range Indicator (Target)",
-					["selfPoint"] = "CENTER",
-					["alpha"] = 1,
-					["width"] = 64,
-					["subRegions"] = {
-						{
-							["type"] = "subbackground",
-						}, -- [1]
-					},
-					["uid"] = "am660OdXDcN",
-					["inverse"] = false,
-					["url"] = "",
-					["shadowColor"] = {
-						0, -- [1]
-						0, -- [2]
+					["cooldown"] = true,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
 						0, -- [3]
 						1, -- [4]
 					},
-					["fixedWidth"] = 200,
-					["information"] = {
-						["showNilIsFalse"] = true,
-						["ignoreOptionsEventErrors"] = true,
-					},
-					["yOffset"] = 0,
 				},
 			},
-			["name"] = "Range Indicator",
-			["root"] = "Crok: Range Indicator",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

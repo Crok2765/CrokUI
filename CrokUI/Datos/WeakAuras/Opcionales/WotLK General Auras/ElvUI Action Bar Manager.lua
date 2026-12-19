@@ -3,6 +3,8 @@ CrokUI:LoadData({
 		["path"] = "WeakAuras/Opcionales/WotLK General Auras/ElvUI Action Bar Manager.lua",
 		["cat"] = "opt_general",
 		["entry"] = {
+			["root"] = "[Crok] ElvUI Action Bar Manager",
+			["name"] = "ElvUI Action Bar Manager",
 			["displays"] = {
 				["[Crok] ElvUI Action Bar Manager"] = {
 					["outline"] = "OUTLINE",
@@ -19,8 +21,6 @@ CrokUI:LoadData({
 								false, -- [6]
 							},
 							["key"] = "ab",
-							["name"] = "Action Bars",
-							["useDesc"] = false,
 							["values"] = {
 								"Action Bar 1", -- [1]
 								"Action Bar 2", -- [2]
@@ -29,6 +29,8 @@ CrokUI:LoadData({
 								"Action Bar 5", -- [5]
 								"Action Bar 6", -- [6]
 							},
+							["useDesc"] = false,
+							["name"] = "Action Bars",
 							["width"] = 1,
 						}, -- [1]
 					},
@@ -43,13 +45,13 @@ CrokUI:LoadData({
 							["custom"] = "\n\n",
 							["do_custom"] = false,
 						},
-						["finish"] = {
-							["custom"] = "",
-							["do_custom"] = false,
-						},
 						["init"] = {
 							["custom"] = "if not ElvUI then return end\nlocal c = aura_env.config\nlocal mouseoverSet = {}\n\nlocal E = unpack(ElvUI)\nlocal AB = E:GetModule(\"ActionBars\")\n\nfunction AB:Button_OnEnter(button)\n    local bar = button:GetParent()\n    if bar:GetParent() == self.fadeParent then\n        if not self.fadeParent.mouseLock then\n            E:UIFrameFadeIn(self.fadeParent, 0.2, self.fadeParent:GetAlpha(), 1)\n        end\n    end\n    \n    if bar.mouseover then\n        if not c.ab[bar.id] or not UnitInVehicle(\"player\") then\n            E:UIFrameFadeIn(bar, 0.2, bar:GetAlpha(), bar.db.alpha)\n        end\n    end\nend\n\nfunction AB:Button_OnLeave(button)\n    local bar = button:GetParent()\n    if bar:GetParent() == self.fadeParent then\n        if not self.fadeParent.mouseLock then\n            E:UIFrameFadeOut(self.fadeParent, 0.2, self.fadeParent:GetAlpha(), 1 - self.db.globalFadeAlpha)\n        end\n    end\n    \n    if bar.mouseover then\n        if not c.ab[bar.id] or not UnitInVehicle(\"player\") then\n            E:UIFrameFadeOut(bar, 0.2, bar:GetAlpha(), 0)\n        end\n    end\nend\n\nlocal OnInit = function()\n    for i, optionEnabled in pairs(c.ab) do\n        if optionEnabled then\n            local bar = _G[string.format(\"ElvUI_Bar%d\", i)]\n            AB:Unhook(bar, \"OnEnter\")\n            AB:Unhook(bar, \"OnLeave\")\n            AB:HookScript(bar, \"OnEnter\", \"Button_OnEnter\")\n            AB:HookScript(bar, \"OnLeave\", \"Button_OnLeave\")\n        end\n    end\nend\n\nOnInit()\n\naura_env.OnEntering = function()\n    for i, optionEnabled in pairs(c.ab) do\n        if optionEnabled then\n            local bar = _G[string.format(\"ElvUI_Bar%d\", i)]\n            if bar and bar.db.mouseover then\n                E:UIFrameFadeIn(bar, 0.2, bar:GetAlpha(), bar.db.alpha)\n            end\n        end\n    end\nend\n\naura_env.OnLeaving = function()\n    for i, optionEnabled in pairs(c.ab) do\n        if optionEnabled then\n            local bar = _G[string.format(\"ElvUI_Bar%d\", i)]\n            if bar and bar.db.mouseover then\n                E:UIFrameFadeOut(bar, 0.2, bar:GetAlpha(), 0)\n            end\n        end\n    end\nend",
 							["do_custom"] = true,
+						},
+						["finish"] = {
+							["custom"] = "",
+							["do_custom"] = false,
 						},
 					},
 					["triggers"] = {
@@ -60,15 +62,15 @@ CrokUI:LoadData({
 								["event"] = "Health",
 								["names"] = {
 								},
-								["custom_hide"] = "custom",
-								["unit"] = "player",
+								["debuffType"] = "HELPFUL",
+								["subeventSuffix"] = "_CAST_START",
 								["custom"] = "function(event, unitID)\n    if not ElvUI then return end\n    if unitID == \"player\" then\n        if event == \"UNIT_ENTERED_VEHICLE\" then\n            aura_env.OnEntering()\n        elseif event == \"UNIT_EXITED_VEHICLE\" then\n            aura_env.OnLeaving()\n        end\n        \n    end\nend",
-								["events"] = "UNIT_ENTERED_VEHICLE, UNIT_EXITED_VEHICLE",
+								["subeventPrefix"] = "SPELL",
 								["spellIds"] = {
 								},
-								["subeventPrefix"] = "SPELL",
-								["subeventSuffix"] = "_CAST_START",
-								["debuffType"] = "HELPFUL",
+								["events"] = "UNIT_ENTERED_VEHICLE, UNIT_EXITED_VEHICLE",
+								["unit"] = "player",
+								["custom_hide"] = "custom",
 							},
 							["untrigger"] = {
 							},
@@ -79,20 +81,20 @@ CrokUI:LoadData({
 					["internalVersion"] = 90,
 					["animation"] = {
 						["start"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["main"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
 						["finish"] = {
-							["duration_type"] = "seconds",
 							["type"] = "none",
+							["duration_type"] = "seconds",
 							["easeStrength"] = 3,
 							["easeType"] = "none",
 						},
@@ -106,7 +108,7 @@ CrokUI:LoadData({
 						}, -- [1]
 					},
 					["load"] = {
-						["size"] = {
+						["talent"] = {
 							["multi"] = {
 							},
 						},
@@ -118,7 +120,7 @@ CrokUI:LoadData({
 							["multi"] = {
 							},
 						},
-						["talent"] = {
+						["size"] = {
 							["multi"] = {
 							},
 						},
@@ -127,22 +129,20 @@ CrokUI:LoadData({
 					["source"] = "import",
 					["shadowXOffset"] = 1,
 					["regionType"] = "text",
-					["color"] = {
-						1, -- [1]
-						1, -- [2]
-						1, -- [3]
-						1, -- [4]
-					},
+					["yOffset"] = 0,
 					["xOffset"] = 0,
-					["conditions"] = {
-					},
+					["fixedWidth"] = 200,
 					["displayText_format_p_time_precision"] = 1,
 					["url"] = "",
-					["displayText_format_p_time_dynamic_threshold"] = 60,
-					["preferToUpdate"] = false,
+					["wordWrap"] = "WordWrap",
+					["justify"] = "LEFT",
 					["semver"] = "1.0.3",
 					["tocversion"] = 30300,
 					["id"] = "[Crok] ElvUI Action Bar Manager",
+					["uid"] = "KTcXiSHJixA",
+					["frameStrata"] = 1,
+					["anchorFrameType"] = "SCREEN",
+					["selfPoint"] = "BOTTOM",
 					["config"] = {
 						["ab"] = {
 							true, -- [1]
@@ -153,27 +153,27 @@ CrokUI:LoadData({
 							false, -- [6]
 						},
 					},
-					["frameStrata"] = 1,
-					["anchorFrameType"] = "SCREEN",
-					["selfPoint"] = "BOTTOM",
-					["uid"] = "KTcXiSHJixA",
-					["justify"] = "LEFT",
-					["wordWrap"] = "WordWrap",
+					["preferToUpdate"] = false,
+					["displayText_format_p_time_dynamic_threshold"] = 60,
 					["shadowColor"] = {
 						0, -- [1]
 						0, -- [2]
 						0, -- [3]
 						1, -- [4]
 					},
-					["fixedWidth"] = 200,
+					["conditions"] = {
+					},
 					["information"] = {
 						["showNilIsFalse"] = true,
 					},
-					["yOffset"] = 0,
+					["color"] = {
+						1, -- [1]
+						1, -- [2]
+						1, -- [3]
+						1, -- [4]
+					},
 				},
 			},
-			["name"] = "ElvUI Action Bar Manager",
-			["root"] = "[Crok] ElvUI Action Bar Manager",
 			["desc"] = "",
 		},
 		["kind"] = "aura",

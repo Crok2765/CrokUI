@@ -1,5 +1,20 @@
 # Historial de CrokUI
 
+## 2026-12-20 21:37
+
+**Nuevos (10)**
+- Aura WotLK Classpacks: Brujo
+- Aura WotLK Classpacks: Cazador
+- Aura WotLK Classpacks: Chaman
+- Aura WotLK Classpacks: DK
+- Aura WotLK Classpacks: Druida
+- Aura WotLK Classpacks: Guerrero
+- Aura WotLK Classpacks: Mago
+- Aura WotLK Classpacks: Paladin
+- Aura WotLK Classpacks: Picaro
+- Aura WotLK Classpacks: Sacerdote
+
+
 ## 2026-12-20 21:32
 
 Otros archivos del addon cambiados: 1

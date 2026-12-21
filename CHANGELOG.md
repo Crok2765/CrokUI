@@ -1,5 +1,21 @@
 # Historial de CrokUI
 
+## 2026-12-20 21:43
+
+**Nuevos (10)**
+- Aura WotLK Classpacks: WOTLK DK UI
+- Aura WotLK Classpacks: WOTLK Druida UI
+- Aura WotLK Classpacks: WOTLK Hunter UI
+- Aura WotLK Classpacks: WOTLK Mage UI
+- Aura WotLK Classpacks: WOTLK Paladin UI
+- Aura WotLK Classpacks: WOTLK Priest UI
+- Aura WotLK Classpacks: WOTLK Rogue UI
+- Aura WotLK Classpacks: WOTLK Shaman UI
+- Aura WotLK Classpacks: WOTLK Warlock UI
+- Aura WotLK Classpacks: WOTLK Warrior UI
+
+Otros archivos del addon cambiados: 1
+
 ## 2026-12-20 21:37
 
 **Nuevos (10)**

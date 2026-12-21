@@ -429,17 +429,11 @@ function UI:RefreshAuras()
 
 		r:ClearAllPoints()
 		r:SetPoint("TOPLEFT", 0, -(i - 1) * AURA_ROW)
-		local title, tag = M:SplitTag(a.name or "?")
-		r.name:SetText(title)
-		local d = M:ShortDesc(a.desc)
-		if d == "" and a.class and LOCALIZED_CLASS_NAMES_MALE then d = LOCALIZED_CLASS_NAMES_MALE[a.class] or "" end
-		if tag then d = "|cff888888" .. tag .. "|r" .. ((d ~= "") and ("  " .. d) or "") end
-		if a.preview and M.Previews[a.preview] then
-			d = ((d ~= "") and (d .. "  ") or "") .. "|cff888888(vista previa)|r"
-		end
-		r.desc:SetText(d)
+		-- solo el nombre (sin descripcion ni autor), centrado junto al icono
+		r.name:SetText((M:SplitTag(a.name or "?")))
+		r.desc:SetText("")
 		r.name:ClearAllPoints()
-		if d == "" then r.name:SetPoint("LEFT", 44, 0) else r.name:SetPoint("TOPLEFT", 44, -8) end
+		r.name:SetPoint("LEFT", 44, 0)
 		local hasData = M:AuraHasData(a)
 		if not hasData then
 			r.btn:SetText("Sin datos")

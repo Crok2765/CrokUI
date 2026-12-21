@@ -118,8 +118,140 @@ function M:ProfileIcon(name)
 	end
 end
 
--- Icono de un aura: el suyo (icon = "Bandas\\icc"), o el de su clase
-function M:AuraIcon(a)
-	if a.icon then return self.MEDIA .. a.icon end
-	if a.class and self.ClassIcons[a.class] then return self.MEDIA .. self.ClassIcons[a.class] end
+-- Deteccion automatica del icono de un aura por su nombre ---------------------------
+-- Si el nombre (o la descripcion) contiene alguna palabra, usa ese icono.
+-- Puedes añadir reglas: { "palabra1", "palabra2", icon = "Bandas\\icc" } o class = "MAGE".
+M.AuraIconRules = {
+	{ "t10.5", "10.5", "ruby", "rubi", "halion",                       icon = "Bandas\\rubysanctum" },
+	{ "icc", "icecrown", "ciudadela", "t10", "lich king", "arthas", icon = "Bandas\\icc" },
+	{ "toc", "crusader", "cruzado", "t9", "anub",             icon = "Bandas\\toc" },
+	{ "ulduar", "t8", "yogg",                                  icon = "Bandas\\ulduar" },
+	{ "naxx", "t7", "sartharion", "malygos", "eoe", "tos",    icon = "Bandas\\naxxramas" },
+	{ "anchor", "ancla",                                       icon = "Bandas\\anchors" },
+	{ "death knight", "deathknight", "dk",                     class = "DEATHKNIGHT" },
+	{ "druid", "druida", "feral", "balance",                   class = "DRUID" },
+	{ "hunter", "cazador",                                     class = "HUNTER" },
+	{ "mage", "mago",                                          class = "MAGE" },
+	{ "paladin", "pala",                                       class = "PALADIN" },
+	{ "priest", "sacerdote",                                   class = "PRIEST" },
+	{ "rogue", "picaro", "pícaro",                             class = "ROGUE" },
+	{ "shaman", "chaman", "chamán",                            class = "SHAMAN" },
+	{ "warlock", "brujo",                                      class = "WARLOCK" },
+	{ "warrior", "guerrero",                                   class = "WARRIOR" },
+}
+
+-- "t10" no debe coincidir dentro de "t10.5"; palabras cortas solo como palabra entera
+local function HasWord(text, w)
+	if #w <= 4 then
+		local s, e = 1
+		while true do
+			s, e = text:find(w, s, true)
+			if not s then return false end
+			local before, after = text:sub(s - 1, s - 1), text:sub(e + 1, e + 1)
+			if not before:find("[%w]") and not after:find("[%w%.]") then return true end
+			s = e + 1
+		end
+	end
+	return text:find(w, 1, true) ~= nil
+end
+
+local function GameIcon(v)
+	if type(v) == "number" then return (select(3, GetSpellInfo(v))) end
+	if type(v) == "string" and v ~= "" then
+		if v:find("\\") or v:find("/") then return v end
+		return "Interface\\Icons\\" .. v
+	end
+end
+
+-- icono que el propio aura usa en WeakAuras (grupo o primer icono de sus hijas)
+local function IconFromDisplays(a)
+	local displays = type(a.displays) == "table" and a.displays
+	if not displays then return end
+	local root = displays[a.root or a.name]
+	if type(root) == "table" then
+		local ic = GameIcon(root.groupIcon) or GameIcon(root.displayIcon)
+		if ic then return ic end
+		if type(root.controlledChildren) == "table" then
+			for _, id in ipairs(root.controlledChildren) do
+				local d = displays[id]
+				local c = type(d) == "table" and (GameIcon(d.groupIcon) or GameIcon(d.displayIcon))
+				if c then return c end
+			end
+		end
+	end
+	for _, d in pairs(displays) do
+		local c = type(d) == "table" and GameIcon(d.displayIcon)
+		if c then return c end
+	end
+end
+
+-- Icono de un aura. Devuelve: ruta, propio (true = imagen de Media, no recortar bordes)
+--   1) el que pone MenuWeakAuras.lua (icon = "Bandas\\icc")   2) el de su clase
+--   3) por palabras del nombre (M.AuraIconRules)               4) el que usa el aura en WeakAuras
+--   5) el de su seccion                                        6) el de WeakAuras
+function M:AuraIcon(a, cat)
+	if a._icon then return a._icon, a._iconOwn end
+	local tex, own
+	if a.icon then
+		tex, own = self.MEDIA .. a.icon, true
+	elseif a.class and self.ClassIcons[a.class] then
+		tex, own = self.MEDIA .. self.ClassIcons[a.class], true
+	else
+		local text = ((a.name or "") .. " " .. (a.root or "")):lower():gsub("%[.-%]", " ")
+		for _, r in ipairs(self.AuraIconRules) do
+			for _, w in ipairs(r) do
+				if HasWord(text, w) then
+					if r.icon then tex, own = self.MEDIA .. r.icon, true
+					elseif r.class and self.ClassIcons[r.class] then
+						tex, own = self.MEDIA .. self.ClassIcons[r.class], true
+						a.class = a.class or r.class   -- tambien sirve para "Solo mi clase"
+					end
+					break
+				end
+			end
+			if tex then break end
+		end
+		if not tex then tex = IconFromDisplays(a); own = false end
+		if not tex and cat and cat.icon then tex, own = cat.icon, false end
+		if not tex then tex, own = "Interface\\Icons\\Spell_Holy_Aura", false end
+	end
+	a._icon, a._iconOwn = tex, own
+	return tex, own
+end
+
+-- Texto corto para la lista: primera frase util de la descripcion (sin enlaces,
+-- autor, discord, versiones...). El texto completo se ve al pasar el raton.
+local SKIP = {
+	"http", "www%.", "discord", "autor", "author", "version", "versión", "credit", "créditos", "made by", "hecho por",
+	-- publicidad / soporte
+	"si buscas", "busca", "encu[eé]ntra", "soporte", "support", "únete", "unete", "join", "contact",
+	"s[ií]gu", "follow", "suscr", "subscri", "dona", "patreon", "paypal", "twitch", "youtube",
+}
+function M:ShortDesc(d)
+	d = tostring(d or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+	for raw in (d .. "\n"):gmatch("(.-)\r?\n") do
+		local line = raw:gsub("^[%s•%-%*·]+", ""):gsub("%s+$", "")
+		local low, skip = line:lower(), (line == "" or line:find(":%s*$") ~= nil)
+		for _, s in ipairs(SKIP) do if low:find(s) then skip = true break end end
+		if not skip then
+			-- quitar la mencion al servidor: "... para WowCircle", "for WowCircle", "(WowCircle)"
+			line = line:gsub("%s*[%(%[]?%s*[Pp]ara%s+[Ww]ow%s*[Cc]ircle%s*[%)%]]?", " ")
+			line = line:gsub("%s*[%(%[]?%s*[Ff]or%s+[Ww]ow%s*[Cc]ircle%s*[%)%]]?", " ")
+			line = line:gsub("%s*[%(%[]%s*[Ww]ow%s*[Cc]ircle%s*[%)%]]", " "):gsub("%s%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
+			if line == "" then skip = true end
+		end
+		if not skip then
+			if #line > 70 then line = line:sub(1, 67):gsub("%s+%S*$", "") .. "..." end
+			return line
+		end
+	end
+	return ""
+end
+
+-- "[Rexbe] T10 Raid Pack" -> "T10 Raid Pack", "Rexbe"
+function M:SplitTag(name)
+	name = tostring(name or "")
+	local tag, rest = name:match("^%[(.-)%]%s*%-?%s*(.+)$")
+	if tag and rest ~= "" then return rest, tag end
+	return name
 end

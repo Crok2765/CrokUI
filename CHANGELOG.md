@@ -1,5 +1,9 @@
 # Historial de CrokUI
 
+## 2026-12-20 21:23
+
+Otros archivos del addon cambiados: 2
+
 ## 2026-12-19 00:11
 
 **Actualizados (57)**

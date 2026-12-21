@@ -311,14 +311,28 @@ local function GetAuraRow(page, i)
 	W.Size(r, page.auraW, AURA_ROW - 4)
 	W.Solid(r, 1, 1, 1, 0.04)
 	r:EnableMouse(true)
-	r:SetScript("OnEnter", function(self) UI:ShowPreview(self.aura) end)
-	r:SetScript("OnLeave", function() UI:HidePreview() end)
+	r:SetScript("OnEnter", function(self)
+		UI:ShowPreview(self.aura)
+		-- texto completo en el tooltip (en la lista solo va una linea)
+		local a = self.aura
+		if a and (a.desc or "") ~= "" then
+			GameTooltip:SetOwner(self, "ANCHOR_LEFT")
+			GameTooltip:AddLine(a.name or "?", 1, 0.82, 0)
+			GameTooltip:AddLine(a.desc, 1, 1, 1, true)
+			GameTooltip:Show()
+		end
+	end)
+	r:SetScript("OnLeave", function() UI:HidePreview(); GameTooltip:Hide() end)
 	r.icon = r:CreateTexture(nil, "ARTWORK")
 	W.Size(r.icon, 34, 34)
 	r.icon:SetPoint("LEFT", 4, 0)
-	r.name = W.Text(r, "GameFontNormal")
-	r.name:SetPoint("TOPLEFT", 44, -5)
-	r.desc = W.Text(r, "GameFontHighlightSmall", "LEFT", page.auraW - 160)
+	-- una sola linea por texto: lo que no cabe se corta con "..."
+	local textW = page.auraW - 44 - 104
+	r.name = W.Text(r, "GameFontNormal", "LEFT", textW)
+	r.name:SetHeight(14)
+	r.name:SetPoint("TOPLEFT", 44, -8)
+	r.desc = W.Text(r, "GameFontHighlightSmall", "LEFT", textW)
+	r.desc:SetHeight(12)
 	r.desc:SetPoint("TOPLEFT", r.name, "BOTTOMLEFT", 0, -3)
 	r.btn = W.Button(r, "Instalar", 90, 22)
 	r.btn:SetPoint("RIGHT", -6, 0)
@@ -403,11 +417,14 @@ function UI:RefreshAuras()
 	for i = #items + 1, #page.catButtons do page.catButtons[i]:Hide() end
 	page.catScroll.child:SetHeight(math.max(#items * CAT_ROW, 1))
 
-	-- auras
+	-- auras (el icono se calcula antes de filtrar: tambien detecta la clase por el nombre)
 	local cat = page.selected
 	local auras = {}
 	if cat then
-		for _, a in ipairs(cat.auras) do if AuraVisible(a) then auras[#auras + 1] = a end end
+		for _, a in ipairs(cat.auras) do
+			M:AuraIcon(a, cat)
+			if AuraVisible(a) then auras[#auras + 1] = a end
+		end
 	end
 	page.catTitle:SetText(cat and cat.name or "")
 	local waOK = M:IsWeakAurasLoaded()
@@ -415,25 +432,24 @@ function UI:RefreshAuras()
 		local r = GetAuraRow(page, i)
 		r.btn.aura = a
 		r.aura = a
-		local aicon = M:AuraIcon(a)
-		if aicon then
-			r.icon:SetTexture(aicon)
-			r.icon:Show()
-			r.name:SetPoint("TOPLEFT", 44, -5)
-		else
-			r.icon:Hide()
-			r.name:SetPoint("TOPLEFT", 6, -5)
-		end
+		local tex, own = M:AuraIcon(a, cat)
+		r.icon:SetTexture(tex)
+		if own then r.icon:SetTexCoord(0, 1, 0, 1) else r.icon:SetTexCoord(0.07, 0.93, 0.07, 0.93) end
+		r.icon:Show()
 
 		r:ClearAllPoints()
 		r:SetPoint("TOPLEFT", 0, -(i - 1) * AURA_ROW)
-		r.name:SetText(a.name or "?")
-		local d = a.desc or ""
+		local title, tag = M:SplitTag(a.name or "?")
+		r.name:SetText(title)
+		local d = M:ShortDesc(a.desc)
 		if d == "" and a.class and LOCALIZED_CLASS_NAMES_MALE then d = LOCALIZED_CLASS_NAMES_MALE[a.class] or "" end
+		if tag then d = "|cff888888" .. tag .. "|r" .. ((d ~= "") and ("  " .. d) or "") end
 		if a.preview and M.Previews[a.preview] then
-			d = ((d ~= "") and (d .. "  ") or "") .. "|cff888888(pasa el raton: vista previa)|r"
+			d = ((d ~= "") and (d .. "  ") or "") .. "|cff888888(vista previa)|r"
 		end
 		r.desc:SetText(d)
+		r.name:ClearAllPoints()
+		if d == "" then r.name:SetPoint("LEFT", 44, 0) else r.name:SetPoint("TOPLEFT", 44, -8) end
 		local hasData = M:AuraHasData(a)
 		if not hasData then
 			r.btn:SetText("Sin datos")

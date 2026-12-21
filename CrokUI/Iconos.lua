@@ -219,6 +219,28 @@ function M:AuraIcon(a, cat)
 	return tex, own
 end
 
+-- Quita cualquier mencion al servidor WowCircle (da igual mayusculas/minusculas):
+-- "para WowCircle", "for WoWCircle", "(WOWCIRCLE)", "WowCircle -", "Wow Circle"...
+local WC = "[Ww][Oo][Ww]%s*[Cc][Ii][Rr][Cc][Ll][Ee]"
+local WC_PATTERNS = {
+	"[%(%[]%s*" .. WC .. "[^%)%]]*[%)%]]",                -- (WowCircle ...)
+	"%s*[Pp][Aa][Rr][Aa]%s+[Ee][Ll]%s+[Ss][Ee][Rr][Vv][Ii][Dd][Oo][Rr]%s+" .. WC,
+	"%s*[Pp][Aa][Rr][Aa]%s+" .. WC,
+	"%s*[Ff][Oo][Rr]%s+" .. WC,
+	"%s*[Ee][Nn]%s+" .. WC,
+	"%s*[Dd][Ee]%s+" .. WC,
+	"%s*[%-:|]%s*" .. WC,
+	WC .. "%s*[%-:|]%s*",
+	WC,
+}
+function M:StripServer(text)
+	text = tostring(text or "")
+	for _, p in ipairs(WC_PATTERNS) do text = text:gsub(p, " ") end
+	text = text:gsub("[ \t]+", " "):gsub(" *\n *", "\n"):gsub("^%s+", ""):gsub("%s+$", "")
+	text = text:gsub("%s*[%-:|,]$", "")
+	return text
+end
+
 -- Texto corto para la lista: primera frase util de la descripcion (sin enlaces,
 -- autor, discord, versiones...). El texto completo se ve al pasar el raton.
 local SKIP = {
@@ -234,10 +256,7 @@ function M:ShortDesc(d)
 		local low, skip = line:lower(), (line == "" or line:find(":%s*$") ~= nil)
 		for _, s in ipairs(SKIP) do if low:find(s) then skip = true break end end
 		if not skip then
-			-- quitar la mencion al servidor: "... para WowCircle", "for WowCircle", "(WowCircle)"
-			line = line:gsub("%s*[%(%[]?%s*[Pp]ara%s+[Ww]ow%s*[Cc]ircle%s*[%)%]]?", " ")
-			line = line:gsub("%s*[%(%[]?%s*[Ff]or%s+[Ww]ow%s*[Cc]ircle%s*[%)%]]?", " ")
-			line = line:gsub("%s*[%(%[]%s*[Ww]ow%s*[Cc]ircle%s*[%)%]]", " "):gsub("%s%s+", " "):gsub("^%s+", ""):gsub("%s+$", "")
+			line = M:StripServer(line)
 			if line == "" then skip = true end
 		end
 		if not skip then
@@ -250,7 +269,7 @@ end
 
 -- "[Rexbe] T10 Raid Pack" -> "T10 Raid Pack", "Rexbe"
 function M:SplitTag(name)
-	name = tostring(name or "")
+	name = M:StripServer(name)
 	local tag, rest = name:match("^%[(.-)%]%s*%-?%s*(.+)$")
 	if tag and rest ~= "" then return rest, tag end
 	return name

@@ -317,8 +317,8 @@ local function GetAuraRow(page, i)
 		local a = self.aura
 		if a and (a.desc or "") ~= "" then
 			GameTooltip:SetOwner(self, "ANCHOR_LEFT")
-			GameTooltip:AddLine(a.name or "?", 1, 0.82, 0)
-			GameTooltip:AddLine(a.desc, 1, 1, 1, true)
+			GameTooltip:AddLine(M:StripServer(a.name or "?"), 1, 0.82, 0)
+			GameTooltip:AddLine(M:StripServer(a.desc), 1, 1, 1, true)
 			GameTooltip:Show()
 		end
 	end)
